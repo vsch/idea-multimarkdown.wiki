@@ -14,7 +14,7 @@ You can install the plugin two different ways:
 
 2. Go to <kbd>Settings > Plugins</kbd> and clicking on <kbd>Browse Repositories...</kbd> 
     1. Select MultiMarkdown from the list of plugins. You can type 'markdown' into the search field to limit the list of plugins.
-    2. In the right hand information panel click the install button ![button image](plugin-install-button.png).
+    2. In the right hand information panel click the install button ![button image](img/plugin-install-button.png).
 
 3. Restart the IDE
 

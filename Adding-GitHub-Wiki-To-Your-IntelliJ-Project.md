@@ -9,7 +9,7 @@ It also makes it easy to add images into your wiki repository which is not as co
 
 1. If don't already have a GitHub wiki for your project:
     1. Enable wiki's in the project settings by clicking the settings tab ![settings tab image](img/github-settings-tab.png)
-    2. Create the wiki by clicking on the wiki tab ![wiki tab image](github-wiki-tab.png) in your repositiory.
+    2. Create the wiki by clicking on the wiki tab ![wiki tab image](img/github-wiki-tab.png) in your repositiory.
     3. Save the page.
     
 2. Clone the wiki to a subdirectory of your project. The wiki URL is your project URL's with `.wiki.git` at the end. For example idea-markdown URL is <https://github.com/vsch/idea-multimarkdown> its wiki git repository is at `https://github.com/vsch/idea-multimarkdown.wiki.git`. I cloned it to the `idea-multimarkdown.wiki` subdirectory of the main project so that I can maintain these pages in the IDE using the plugin, while working on the plugin's source. 
@@ -17,34 +17,51 @@ It also makes it easy to add images into your wiki repository which is not as co
 3. You will now see the the wiki sub-module in your project. 
 4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to <kbd>Settings > Version Control</kbd>. IntelliJ is aptly named and it already detected an **Unregistered VCS Root** of the wiki subdirectory. Just click on the item for your wiki and then the <kbd>+</kbd> button at the bottom of the pane as in the image below:
 
-    ![vcs-settings-add-submodule.png](vcs-settings-add-submodule.png) 
+    ![vcs-settings-add-submodule.png](img/vcs-settings-add-submodule.png) 
 
 ## Maintaining wiki in the IDE
 
-You can now rename files, drop images from your desktop and add these images to your wiki. I found the easiest way to add images is to take a screenshot, then drag-drop-copy (by holding down (<kbd>Ctrl</kbd> or <kbd>⌘</kbd> depending on your OS) into the wiki sub-module right in the IDE and rename the file in the `Copy File` dialog that pops-up. 
-
-Don't use the drag-drop-move from your desktop because the IDE will complain that the file is outside the project, which it is. Copy it and add it to source control. 
-
-When you commit your changes your GitHub wiki will be updated.            
+You can now rename files, drop images from your desktop and add these images to your wiki. When you commit your changes your GitHub wiki will be updated. Any changes made on the GitHub site will need to be pulled into the wiki on your repository.            
 
 In the plugin HTML Preview tab cliking on a Wiki Link for a file in your project will open the markdown file in the IDE so you can edit it or view it on the preview tab.
 
 Links that are missing or incorrect will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]]. 
 
-## File Naming Convensions 
+### Adding Images 
 
-### Pages, Titles and Links
+I found the easiest way to add images is to take a screenshot, then drag-drop-copy (by holding down (<kbd>Ctrl</kbd> or <kbd>⌘</kbd> depending on your OS) into the wiki sub-module right in the IDE and rename the file in the `Copy File` dialog that pops-up. 
+
+Don't use the drag-drop-move from your desktop because the IDE will complain that the file is outside the project, which it is. Copy it and add it to source control. 
+
+To refer to the image files in your wiki folder use the img markdown syntax `![alt text](img/image-file-name.png)` for an image file named `image-file-name.png`. 
+
+You can organize your images by creating an `img` sub-directory under your wiki folder in the IDE and moving all your images into it. Refer to these images from the wiki pages via the img markdown syntax `![alt text](img/image-file-name.png)`. Having the images in a separate directory will clean up the main wiki folder.
+
+#### Moving images and updating references
+
+If you added an existing wiki and have a lot of images that need to be moved, I would recommend waiting for the plugin with refactoring features so that it will automatically change all the references to the moved images. This is a feature that will be coming soon. If you cannot wait then use the IDE's change in files feature and use RegEx to rename all your image references. 
+
+To change all image references from the root wiki folder to the `img` sub-folder:
+1. Select the wiki root folder of your project by clicking on it 
+2. Use the menu <kbd>Edit > Find > Replace in path...</kbd> or the shortcut for this operation
+3. Type `(\!\[.*\]\()([^: /]+)(\)` for `Text to find:` textbox and `$1img/$2$3` for `Replace with:` textbox.  
+4. Set other options as per image below and hit <kbd>Find</kbd>. 
+
+![Replace in path dialog](img/rename-img-references.png)
+
+### File Naming Convensions 
+
+#### Pages, Titles and Links
 
 The file names should reflect the page title with the spaces changed to dashes `-` and `.md` extension. 
 
 You create links that refer to other pages by using the Wiki Link format: `[[Page Name]]`. GitHub converts this to a link to the HTML page of the markdown wiki page, with spaces changed to `-`. The plugin will automatically convert it to a markdown file reference, also with spaced changed to `-`.    
 
+#### Custom Footer
 
-### Custom Footer
+If you want a custom footer for your wiki pages then create `_Footer.md` file in the root folder of your wiki and GitHub will use it as the custom footer for every page.
 
-If you want a custom footer for your wiki pages then create `_Footer.md` file and GitHub will use it as the custom footer for every page.
+#### Custom Sidebar
 
-### Custom Sidebar
-
-If you want a custom sidebar for your wiki pages then create `_Sidebar.md` file and GitHub will use it as the custom sidebar for every page.
+If you want a custom sidebar for your wiki pages then create `_Sidebar.md` file in the root folder of your wiki and GitHub will use it as the custom sidebar for every page.
 

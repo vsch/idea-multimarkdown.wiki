@@ -5,4 +5,4 @@ If `jfxrt.jar` is not found or the plugin cannot create the new editor class due
 
 If you change the boot JDK and want the plugin to use the new preview, unselect the `User Old Preview` in <kbd>Settings > Other Settings > MultiMarkdown</kbd>.
 
-![example image](settings-use-old-preview.png)
+![example image](img/settings-use-old-preview.png)
