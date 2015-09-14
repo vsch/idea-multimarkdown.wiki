@@ -42,10 +42,12 @@ You can organize your images by creating an `img` sub-directory under your wiki 
 If you added an existing wiki and have a lot of images that need to be moved, I would recommend waiting for the plugin with refactoring features so that it will automatically change all the references to the moved images. This is a feature that will be coming soon. If you cannot wait then use the IDE's change in files feature and use RegEx to rename all your image references. 
 
 To change all image references from the root wiki folder to the `img` sub-folder:
+
 1. Select the wiki root folder of your project by clicking on it 
 2. Use the menu <kbd>Edit > Find > Replace in path...</kbd> or the shortcut for this operation
-3. Type `(\!\[.*\]\()([^: /]+)(\)` for `Text to find:` textbox and `$1img/$2$3` for `Replace with:` textbox.  
-4. Set other options as per image below and hit <kbd>Find</kbd>. 
+3. Type `(\!\[.*\]\()([^: /]+)(\)` for `Text to find:` textbox
+4. Type `$1img/$2$3` for `Replace with:` textbox.  
+5. Set other options as per image below and hit <kbd>Find</kbd>. 
 
 ![Replace in path dialog](img/rename-img-references.png)
 
