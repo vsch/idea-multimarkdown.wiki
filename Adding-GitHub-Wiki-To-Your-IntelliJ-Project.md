@@ -13,7 +13,7 @@ It also makes it easy to add images into your wiki repository which is not as co
     2. Create the wiki by clicking on the wiki tab ![wiki tab image](github-wiki-tab.png) in your repositiory.
     3. Save the page.
     
-2. Clone the wiki to a subdirectory of your project. The wiki URL is your project URL's with `.wiki.git` at the end. For example idea-markdown URL is <https://github.com/vsch/idea-multimarkdown> its wiki git repository is at `https://github.com/vsch/idea-multimarkdown.wiki.git`. I cloned it to `idea-multimarkdown.wiki` subdirectory of the main project so that I can maintain these pages using the plugin and while working on the source. 
+2. Clone the wiki to a subdirectory of your project. The wiki URL is your project URL's with `.wiki.git` at the end. For example idea-markdown URL is <https://github.com/vsch/idea-multimarkdown> its wiki git repository is at `https://github.com/vsch/idea-multimarkdown.wiki.git`. I cloned it to `idea-multimarkdown.wiki` subdirectory of the main project so that I can maintain these pages in the IDE using the plugin, while working on the plugin's source. 
 
 3. You will now see the the wiki sub-module in your project. 
 4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to <kbd>Settings > Version Control</kbd>. IntelliJ is aptly named and it already detected an **Unregistered VCS Root** of the wiki subdirectory. Just click on the item for your wiki and then the <kbd>+</kbd> button at the bottom of the pane as in the image below:
