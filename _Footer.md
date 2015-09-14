@@ -1,1 +1,1 @@
-Test custom footer
+Copyright © 2015 Vladimir Schneider
