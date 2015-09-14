@@ -1,5 +1,5 @@
 
-GitHub wiki pages can be added as a submodule of the main project and you will then be able to maintain the wiki in the IDE and use the MultiMarkdown plugin for editing an previewing.
+GitHub wiki pages can be added as a submodule of the main project and you will then be able to maintain the wiki in the IDE and use the MultiMarkdown plugin for editing and previewing.
 
 The IntelliJ IDE's commit and push will update your GitHub Wiki Pages. 
 
@@ -20,7 +20,7 @@ It also makes it easy to add images into your wiki repository which is not as co
     ![vcs-settings-add-submodule.png](img/vcs-settings-add-submodule.png) 
 
 ## Maintaining wiki in the IDE
-
+             
 You can now rename files, drop images from your desktop and add these images to your wiki. When you commit your changes your GitHub wiki will be updated. Any changes made on the GitHub site will need to be pulled into the wiki on your repository.            
 
 In the plugin HTML Preview tab cliking on a Wiki Link for a file in your project will open the markdown file in the IDE so you can edit it or view it on the preview tab.
@@ -55,7 +55,7 @@ To change all image references from the root wiki folder to the `img` sub-folder
 
 #### Pages, Titles and Links
 
-The file names should reflect the page title with the spaces changed to dashes `-` and `.md` extension. 
+The page title is the file name with dashes `-` changed to spaces and the `.md` extension removed. It is automatically added by GitHub so you should not have an H1 header on the page. The plugin at the moment does not do this but it soon will.  
 
 You create links that refer to other pages by using the Wiki Link format: `[[Page Name]]`. GitHub converts this to a link to the HTML page of the markdown wiki page, with spaces changed to `-`. The plugin will automatically convert it to a markdown file reference, also with spaced changed to `-`.    
 
