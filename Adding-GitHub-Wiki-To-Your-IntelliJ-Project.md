@@ -20,16 +20,32 @@ It also makes it easy to add images into your wiki repository which is not as co
 
     ![vcs-settings-add-submodule.png](vcs-settings-add-submodule.png) 
 
+## Maintaining wiki in the IDE
+
 You can now rename files, drop images from your desktop and add these images to your wiki. I found the easiest way to add images is to take a screenshot, then drag-drop-copy (by holding down (<kbd>Ctrl</kbd> or <kbd>⌘</kbd> depending on your OS) into the wiki sub-module right in the IDE and rename the file in the `Copy File` dialog that pops-up. 
 
 Don't use the drag-drop-move from your desktop because the IDE will complain that the file is outside the project, which it is. Copy it and add it to source control. 
 
 When you commit your changes your GitHub wiki will be updated.            
 
-## A few things to keep in mind 
-
-The file names should reflect the page title with the spaces changed to dashes `-` and `.md` extension. You create links that refer to other pages by using the Wiki Link format: `[[Page Name]]`. GitHub converts this to a link to the HTML page of the markdown wiki page, with spaces changed to `-`. The plugin will automatically convert it to a markdown file reference, also with spaced changed to `-`.    
-
 In the plugin HTML Preview tab cliking on a Wiki Link for a file in your project will open the markdown file in the IDE so you can edit it or view it on the preview tab.
 
-Links that are missing or incorrect will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]].
+Links that are missing or incorrect will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]]. 
+
+## File Naming Convensions 
+
+### Pages, Titles and Links
+
+The file names should reflect the page title with the spaces changed to dashes `-` and `.md` extension. 
+
+You create links that refer to other pages by using the Wiki Link format: `[[Page Name]]`. GitHub converts this to a link to the HTML page of the markdown wiki page, with spaces changed to `-`. The plugin will automatically convert it to a markdown file reference, also with spaced changed to `-`.    
+
+
+### Custom Footer
+
+If you want a custom footer for your wiki pages then create `_Footer.md` file and GitHub will use it as the custom footer for every page.
+
+### Custom Sidebar
+
+If you want a custom sidebar for your wiki pages then create `_Sidebar.md` file and GitHub will use it as the custom sidebar for every page.
+
