@@ -1,4 +1,3 @@
-# Troubleshooting JavaFx WebView
 
 JavaFx WebView preview requires JDK 1.8 that includes `jfxrt.jar` in the jdk's `lib/ext` directory, which is its standard location. 
 

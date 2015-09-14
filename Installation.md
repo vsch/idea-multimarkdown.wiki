@@ -1,4 +1,3 @@
-# Installation
 
 The plugin will work with versions as far back as build 133.1711, which is version 13.0 of IDEA. For standard HTML Preview rendering you can just install and use it. See [Installation Procedure](#installation-procedure)
 

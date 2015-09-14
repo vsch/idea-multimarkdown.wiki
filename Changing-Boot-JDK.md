@@ -1,4 +1,4 @@
-## Changing Boot JDK
+
 For earlier versions you of JebBrain IDEs can find the instructions in [Selecting the JDK version the IDE will run under](https://intellij-support.jetbrains.com/hc/en-us/articles/206827547-Selecting-the-JDK-version-the-IDE-will-run-under). 
 
 For later products, starting with build 141 (not sure about the exact build cutoff, could be earlier), you can add a boot jdk config file to the product's configuration directory with the full path of the location of the JDK you want the product to use:
