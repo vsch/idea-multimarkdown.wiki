@@ -8,7 +8,7 @@ It also makes it easy to add images into your wiki repository which is not as co
 ## Instructions 
 
 1. If don't already have a GitHub wiki for your project:
-    1. Enable wiki's in the project settings by clicking the settings tab ![settings tab image](github-settings-tab.png)
+    1. Enable wiki's in the project settings by clicking the settings tab ![settings tab image](img/github-settings-tab.png)
     2. Create the wiki by clicking on the wiki tab ![wiki tab image](github-wiki-tab.png) in your repositiory.
     3. Save the page.
     
