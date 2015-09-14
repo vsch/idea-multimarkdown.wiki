@@ -1,4 +1,4 @@
-# Adding GitHub Wiki To Main Project.md
+# Adding GitHub Wiki to Your IntelliJ Project
 
 GitHub wiki pages can be added as a submodule of the main project and you will then be able to maintain the wiki in the IDE and use the MultiMarkdown plugin for editing an previewing.
 

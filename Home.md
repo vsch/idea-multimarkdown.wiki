@@ -12,7 +12,7 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 
 [[Installation]]
 
-[[Adding GitHub Wiki to Main Project]]
+[[Adding GitHub Wiki to Your IntelliJ Project]]
 
 [[Changing Boot JDK]]
 
