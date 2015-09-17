@@ -14,6 +14,8 @@ It also makes it easy to add images into your wiki repository which is not as co
     
 2. Clone the wiki to a subdirectory of your project. The wiki URL is your project URL's with `.wiki.git` at the end. For example idea-markdown URL is <https://github.com/vsch/idea-multimarkdown> its wiki git repository is at `https://github.com/vsch/idea-multimarkdown.wiki.git`. I cloned it to the `idea-multimarkdown.wiki` subdirectory of the main project so that I can maintain these pages in the IDE using the plugin, while working on the plugin's source. 
 
+    Name the subdirectory with a `.wiki` suffix. MultiMarkdown uses this marker to treat all Markdown files below as GitHub wiki pages and not regular Markdown files.  
+
 3. You will now see the the wiki sub-module in your project. 
 4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to <kbd>Settings > Version Control</kbd>. IntelliJ is aptly named and it already detected an **Unregistered VCS Root** of the wiki subdirectory. Just click on the item for your wiki and then the <kbd>+</kbd> button at the bottom of the pane as in the image below:
 
@@ -33,9 +35,9 @@ I found the easiest way to add images is to take a screenshot, then drag-drop-co
 
 Don't use the drag-drop-move from your desktop because the IDE will complain that the file is outside the project, which it is. Copy it and add it to source control. 
 
-To refer to the image files in your wiki folder use the img markdown syntax `![alt text](img/image-file-name.png)` for an image file named `image-file-name.png`. 
-
 You can organize your images by creating an `img` sub-directory under your wiki folder in the IDE and moving all your images into it. Refer to these images from the wiki pages via the img markdown syntax `![alt text](img/image-file-name.png)`. Having the images in a separate directory will clean up the main wiki folder.
+
+To refer to the image files in your wiki folder use the img markdown syntax. For example, for an image file named `image-file-name.png` located in `img` directory the link would be `![alt text](img/image-file-name.png)`. 
 
 #### Moving images and updating references
 
