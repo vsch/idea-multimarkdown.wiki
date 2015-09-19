@@ -1,0 +1,66 @@
+- [x] add a PSIBuilder compatible parser and implement expected functionality:
+- [x] for wiki links
+    - [x] missing link reference annotations
+    - [x] link code completion for wiki pages
+    - [x] goto link target
+    - [x] file move/rename to change reference links to new name/location
+    - [x] find usages of references
+    - [x] annotation of missing link targets
+    - [x] quick fixes for: missing targets, links with - instead of space, files with space instead of dash, character case mismatch between link and file, unreachable link (outside the wiki home directory)
+- [ ] for image links
+    - [ ] file move/rename to change reference links to new name/location
+    - [ ] find usages of references
+    - [ ] link code completion
+    - [ ] annotation of missing link targets
+    - [ ] quick fixes for: missing targets, links to non-image targets
+- [ ] for explicit links
+    - [ ] file move/rename to change reference links to new name/location
+    - [ ] find usages of references
+    - [ ] link code completion for images
+    - [ ] annotation of missing link targets
+    - [ ] annotation of unused references
+- [ ] for references
+    - [ ] find usages of references
+    - [ ] code folding for link references
+    - [ ] renaming of link references
+    - [ ] annotation of unused references
+    - [ ] annotation of missing reference targets
+    - [ ] quick fixes for: missing targets, unused references
+- [ ] for reference links
+    - [ ] goto reference
+    - [ ] file move/rename to change reference links to new name/location
+    - [ ] find usages of references
+    - [ ] link code completion
+    - [ ] annotation of missing references
+    - [ ] code completion of link targets
+    - [ ] code completion of link references
+- [ ] for reference images
+    - [ ] goto reference
+    - [ ] file move/rename to change reference links to new name/location
+    - [ ] find usages of references
+    - [ ] link code completion
+    - [ ] annotation of missing references
+    - [ ] code completion of link references
+- [ ] for abbreviations
+    - [ ] find usages of abbreviations in text
+    - [ ] tooltips for abbreviations in source
+    - [ ] go to definition for abbreviations
+    - [ ] renaming of link references
+    - [ ] annotation of unused abbreviations
+- [ ] Live templating on typing `[`
+    - [ ] task list items: after a bullet list marker should insert `[ ]` on space or `[x]` on x or X. 
+    - [ ] wiki links: should insert `[[]]`, leave the cursor inside and open completions. 
+    - [ ] explicit liks: should insert `[]()` leave cursor inside `[]` for the first completion, then move between `()` and open link completions for links
+    - [ ] explicit image links, same as above but insert `![]()`
+    - [ ] references: insert `[]:`, leave cursor inside brackets, then move cursor  after `:`. 
+    - [ ] abbreviations: insert `*[]:`, leave cursor inside brackets, then move cursor  after `:`. 
+- [ ] document tree structure display
+- [ ] code completion of anchor block references
+- [ ] code completion of tables (insert table of x columns by y rows with blank header and body columns)
+- [ ] code formatting
+    - [ ] format fix indentations (to multiples of 4 or align with parent where possible)
+    - [ ] format tables to expand/contract all columns to reflect the column sizes and alignment
+- [ ] code refactoring
+    - [ ] convert HTML table to/from MultiMarkdown table
+    - [ ] renumber ordered list items to reflect position 
+    - [ ] group/move references to top/bottom of file
