@@ -15,7 +15,8 @@
     - [ ] quick fixes for: missing targets, links to non-image targets
 - [ ] for explicit links
     - [ ] file move/rename to change reference links to new name/location
-    - [ ] find usages of references
+    - [ ] targets to anchor liks of headers should be considered as references  
+    - [ ] find usages of references both to files and anchor links
     - [ ] link code completion for images
     - [ ] annotation of missing link targets
     - [ ] annotation of unused references
@@ -51,6 +52,7 @@
     - [ ] task list items: after a bullet list marker should insert `[ ]` on space or `[x]` on x or X. 
     - [ ] wiki links: should insert `[[]]`, leave the cursor inside and open completions. 
     - [ ] explicit liks: should insert `[]()` leave cursor inside `[]` for the first completion, then move between `()` and open link completions for links
+    - [ ] explicit liks: whose target starts with `#` should offer link completion based on the text in `[]` and the available anchor links in the file.
     - [ ] explicit image links, same as above but insert `![]()`
     - [ ] references: insert `[]:`, leave cursor inside brackets, then move cursor  after `:`. 
     - [ ] abbreviations: insert `*[]:`, leave cursor inside brackets, then move cursor  after `:`. 

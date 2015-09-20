@@ -13,8 +13,11 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 
 [[Adding GitHub Wiki to Your IntelliJ Project]]
 
+[[Customizing HTML Preview]]
+
 [[Changing Boot JDK]]
+
+[[Feature Todo List]]
 
 [[Troubleshooting JavaFx WebView]]
 
-[[Feature Todo List]]
