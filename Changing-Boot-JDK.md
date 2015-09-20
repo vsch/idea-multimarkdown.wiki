@@ -5,7 +5,7 @@ For later products, starting with build 141 (not sure about the exact build cuto
 
 |Product|Boot JDK Config File|
 |-------|--------------------|
-|InjelliJ IDEA Ultimate & Community Edition| `idea.jdk`|
+|IntelliJ IDEA Ultimate & Community Edition| `idea.jdk`|
 |PhpStorm| `phpstorm.jdk`|
 |WebStorm| `webstorm.jdk`|
 |PyCharm| `pycharm.jdk`|

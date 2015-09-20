@@ -1,5 +1,5 @@
 
-GitHub wiki pages can be added as a submodule of the main project and you will then be able to maintain the wiki in the IDE and use the MultiMarkdown plugin for editing and previewing.
+GitHub wiki pages can be added as a sub-module of the main project and you will then be able to maintain the wiki in the IDE and use the MultiMarkdown plugin for editing and previewing.
 
 The IntelliJ IDE's commit and push will update your GitHub Wiki Pages. 
 
@@ -9,7 +9,7 @@ It also makes it easy to add images into your wiki repository which is not as co
 
 1. If you don't already have a GitHub wiki for your project (this you do on GitHub):
     1. Enable wiki's in the project settings by clicking the settings tab ![settings tab image](img/github-settings-tab.png)
-    2. Create the wiki by clicking on the wiki tab ![wiki tab image](img/github-wiki-tab.png) in your repositiory.
+    2. Create the wiki by clicking on the wiki tab ![wiki tab image](img/github-wiki-tab.png) in your repository.
     3. Save the page.
     
 2. Clone the wiki to a subdirectory of your project. The wiki URL is your project URL's with `.wiki.git` at the end. For example idea-markdown URL is <https://github.com/vsch/idea-multimarkdown> its wiki git repository is at `https://github.com/vsch/idea-multimarkdown.wiki.git`. I cloned it to the `idea-multimarkdown.wiki` subdirectory of the main project so that I can maintain these pages in the IDE using the plugin, while working on the plugin's source. 
@@ -25,7 +25,7 @@ It also makes it easy to add images into your wiki repository which is not as co
              
 You can now rename files, drop images from your desktop and add these images to your wiki. When you commit your changes your GitHub wiki will be updated. Any changes made on the GitHub site will need to be pulled into the wiki on your repository.            
 
-In the plugin HTML Preview tab cliking on a Wiki Link for a file in your project will open the markdown file in the IDE so you can edit it or view it on the preview tab.
+In the plugin HTML Preview tab clicking on a Wiki Link for a file in your project will open the markdown file in the IDE so you can edit it or view it on the preview tab.
 
 Links that are missing or incorrect will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]]. 
 
@@ -47,8 +47,8 @@ To change all image references from the root wiki folder to the `img` sub-folder
 
 1. Select the wiki root folder of your project by clicking on it 
 2. Use the menu <kbd>Edit > Find > Replace in path...</kbd> or the shortcut for this operation
-3. Type `(\!\[.*\]\()([^: /]+)(\)` for `Text to find:` textbox, only images whose link does not contain spaces ` `, colons `:` or slashes `/` will be changed. 
-4. Type `$1img/$2$3` for `Replace with:` textbox.  
+3. Type `(\!\[.*\]\()([^: /]+)(\)` for `Text to find:` text box, only images whose link does not contain spaces ` `, colons `:` or slashes `/` will be changed. 
+4. Type `$1img/$2$3` for `Replace with:` text box.  
 5. Set other options as per image below and hit <kbd>Find</kbd>. 
 
 ![Replace in path dialog](img/rename-img-references.png)
