@@ -1,9 +1,9 @@
 
 idea-multimarkdown is a plugin providing **[Markdown](http://daringfireball.net/projects/markdown) language support for [IntelliJ IDEA](http://www.jetbrains.com/idea), [RubyMine](http://www.jetbrains.com/ruby), [PhpStorm](http://www.jetbrains.com/phpstorm), [WebStorm](http://www.jetbrains.com/webstorm), [PyCharm](http://www.jetbrains.com/pycharm), [AppCode](http://www.jetbrains.com/objc) and [Android Studio](http://developer.android.com/sdk/installing/studio.html).**
 
-**You can download it on the [JebBrains plugin page](https://plugins.jetbrains.com/plugin?pr=&pluginId=7896).**
+**You can download it on the [JetBrains plugin page](https://plugins.jetbrains.com/plugin?pr=&pluginId=7896).**
 
-The aim of this plugin is to be able to generate an HTML preview so that it is close to how the page will look on GitHub. GitHub may recognize variants of Markdown syntax that this plugin will not and vice versa. This is due to the parser differences and the fact that GitHub has a few syntax modifications that conflict with original Markdown spec. 
+The aim of this plugin is to be able to generate an HTML preview so that it is close to how the page will look on GitHub. GitHub may recognize variants of Markdown syntax that this plugin will not and vice versa. This is due to the parser differences and the fact that GitHub has a few syntax modifications that conflict with original Markdown spec.
 
 This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://github.com/sirthias) with a few extensions added to make the rendering of GFM more faithful.
 
