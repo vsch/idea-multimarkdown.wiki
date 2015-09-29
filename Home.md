@@ -3,7 +3,7 @@ idea-multimarkdown is a plugin providing **[Markdown](http://daringfireball.net/
 
 **You can download it on the [JetBrains plugin page](https://plugins.jetbrains.com/plugin?pr=&pluginId=7896).**
 
-The aim of this plugin is to be able to generate an HTML preview so that it is close to how the page will look on GitHub. GitHub may recognize variants of Markdown syntax that this plugin will not and vice versa. This is due to the parser differences and the fact that GitHub has a few syntax modifications that conflict with original Markdown spec. 
+The aim of this plugin is to be able to generate an HTML preview so that it is close to how the page will look on GitHub. GitHub may recognize variants of Markdown syntax that this plugin will not and vice versa. This is due to the parser differences and the fact that GitHub has a few syntax modifications that conflict with original Markdown spec.
 
 This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://github.com/sirthias) with a few extensions added to make the rendering of GFM more faithful.
 

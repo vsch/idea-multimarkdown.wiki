@@ -7,6 +7,7 @@
     - [x] find usages of references
     - [x] annotation of missing link targets
     - [x] quick fixes for: missing targets, links with - instead of space, files with space instead of dash, character case mismatch between link and file, unreachable link (outside the wiki home directory)
+    - [ ] inspections needed
 - [ ] for image links
     - [ ] file move/rename to change reference links to new name/location
     - [ ] find usages of references
@@ -14,6 +15,7 @@
     - [ ] alt-text code completion by using the link file name to derive the text (similar to wiki link page ref to file name conversion)
     - [ ] annotation of missing link targets
     - [ ] quick fixes for: missing targets, links to non-image targets
+    - [ ] inspections TBD
 - [ ] for explicit links
     - [ ] file move/rename to change reference links to new name/location
     - [ ] targets to anchor links of headers should be considered as references  

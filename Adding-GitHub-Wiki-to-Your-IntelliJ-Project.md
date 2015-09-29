@@ -39,6 +39,8 @@ You can organize your images by creating an `img` sub-directory under your wiki 
 
 To refer to the image files in your wiki folder use the img markdown syntax. For example, for an image file named `image-file-name.png` located in `img` directory the link would be `![alt text](img/image-file-name.png)`. 
 
+**NOTE** For the `Home` page you will need to include the full URL to your wiki for your images. The `Home` page will not show any images that have a relative path.
+
 #### Moving images and updating references
 
 If you want to move existing images from the root wiki folder then use the IDE's change in files feature and use Regular expression to rename all your image references. (Refactoring implementation that will automatically change all the references to the moved images is on a high priority list.)  
