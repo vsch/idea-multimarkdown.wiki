@@ -27,7 +27,7 @@ You can now rename files, drop images from your desktop and add these images to 
 
 In the plugin HTML Preview tab clicking on a Wiki Link for a file in your project will open the markdown file in the IDE so you can edit it or view it on the preview tab.
 
-Links that are missing or incorrect will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]]. 
+Links that are missing or incorrect, `[[Missing Page Link]]` will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]]. They will also highlight as Unknown Symbol in the markdown text file. For example: ![missing-link.png](img/missing-link.png).          
 
 ### Adding Images 
 
@@ -39,7 +39,7 @@ You can organize your images by creating an `img` sub-directory under your wiki 
 
 To refer to the image files in your wiki folder use the img markdown syntax. For example, for an image file named `image-file-name.png` located in `img` directory the link would be `![alt text](img/image-file-name.png)`. 
 
-**NOTE** For the `Home` page you will need to include the full URL to your wiki for your images. The `Home` page will not show any images that have a relative path.
+**NOTE** For the `Home` page you will need to include the full URL to your wiki for your images. The `Home` page will not show any images that have a relative path, at least on GitHub.
 
 #### Moving images and updating references
 
@@ -62,6 +62,8 @@ To change all image references from the root wiki folder to the `img` sub-folder
 The page title is the file name with dashes `-` changed to spaces and the `.md` extension removed. It is automatically added by GitHub so you should not have an H1 header on the page. The plugin at the moment does not do this but it soon will.  
 
 You create links that refer to other pages by using the Wiki Link format: `[[Page Name]]`. GitHub converts this to a link to the HTML page of the markdown wiki page, with spaces changed to `-`. The plugin will automatically convert it to a markdown file reference, also with spaced changed to `-`.    
+
+To reference anchor links in pages just add the # after the page name `[[Page Name#anchor-name]]` if you want the link text to be different from the page link add it after `|` in the wiki link, `[[Page Name|Page Link Text]]` or if it has an anchor `[[Page Name#anchor-name|Page Link Text]]`
 
 #### Custom Footer
 
