@@ -20,6 +20,8 @@ It also makes it easy to add images into your wiki repository which is not as co
 4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to <kbd>Settings > Version Control</kbd>. IntelliJ is aptly named and it already detected an **Unregistered VCS Root** of the wiki subdirectory. Just click on the item for your wiki and then the <kbd>+</kbd> button at the bottom of the pane as in the image below:
 
     ![vcs-settings-add-submodule.png](img/vcs-settings-add-submodule.png) 
+    
+5. Make sure you have `GitHub syntax` check box selected in <kbd>Settings > Other Settings > MultiMarkdown > Markdown Extensions</kbd>. GitHub's wiki links, with optional link text, have link text come before the link address in wiki links, which is reversed from Creole wiki link syntax. GitHub syntax is either `[[Link Text and Address]]` or `[[Link Text|Link Address]]`.
 
 ## Maintaining wiki in the IDE
              
@@ -27,7 +29,7 @@ You can now rename files, drop images from your desktop and add these images to 
 
 In the plugin HTML Preview tab clicking on a Wiki Link for a file in your project will open the markdown file in the IDE so you can edit it or view it on the preview tab.
 
-Links that are missing or incorrect will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]]. 
+Links that are missing or incorrect, `[[Missing Page Link]]` will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]]. They will also highlight as Unknown Symbol in the markdown text file. For example: ![missing-link.png](img/missing-link.png).          
 
 ### Adding Images 
 
@@ -39,7 +41,7 @@ You can organize your images by creating an `img` sub-directory under your wiki 
 
 To refer to the image files in your wiki folder use the img markdown syntax. For example, for an image file named `image-file-name.png` located in `img` directory the link would be `![alt text](img/image-file-name.png)`. 
 
-**NOTE** For the `Home` page you will need to include the full URL to your wiki for your images. The `Home` page will not show any images that have a relative path.
+**NOTE** For the `Home` page you will need to include the full URL to your wiki for your images. The `Home` page will not show any images that have a relative path, at least on GitHub.
 
 #### Moving images and updating references
 
@@ -57,11 +59,15 @@ To change all image references from the root wiki folder to the `img` sub-folder
 
 ### File Naming Convensions 
 
-#### Pages, Titles and Links
+#### Page, Link address and text
 
 The page title is the file name with dashes `-` changed to spaces and the `.md` extension removed. It is automatically added by GitHub so you should not have an H1 header on the page. The plugin at the moment does not do this but it soon will.  
 
 You create links that refer to other pages by using the Wiki Link format: `[[Page Name]]`. GitHub converts this to a link to the HTML page of the markdown wiki page, with spaces changed to `-`. The plugin will automatically convert it to a markdown file reference, also with spaced changed to `-`.    
+
+To reference anchor links in pages just add the # after the page name `[[Page Name#anchor-name]]` if you want the link text to be different from the page link add it after `|` in the wiki link, `[[Page Link Text|Page Name]]` or if it has an anchor `[[Page Link Text|Page Name#anchor-name]]`
+
+Anchors are created automatically with spaces and non-alphanumeric characters changed `-` with consecutive dashes changed to a single one and all characters lowercase. GitHub is more fancy with its anchor naming and changes all non-alpha characters to -, keeping duplicates, and appending a numeric sequence to anchors that would otherwise be identical. matching GitHub's anchor generation is on the todo list. 
 
 #### Custom Footer
 
