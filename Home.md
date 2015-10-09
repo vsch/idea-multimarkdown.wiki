@@ -23,4 +23,4 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 
 [sub topic](sub-topic)
 
-[topic/sub topic](topic/sub-topic.md)
+[topic/sub topic](topic/sub-topic)
