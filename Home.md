@@ -21,4 +21,4 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 
 [[Troubleshooting JavaFx WebView]]
 
-[topic/sub topic](topic/sub-topic)
+[topic/sub topic](topic/sub-topic.md)
