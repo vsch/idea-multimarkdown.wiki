@@ -31,9 +31,13 @@ In the plugin HTML Preview tab clicking on a Wiki Link for a file in your projec
 
 Links that are missing or incorrect, `[[Missing Page Link]]` will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]]. They will also highlight as Unknown Symbol in the markdown text file. For example: ![missing-link.png](img/missing-link.png).          
 
-GitHub Wiki links with optional link text are the reverse of Creole's `[[Link text|Link address]]`. You can also append an anchor reference to the end of the link address via the `#`.
+### GitHub wiki link caveats
 
-GitHub wiki link addresses cannot contain `/`, more accurately `/` will be changed to `-` in the rendered HTML href attribute. This means that you cannot put sub-directory refernces into the wiki links. All links resolve strictly by page name, even if these pages are located in sub-directories. This means that all your wiki pages must have unique names in order to be resolvable. Pages with duplicate names will resolve, as far as I can tell to the page closest to the wiki Home folder.
+GitHub Wiki links with optional link text are the reverse of Creole's `[[Link text|Link address]]`. You can also append an anchor reference to the end of the link address via the `#`. If you get the order wrong an the link text resolves to a page then a quick fix will be offered to swap the text and address parts.
+
+GitHub wiki link addresses cannot contain `/`, more accurately `/` will be changed to `-` in the rendered HTML href attribute. This means that you cannot put sub-directory refernces into the wiki links. All links resolve strictly by page name, even if these pages are located in sub-directories. This means that all your wiki pages must have unique names in order to be resolvable. Pages with duplicate names will resolve, as far as I can tell, to the first page, alphabetically sorted by relative path from the wiki home directory. This behaviour is duplicated by the plugin for GitHub wiki pages.
+
+When you have duplicate matching pages you will get a warning annotation with some quick fixes to rename conflicting duplicate targets.
 
 ### Adding Images 
 
