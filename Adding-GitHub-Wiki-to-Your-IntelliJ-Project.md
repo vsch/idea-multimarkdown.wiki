@@ -31,17 +31,21 @@ In the plugin HTML Preview tab clicking on a Wiki Link for a file in your projec
 
 Links that are missing or incorrect, `[[Missing Page Link]]` will show up in the HTML Preview tab in red. Like this: [[Missing Page Link]]. They will also highlight as Unknown Symbol in the markdown text file. For example: ![missing-link.png](img/missing-link.png).          
 
+GitHub Wiki links with optional link text are the reverse of Creole's `[[Link text|Link address]]`. You can also append an anchor reference to the end of the link address via the `#`.
+
+GitHub wiki link addresses cannot contain `/`, more accurately `/` will be changed to `-` in the rendered HTML href attribute. This means that you cannot put sub-directory refernces into the wiki links. All links resolve strictly by page name, even if these pages are located in sub-directories. This means that all your wiki pages must have unique names in order to be resolvable. Pages with duplicate names will resolve, as far as I can tell to the page closest to the wiki Home folder.
+
 ### Adding Images 
 
 I found the easiest way to add images is to take a screenshot, then drag-drop-copy (by holding down (<kbd>Ctrl</kbd> or <kbd>⌘</kbd> depending on your OS) into the wiki sub-module right in the IDE and rename the file in the `Copy File` dialog that pops-up. 
 
-Don't use the drag-drop-move from your desktop because the IDE will complain that the file is outside the project, which it is. Copy it and add it to source control. 
+Don't use the drag-drop-move from your desktop because the IDE will complain that the file is outside the project, which it is. Copy it instead, using drag-drop-copy if you want, and add it to source control. 
 
-You can organize your images by creating an `img` sub-directory under your wiki folder in the IDE and moving all your images into it. Refer to these images from the wiki pages via the img markdown syntax `![alt text](img/image-file-name.png)`. Having the images in a separate directory will clean up the main wiki folder.
+You can organize your images by creating an `img` sub-directory, for example, under your wiki folder in the IDE and moving all your images into it. Refer to these images from the wiki pages via the img markdown syntax `![alt text](img/image-file-name.png)`. Having the images in a separate directory will clean up the main wiki folder.
 
 To refer to the image files in your wiki folder use the img markdown syntax. For example, for an image file named `image-file-name.png` located in `img` directory the link would be `![alt text](img/image-file-name.png)`. 
 
-**NOTE** For the `Home` page you will need to include the full URL to your wiki for your images. The `Home` page will not show any images that have a relative path, at least on GitHub.
+**NOTE** For the `Home` page you will need to include the full URL to your wiki for your images. The `Home` page will not show any images that have a relative path, at least until GitHub fixes the bug.
 
 #### Moving images and updating references
 
