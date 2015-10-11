@@ -20,3 +20,5 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 [[Feature Todo List]]
 
 [[Troubleshooting JavaFx WebView]]
+
+[[Troubleshooting GitHub Links]]
