@@ -4,7 +4,7 @@ Multiple vcs roots are supported. A file is considered under the vcs root that i
 
 The plugin reads the .git/config file searching for the remote origin URL. If one is found then this url is used to resolve files under this root. If the .git/config file is found but has no remote then no GitHub link resolution will be performed since these files don't have remote counterparts.
 
-git submodules can also be located in the main project .git directory with a .git file in the sub-module's root directory containing the redirect for the sub-module under the parent .git directory. The plugin will read the .git file that contains a redirect for a sub-module and attempt to find the remote url in the config file there.
+git sub-modules can also be located in the main project .git directory with a .git file in the sub-module's root directory containing the redirect for the sub-module under the parent .git directory. The plugin will read the .git file that contains a redirect for a sub-module and attempt to find the remote url in the config file there.
 
 If you have setup the remote URL in the .git/config without a .git extension, the plugin will not recognize this repository as having a remote. Just make sure that your remote url in the .git/config or sub-module config file has a url with a .git extension and http: or https: protocol prefix.
 
