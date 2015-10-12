@@ -1,12 +1,11 @@
 
 The plugin will work with versions as far back as build 133.1711, which is version 13.0 of IDEA. For standard HTML Preview rendering you can just install and use it. See [Installation Procedure](#installation-procedure)
 
-## Requirements
+### Requirements
 
 The plugin implements two HTML Preview rendering classes: old JEditorPane with HTMLEditorKit and new JavaFx WebView based preview. The JEditorPane preview is lightning fast and will run on JDK as old as 1.6 but has many HTML and CSS parsing limitations that make it impossible to get close to GitHub look and it was born long before retina displays were invented. Some of its elements look jagged on retina displays. That said, it will show the result but not exactly like GitHub. The JavaFx WebView based renderer is close to browser HTML, CSS and JavaScript implementation, retina aware but it does require that your IDE's boot JDK is 1.8.0u40 or later and is not a 'speed demon'. It does look good.
 
-Installation Procedure
-----------------------
+### Installation Procedure
 
 You can install the plugin two different ways:
 
