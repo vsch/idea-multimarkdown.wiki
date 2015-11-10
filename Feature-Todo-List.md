@@ -90,7 +90,7 @@
 
 #### Markdown source processing on save
 
-These will add ability to modify source on save to generate files with markdown extensions that the target parser cannot handle. The plugin will modify the source on file save so that the file will already contain the equivalent markdown source file on save.
+These will add ability to modify source on save to generate files with markdown extensions that the target parser cannot handle. The plugin will modify the source on save/reformat so that the file will contain source that will render equivalent results to the extension.
 
 - [ ] Removal of redundant trailing blanks to allow cleanup of trailing blanks where they are not significant to markdown syntax.
 
