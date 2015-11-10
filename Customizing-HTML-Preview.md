@@ -6,7 +6,7 @@ The customization process and effort will depend on whether you are customizing 
 
 The javaFX based preview tab is easier to customize because WebView is more compliant to the HTML, CSS and it includes JavaScript. Additionally, the CSS was split into: colors, layout and . You can include any, all or none of these in your custom CSS. If you include all then you will have full control over the presentation. If you include none then you override just a attributes. 
 
-Go to <kbd>Settings > Other Settings > MultiMarkdown > CSS Options</kbd> and select the 'Use Custom CSS' checkbox. 
+Go to <kbd>Preferences > Other Settings > MultiMarkdown > CSS Options</kbd> and select the 'Use Custom CSS' checkbox. 
 
 To load internal CSS copy to customize: Select the combination of Includes Colors, Includes Layout, Includes Hljs CSS and click on the `Load Internal CSS` button. The current color scheme selection (combo box or list for older IDEs) will determine which internal CSS is loaded. If the setting is `Application UI` then your application appearance scheme will determine the loaded CSS.  
 
@@ -22,7 +22,7 @@ You can also use [Adobe Brackets](http://brackets.io/) editor which will allow y
 
 Customizing the swing HTMLEditorKit preview tab can be done is more difficult. Many common and expected attributes are not supported and the only workaround that I found was to post process the generated HTML before passing it to the control for rendering. That said, colors in the old preview can be easily customized.
 
-Go to <kbd>Settings > Other Settings > MultiMarkdown > CSS Options</kbd> and select the 'Use Custom CSS' checkbox. 
+Go to <kbd>Preferences > Other Settings > MultiMarkdown > CSS Options</kbd> and select the 'Use Custom CSS' checkbox. 
 
 To load internal CSS copy to customize: click on the `Load Internal CSS` button. The current color scheme selection (combo box or list for older IDEs) will determine which internal CSS is loaded. If the setting is `Application UI` then your application appearance scheme will determine the loaded CSS.    
 
