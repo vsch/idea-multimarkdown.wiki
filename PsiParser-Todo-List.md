@@ -8,21 +8,20 @@
     - [x] annotation of missing link targets
     - [x] quick fixes for: missing targets, links with - instead of space, files with space instead of dash, character case mismatch between link and file, unreachable link (outside the wiki home directory)
     - [ ] inspections needed
-- [ ] for image links
-    - [ ] file move/rename to change reference links to new name/location
-    - [ ] find usages of references
-    - [ ] link code completion for link to in-project image files
-    - [ ] alt-text code completion by using the link file name to derive the text (similar to wiki link page ref to file name conversion)
-    - [ ] annotation of missing link targets
-    - [ ] quick fixes for: missing targets, links to non-image targets
+- [x] for image links
+    - [x] file move/rename to change reference links to new name/location
+    - [x] find usages of references
+    - [x] link code completion for link to in-project image files
+    - [x] alt-text code completion by using the link file name to derive the text (similar to wiki link page ref to file name conversion)
+    - [x] annotation of missing link targets
+    - [x] quick fixes for: missing targets, links to non-image targets
     - [ ] inspections TBD
-- [ ] for explicit links
-    - [ ] file move/rename to change reference links to new name/location
-    - [ ] targets to anchor links of headers should be considered as references  
-    - [ ] find usages of references both to files and anchor links
-    - [ ] link code completion for images
-    - [ ] annotation of missing link targets
-    - [ ] annotation of unused references
+- [x] for explicit links
+    - [x] file move/rename to change reference links to new name/location
+    - [x] targets to anchor links of headers should be considered as references  
+    - [x] find usages of references both to files and anchor links
+    - [x] link code completion for images
+    - [x] annotation of missing link targets
 - [ ] for references
     - [ ] find usages of references
     - [ ] code folding for link references
@@ -65,7 +64,8 @@
 - [ ] code formatting
     - [ ] format fix indentations (to multiples of 4 or align with parent where possible)
     - [ ] format tables to expand/contract all columns to reflect the column sizes and alignment
-- [ ] code refactoring
-    - [ ] convert HTML table to/from MultiMarkdown table
     - [ ] renumber ordered list items to reflect position 
     - [ ] group/move references to top/bottom of file
+- [ ] code refactoring
+    - [ ] convert HTML table to/from MultiMarkdown table
+    - [ ] change link/image to reference equivalent and vice-versa

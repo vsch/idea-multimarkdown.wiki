@@ -19,12 +19,17 @@
 - [ ] Add option to have the HTML page served by embedded server, so that firebug-lite can be used for debugging embedded js scripts and have greater inspection capabilities. Implement a server to serve pages out of memory or resource files. Files will be submitted by HTML Preview tabs based on instance and server will return a URL that uniquely identifies the page, css, fonts, etc. to be provided to JavaFx WebView.
 - [ ] match GitHub's automatic anchor id's so the #anchor completions will resolve identically to GitHub.
 
+- [ ] Add intention to change relative URL's to full external link URL on GitHub, accounting for location of source and targets being in the main repo or the wiki repo.
+- [ ] Add action to copy file's GitHub URL to the clipboard so that absolute links can be easily added. 
+- [ ] Add option to use GitHub URL's for link completions. (look into using smart completions for this since in markdown smart completions do not have much use).
+
+
 ### Auto Formatting to do
 
 - [ ] Auto format option for:
     - [ ] `Simulated Hard Wraps` by adding two spaces to the end of lines so that a break is generated on the target parser. Mutually exclusive with paragraph wrapping.
     - [ ] Paragraph wrapping of elements which allow lazy continuation to margin settings, if `Hard Wraps` or `Simulated Hard Wraps` options are not set
-    - [ ] Setext headers to automatically match the second line length to title:
+    - [ ] `Setext` headers to automatically match the second line length to title:
     
         ```
         Header 1 Text
@@ -99,7 +104,7 @@ These will add ability to modify source on save to generate files with markdown 
     ....
     ```
 
-- [ ] Simulated Abbreviation support for parsers that don't support the abbreviation extention `*[Abbr]: Expanded Abbreviation`. This is automatically updated on save and expanded for the HTML preview and text tabs. The abbreviation definition will be wrapped in an html comment `<!--<*[Abbr]: Expanded Abbreviation>-->` occurences of the abbreviated text will be replaced by a comment tag followed by an anchor link and collapsed to just the abbreviated text:
+- [ ] Simulated Abbreviation support for parsers that don't support the abbreviation extension `*[Abbr]: Expanded Abbreviation`. This is automatically updated on save and expanded for the HTML preview and text tabs. The abbreviation definition will be wrapped in an html comment `<!--<*[Abbr]: Expanded Abbreviation>-->` occurrences of the abbreviated text will be replaced by a comment tag followed by an anchor link and collapsed to just the abbreviated text:
 
     ```
     <!--<[ABBR]>--><a href="#" title="Expanded Abbreviation" style="text-decoration: none">Abbr</a>

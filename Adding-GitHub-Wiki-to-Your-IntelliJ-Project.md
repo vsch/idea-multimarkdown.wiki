@@ -17,11 +17,11 @@ It also makes it easy to add images into your wiki repository which is not as co
     Name the subdirectory with a `.wiki` suffix. MultiMarkdown uses this marker to treat all Markdown files below as GitHub wiki pages and not regular Markdown files.  
 
 3. You will now see the the wiki sub-module in your project. 
-4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to <kbd>Settings > Version Control</kbd>. IntelliJ is aptly named and it already detected an **Unregistered VCS Root** of the wiki subdirectory. Just click on the item for your wiki and then the <kbd>+</kbd> button at the bottom of the pane as in the image below:
+4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to <kbd>Preferences > Version Control</kbd>. IntelliJ is aptly named and it already detected an **Unregistered VCS Root** of the wiki subdirectory. Just click on the item for your wiki and then the <kbd>+</kbd> button at the bottom of the pane as in the image below:
 
     ![vcs-settings-add-submodule.png](img/vcs-settings-add-submodule.png) 
     
-5. Make sure you have `GitHub syntax` check box selected in <kbd>Settings > Other Settings > MultiMarkdown > Markdown Extensions</kbd>. GitHub's wiki links, with optional link text, have link text come before the link address in wiki links, which is reversed from Creole wiki link syntax. GitHub syntax is either `[[Link Text and Address]]` or `[[Link Text|Link Address]]`.
+5. Make sure you have `GitHub syntax` check box selected in <kbd>Preferences > Other Settings > MultiMarkdown > Markdown Extensions</kbd>. GitHub's wiki links, with optional link text, have link text come before the link address in wiki links, which is reversed from Creole wiki link syntax. GitHub syntax is either `[[Link Text and Address]]` or `[[Link Text|Link Address]]`.
 
 ## Maintaining wiki in the IDE
              
@@ -35,7 +35,7 @@ Links that are missing or incorrect, `[[Missing Page Link]]` will show up in the
 
 GitHub Wiki links with optional link text are the reverse of Creole's `[[Link text|Link address]]`. You can also append an anchor reference to the end of the link address via the `#`. If you get the order wrong an the link text resolves to a page then a quick fix will be offered to swap the text and address parts.
 
-GitHub wiki link addresses cannot contain `/`, more accurately `/` will be changed to `-` in the rendered HTML href attribute. This means that you cannot put sub-directory refernces into the wiki links. All links resolve strictly by page name, even if these pages are located in sub-directories. This means that all your wiki pages must have unique names in order to be resolvable. Pages with duplicate names will resolve, as far as I can tell, to the first page, alphabetically sorted by relative path from the wiki home directory. This behaviour is duplicated by the plugin for GitHub wiki pages.
+GitHub wiki link addresses cannot contain `/`, more accurately `/` will be changed to `-` in the rendered HTML href attribute. This means that you cannot put sub-directory references into the wiki links. All links resolve strictly by page name, even if these pages are located in sub-directories. This means that all your wiki pages must have unique names in order to be resolvable. Pages with duplicate names will resolve, as far as I can tell, to the first page, alphabetically sorted by relative path from the wiki home directory. This behaviour is duplicated by the plugin for GitHub wiki pages.
 
 When you have duplicate matching pages you will get a warning annotation with some quick fixes to rename conflicting duplicate targets.
 
@@ -49,11 +49,11 @@ You can organize your images by creating an `img` sub-directory, for example, un
 
 To refer to the image files in your wiki folder use the img markdown syntax. For example, for an image file named `image-file-name.png` located in `img` directory the link would be `![alt text](img/image-file-name.png)`. 
 
-**NOTE** For the `Home` page you will need to include the full URL to your wiki for your images. The `Home` page will not show any images that have a relative path, at least until GitHub fixes the bug.
+**NOTE** For the `Home` page you will need to include the full GitHub URL to images in your wiki. The `Home` page will not show any images that have a relative path, at least until GitHub fixes the bug. This means you need to use `http://` or `https://` prefix for all images on the home page. 
 
 #### Moving images and updating references
 
-If you want to move existing images from the root wiki folder then use the IDE's change in files feature and use Regular expression to rename all your image references. (Refactoring implementation that will automatically change all the references to the moved images is on a high priority list.)  
+If you want to move existing images from the root wiki folder then use the IDE's change in files feature and use Regular expression to rename all your image references. **Automatic changes to references for the moved images is only available in the enhanced version of the plugin**, which requires purchasing a license or getting a 30-day free. [idea-multimarkdown enhanced](http://vladsch.com/product/multimarkdown)  
 
 To change all image references from the root wiki folder to the `img` sub-folder:
 

@@ -9,9 +9,9 @@ The plugin implements two HTML Preview rendering classes: old JEditorPane with H
 
 You can install the plugin two different ways:
 
-1. download the plugin from [IntelliJ MultiMarkdown plugin](https://plugins.jetbrains.com/plugin?pr=&pluginId=7896) page and install it from disk via <kbd>Settings > Plugins</kbd> and clicking on <kbd>Install plugin from disk...</kbd>
+1. download the plugin from [IntelliJ MultiMarkdown plugin](https://plugins.jetbrains.com/plugin?pr=&pluginId=7896) page and install it from disk via <kbd>Preferences > Plugins</kbd> and clicking on <kbd>Install plugin from disk...</kbd>
 
-2. Go to <kbd>Settings > Plugins</kbd> and clicking on <kbd>Browse Repositories...</kbd> 
+2. Go to <kbd>Preferences > Plugins</kbd> and clicking on <kbd>Browse Repositories...</kbd> 
     1. Select MultiMarkdown from the list of plugins. You can type 'markdown' into the search field to limit the list of plugins.
     2. In the right hand information panel click the install button ![button image](img/plugin-install-button.png).
 
