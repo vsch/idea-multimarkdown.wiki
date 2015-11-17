@@ -53,7 +53,7 @@ To refer to the image files in your wiki folder use the img markdown syntax. For
 
 #### Moving images and updating references
 
-If you want to move existing images from the root wiki folder then use the IDE's change in files feature and use Regular expression to rename all your image references. **Automatic changes to references for the moved images is only available in the enhanced version of the plugin**, which requires purchasing a license or getting a 30-day free. [idea-multimarkdown enhanced](http://vladsch.com/product/multimarkdown)  
+If you want to move existing images from the root wiki folder then use the IDE's change in files feature and use Regular expression to rename all your image references. **Automatic changes to references for the moved images is only available in the enhanced version of the plugin**, which requires purchasing a license or getting a 30-day free trial. [idea-multimarkdown enhanced](http://vladsch.com/product/multimarkdown)  
 
 To change all image references from the root wiki folder to the `img` sub-folder:
 
