@@ -32,6 +32,6 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 
 ![Screen Shot Source Preview Large](wiki/img/ScreenShot_source_preview_Large.png)    
 
-![Screen Shot Jfx Webview](../raw/master/assets/images/ScreenShot_jfx_webview.png)
+![Screen Shot Jfx Webview](raw/master/assets/images/ScreenShot_jfx_webview.png)
 
 ![Screen Shot Html](wiki/img/ScreenShot_html.png)
