@@ -35,7 +35,7 @@ The basic version does all the link validation for wiki links only. The enhanced
 
 ### GitHub wiki link caveats
 
-GitHub Wiki links with optional link text are the reverse of Creole's `[[Link text|Link address]]`. You can also append an anchor reference to the end of the link address via the `#`. If you get the order wrong an the link text resolves to a page then a quick fix will be offered to swap the text and address parts.
+GitHub Wiki links with optional link text are the reverse of Creole's `[[Link text|Link address]]`. You can also append an anchor reference to the end of the link address via the `#`. If you get the order wrong and the link text resolves to a page then a quick fix will be offered to swap the text and address parts.
 
 GitHub wiki link addresses cannot contain `/`, more accurately `/` will be changed to `-` in the rendered HTML href attribute. This means that you cannot put sub-directory references into the wiki links. All links resolve strictly by page name, even if these pages are located in sub-directories. This means that all your wiki pages must have unique names in order to be resolvable. Pages with duplicate names will resolve, as far as I have tested, to the first page, alphabetically sorted by path. Note that this means that a page with .mardown extension will match before one that has a .md extension, if the file paths are the same. 
 
