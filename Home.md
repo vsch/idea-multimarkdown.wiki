@@ -23,11 +23,13 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 
 [[Feature Todo List]]
 
-#### Troubleshooting
+#### Troubleshooting Common Problems
 
-- [[JavaFx WebView|Troubleshooting JavaFx WebView]] 
-- [[Git Hub Links|Troubleshooting GitHub Links]]
-
+- [[Markdown Documents Have Light Background Patches|Troubleshooting Common Problems#markdown-documents-have-light-background-patches]]
+- [[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-now-working]] 
+- [[GitHub Links Do Not Work|Troubleshooting Common Problems#github-links-do-not-work]]
+- [[IDE Crashes or Hangs After New Version of the Plugin Is Installed|Troubleshooting Common Problems#ide-crashes-or-hangs-after-new-version-of-the-plugin-is-installed]]
+                  
 #### Screen Shots
 
 ![Screen Shot Source Preview Large](wiki/img/ScreenShot_source_preview_Large.png)    
