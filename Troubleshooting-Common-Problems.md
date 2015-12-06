@@ -2,11 +2,11 @@
 
 This is caused by an incorrect parent scheme setting in your custom scheme. The custom scheme file can be found in the `color` subdirectory of the JetBrains product you are using and the file will have the name of your scheme and a `.icls` extension.
 
-For a dark scheme the first line should have Darcula as the `parent_scheme` attribute: `<scheme name="YourSchemeName" version="142" parent_scheme="Default">`.
+For a dark scheme the first line should have Darcula as the `parent_scheme` attribute: `<scheme name="YourSchemeName" version="142" parent_scheme="Darcula">`.
  
-If it is `Default` then you need to change `parent_scheme="Default"` to `parent_scheme="Default"`. Otherwise, the IDE uses the wrong default colors from the plugin default color map. This would also affect other custom language plugins not just idea-multimarkdown.
+If it is `Default` then you need to change `parent_scheme="Default"` to `parent_scheme="Darcula"`. Otherwise, the IDE uses the wrong default colors from the plugin default color map. This would also affect other custom language plugins not just idea-multimarkdown.
 
-Here is an example of a custom dark scheme with `parent_scheme="Default"` on the left and `parent_scheme="Default"`
+Here is an example of a custom dark scheme with `parent_scheme="Default"` on the left and `parent_scheme="Darcula"`
 
 ![Screen Shot Wrong Parent Scheme](img/ScreenShot_wrong_parent_scheme.png)
 
