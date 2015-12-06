@@ -66,7 +66,7 @@ You can organize your images by creating an `img` sub-directory, for example, un
 
 To refer to the image files in your wiki folder use the img markdown syntax. For example, for an image file named `image-file-name.png` located in `img` directory the link would be `![alt text](img/image-file-name.png)`.
 
-**NOTE** For the `Home` page you will need to include the full GitHub URL to images in your wiki or add `wiki/` prefix to all relative image link addresses. The `Home` page resolves image link addresses relative to the main repository URI not the wiki URI. The rest of the wiki pages behave more intuitively.
+**NOTE** For the `Home` page you will need to include the either full GitHub URL to images in your wiki or add `wiki/` prefix to all relative image link addresses. The `Home` page resolves image link addresses relative to the main repository URI not the wiki URI. For the example above the link in the wiki home page should be `![alt text](wiki/img/image-file-name.png)`. The rest of the wiki pages behave more intuitively. If you use use the plugin's link address completion then all these details are handled by the plugin.
 
 #### Moving images and updating references
 
