@@ -6,7 +6,7 @@ For a dark scheme the first line should have Darcula as the `parent_scheme` attr
  
 If it is `Default` then you need to change `parent_scheme="Default"` to `parent_scheme="Darcula"`. Otherwise, the IDE uses the wrong default colors from the plugin default color map. This would also affect other custom language plugins not just idea-multimarkdown.
 
-Here is an example of a custom dark scheme with `parent_scheme="Default"` on the left and `parent_scheme="Darcula"`
+Here is an example of a custom dark scheme with `parent_scheme="Default"` on the left and `parent_scheme="Darcula"` on the right:
 
 ![Screen Shot Wrong Parent Scheme](img/ScreenShot_wrong_parent_scheme.png)
 
