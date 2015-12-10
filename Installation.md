@@ -17,7 +17,7 @@ You can install the plugin two different ways:
 
 3. Restart the IDE
 
-4. You should see the MultiMarkdown icon ![icon image](../raw/master/src/main/resources/com/vladsch/idea/multimarkdown/multimarkdown.png) on all Markdown files in your project.
+4. You should see the MultiMarkdown icon ![icon image](../raw/master/src/main/resources/com/vladsch/idea/multimarkdown/icons/multimarkdown.png) on all Markdown files in your project.
 
 ### Additional Steps to get the new Preview 
 
