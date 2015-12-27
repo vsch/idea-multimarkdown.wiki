@@ -17,7 +17,7 @@ You can install the plugin two different ways:
 
 3. Restart the IDE
 
-4. You should see the MultiMarkdown icon ![icon image](../raw/master/src/main/resources/com/vladsch/idea/multimarkdown/multimarkdown.png) on all Markdown files in your project.
+4. You should see the MultiMarkdown icon ![icon image](../raw/master/resources/com/vladsch/idea/multimarkdown/icons/multimarkdown.png) on all Markdown files in your project.
 
 ### Additional Steps to get the new Preview 
 
@@ -27,4 +27,4 @@ You **cannot** get the new preview if the boot JDK is the **IDEA bundled JDK**, 
 
 To change the boot JDK please refer to the [[Changing Boot JDK]] instructions.
 
-If you installed the plugin but are experiencing problems please see the [[Troubleshooting JavaFx WebView]] guide.
+If you installed the plugin but are experiencing problems please see the [[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-now-working]] guide.
