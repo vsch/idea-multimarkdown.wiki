@@ -27,6 +27,13 @@
     - [x] annotation of missing link targets
     - [x] absolute/relative address toggle 
     - [x] explicit to wiki where possible 
+- [ ] language injections
+    - [x] fenced code blocks with language after the fenced code marker
+    - [x] fenced code blocks without language after the fenced code marker to take temporary language injection
+        - [x] language completions
+    - [x] html blocks
+    - [ ] configuration for fenced code blocks to add prefix/suffix per language and block content to setup the right context for the code fragment so it does not generate unnecessary syntax errors
+    - [ ] configuration to add alias names for languages to make them compatible with server highlight processor
 - [ ] for references
     - [ ] find usages of references
     - [ ] code folding for link references
