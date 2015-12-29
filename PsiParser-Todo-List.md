@@ -61,6 +61,12 @@
     - [ ] go to definition for abbreviations
     - [ ] renaming of link references
     - [ ] annotation of unused abbreviations
+- [ ] for footnotes
+    - [ ] find usages 
+    - [ ] tooltips for footnote text in source
+    - [ ] go to definition
+    - [ ] renaming of link references
+    - [ ] annotation of unused footnotes
 - [ ] Live templating on typing `[`
     - [ ] task list items: after a bullet list marker should insert `[ ]` on space or `[x]` on x or X. 
     - [ ] wiki links: should insert `[[]]`, leave the cursor inside and open completions. 
