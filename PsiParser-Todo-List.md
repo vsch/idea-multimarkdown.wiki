@@ -34,28 +34,27 @@
     - [x] html blocks
     - [ ] configuration for fenced code blocks to add prefix/suffix per language and block content to setup the right context for the code fragment so it does not generate unnecessary syntax errors
     - [ ] configuration to add alias names for languages to make them compatible with server highlight processor
+    - [ ] injection handling of non-fenced verbatim by adding/removing indents in fragment
 - [ ] for references
-    - [ ] find usages of references
-    - [ ] code folding for link references
-    - [ ] renaming of link references
-    - [ ] annotation of unused references
-    - [ ] annotation of missing reference targets
-    - [ ] quick fixes for: missing targets, unused references
-- [ ] for reference links
-    - [ ] goto reference
-    - [ ] file move/rename to change reference links to new name/location
-    - [ ] find usages of references
-    - [ ] link code completion
-    - [ ] annotation of missing references
-    - [ ] code completion of link targets
-    - [ ] code completion of link references
-- [ ] for reference images
-    - [ ] goto reference
-    - [ ] file move/rename to change reference links to new name/location
-    - [ ] find usages of references
-    - [ ] link code completion
-    - [ ] annotation of missing references
-    - [ ] code completion of link references
+    - [x] find usages of references
+    - [x] code folding for link references
+    - [x] renaming of link references
+    - [x] annotation of unused references
+    - [x] annotation of missing reference targets
+    - [x] code completion of link targets
+    - [x] file move/rename to change reference links to new name/location
+    - [x] quick fix for missing targets
+    - [ ] quick fix for unused references
+- [x] for reference links
+    - [x] goto reference
+    - [x] find usages of references
+    - [x] annotation of missing references
+    - [x] code completion of link references
+- [x] for reference images
+    - [x] goto reference
+    - [x] find usages of references
+    - [x] annotation of missing references
+    - [x] code completion of link references
 - [ ] for abbreviations
     - [ ] find usages of abbreviations in text
     - [ ] tooltips for abbreviations in source
