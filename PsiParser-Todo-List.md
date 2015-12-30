@@ -34,7 +34,7 @@
     - [x] html blocks
     - [ ] configuration for fenced code blocks to add prefix/suffix per language and block content to setup the right context for the code fragment so it does not generate unnecessary syntax errors
     - [ ] configuration to add alias names for languages to make them compatible with server highlight processor
-    - [ ] injection handling of non-fenced verbatim by adding/removing indents in fragment
+    - [x] injection handling of non-fenced verbatim by adding/removing indents in fragment
 - [ ] for references
     - [x] find usages of references
     - [x] code folding for link references
@@ -45,6 +45,7 @@
     - [x] file move/rename to change reference links to new name/location
     - [x] quick fix for missing targets
     - [ ] quick fix for unused references
+    - [ ] change link/image to reference equivalent and vice-versa
 - [x] for reference links
     - [x] goto reference
     - [x] find usages of references
@@ -55,12 +56,7 @@
     - [x] find usages of references
     - [x] annotation of missing references
     - [x] code completion of link references
-- [ ] for abbreviations
-    - [ ] find usages of abbreviations in text
-    - [ ] tooltips for abbreviations in source
-    - [ ] go to definition for abbreviations
-    - [ ] renaming of link references
-    - [ ] annotation of unused abbreviations
+- [ ] code completion of anchor references for links
 - [ ] for footnotes
     - [ ] find usages 
     - [ ] tooltips for footnote text in source
@@ -76,7 +72,6 @@
     - [ ] references: insert `[]:`, leave cursor inside brackets, then move cursor  after `:`. 
     - [ ] abbreviations: insert `*[]:`, leave cursor inside brackets, then move cursor  after `:`. 
 - [ ] document tree structure display
-- [ ] code completion of anchor block references
 - [ ] code completion of tables (insert table of x columns by y rows with blank header and body columns)
 - [ ] code formatting
     - [ ] format fix indentations (to multiples of 4 or align with parent where possible)
@@ -85,4 +80,3 @@
     - [ ] group/move references to top/bottom of file
 - [ ] code refactoring
     - [ ] convert HTML table to/from MultiMarkdown table
-    - [ ] change link/image to reference equivalent and vice-versa
