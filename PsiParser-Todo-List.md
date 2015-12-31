@@ -44,7 +44,7 @@
     - [x] code completion of link targets
     - [x] file move/rename to change reference links to new name/location
     - [x] quick fix for missing targets
-    - [ ] quick fix for unused references
+    - [x] quick fix for unused references
     - [ ] change link/image to reference equivalent and vice-versa
 - [x] for reference links
     - [x] goto reference
@@ -56,7 +56,10 @@
     - [x] find usages of references
     - [x] annotation of missing references
     - [x] code completion of link references
-- [ ] code completion of anchor references for links
+- [x] for anchor references and Headers
+    - [x] code completion
+    - [x] refactoring
+    - [x] inspections
 - [ ] for footnotes
     - [ ] find usages 
     - [ ] tooltips for footnote text in source
