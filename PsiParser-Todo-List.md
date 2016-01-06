@@ -35,7 +35,7 @@
     - [ ] configuration for fenced code blocks to add prefix/suffix per language and block content to setup the right context for the code fragment so it does not generate unnecessary syntax errors
     - [ ] configuration to add alias names for languages to make them compatible with server highlight processor
     - [x] injection handling of non-fenced verbatim by adding/removing indents in fragment
-- [ ] for references
+- [x] for references
     - [x] find usages of references
     - [x] code folding for link references
     - [x] renaming of link references
@@ -45,7 +45,7 @@
     - [x] file move/rename to change reference links to new name/location
     - [x] quick fix for missing targets
     - [x] quick fix for unused references
-    - [ ] change link/image to reference equivalent and vice-versa
+    - [x] change link/image to reference equivalent and vice-versa
 - [x] for reference links
     - [x] goto reference
     - [x] find usages of references
@@ -60,12 +60,12 @@
     - [x] code completion
     - [x] refactoring
     - [x] inspections
-- [ ] for footnotes
-    - [ ] find usages 
-    - [ ] tooltips for footnote text in source
-    - [ ] go to definition
-    - [ ] renaming of link references
-    - [ ] annotation of unused footnotes
+- [x] for footnotes
+    - [x] find usages 
+    - [x] tooltips for footnote text in source
+    - [x] go to definition
+    - [x] renaming of link references
+    - [x] annotation of unused footnotes
 - [ ] Live templating on typing `[`
     - [ ] task list items: after a bullet list marker should insert `[ ]` on space or `[x]` on x or X. 
     - [ ] wiki links: should insert `[[]]`, leave the cursor inside and open completions. 
