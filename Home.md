@@ -19,6 +19,8 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 
 [[Changing Boot JDK]]
 
+[[Frequently Asked Questions]]
+
 [[Feature Todo List]]
 
 #### Troubleshooting Common Problems
