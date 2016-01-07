@@ -1,13 +1,13 @@
 
-idea-multimarkdown is a plugin providing **[Markdown](http://daringfireball.net/projects/markdown) language support for [IntelliJ IDEA](http://www.jetbrains.com/idea), [RubyMine](http://www.jetbrains.com/ruby), [PhpStorm](http://www.jetbrains.com/phpstorm), [WebStorm](http://www.jetbrains.com/webstorm), [PyCharm](http://www.jetbrains.com/pycharm), [AppCode](http://www.jetbrains.com/objc) and [Android Studio](http://developer.android.com/sdk/installing/studio.html).**
+idea-multimarkdown plugin provides **[Markdown] language support for [IntelliJ IDEA], [RubyMine], [PhpStorm], [WebStorm], [PyCharm], [AppCode], [Android Studio] and [DataGrip].**
 
-**You can download it on the [JetBrains plugin page](https://plugins.jetbrains.com/plugin?pr=&pluginId=7896).**
+**You can download it on the [JetBrains plugin page].**
 
-A 30-day free trial license is available from [idea-multimarkdown](http://vladsch.com/product/multimarkdown) and in <kbd>Preferences > Other Settings > Multimarkdown > General</kbd> to enable enhanced refactoring and code completion functionality. 
+Previewing and syntax highlighting functionality is available in the Basic open source edition. Advanced features used for creating and maintaining markdown documents such as split editor, refactoring, find usages, validation, auto formatting and HTML page customizations only in the Enhanced licensed version. 30-day free trial licenses are available from [idea-multimarkdown] page on my website. 
 
-The aim of this plugin is to be able to generate an HTML preview so that it is close to how the page will look on GitHub. GitHub may recognize variants of Markdown syntax that this plugin will not and vice versa. This is due to the parser differences and the fact that GitHub has a few syntax modifications that conflict with original Markdown spec.  
+The aim of this plugin is to be able to generate a preview that it is as close as possible to how the page will look on GitHub but do it with more IntelliJ environment intelligence to make editing and maintaining markdown documents easier. Developing with pleasure is only half the job. Real projects need to be documented. This plugin wants to extend the pleasure principle to the inevitable documentation part of the project.     
 
-This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://github.com/sirthias) with a few extensions added to make the rendering of GFM more faithful.
+GitHub may recognize variants of Markdown syntax that this plugin will not and vice versa. This is due to the parser differences and the fact that GitHub has a few syntax modifications that conflict with original Markdown spec. This plugin uses [pegdown] library by [sirthias] with a few extensions added to make the rendering of GFM more faithful.
 
 #### Table of Contents
 
@@ -34,7 +34,6 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 
 ![Screen Shot Source Preview Large](raw/master/assets/images/ScreenShot_preview.png)    
 
-
 ![Screen Shot Jfx Webview](raw/master/assets/images/ScreenShot_jfx_webview.png)
 
 ![Screen Shot Html](raw/master/assets/images/ScreenShot_peek_html.png)
@@ -48,3 +47,17 @@ This plugin uses [pegdown](http://pegdown.org) library by [sirthias](https://git
 ![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_css.png)
 
 ![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_html.png)
+
+[Markdown]: http://daringfireball.net/projects/markdown
+[IntelliJ IDEA]: http://www.jetbrains.com/idea
+[RubyMine]: http://www.jetbrains.com/ruby
+[PhpStorm]: http://www.jetbrains.com/phpstorm
+[WebStorm]: http://www.jetbrains.com/webstorm
+[PyCharm]: http://www.jetbrains.com/pycharm
+[AppCode]: http://www.jetbrains.com/objc
+[Android Studio]: http://developer.android.com/sdk/installing/studio.html
+[DataGrip]: https://www.jetbrains.com/datagrip
+[JetBrains plugin page]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
+[idea-multimarkdown]: http://vladsch.com/product/multimarkdown
+[pegdown]: http://pegdown.org
+[sirthias]: https://github.com/sirthias

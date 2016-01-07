@@ -24,7 +24,6 @@ Customizing Swing HTMLEditorKit preview is more difficult. Many common and expec
 
 This preview is not compatible with any browser. Browsers will render what Swing preview renders without much effort and usually identical results. The reverse will not hold and the only way to preview accurate results is to apply your changes and see what they look like in the preview.
 
-
 [html modified icon]: ../raw/master/resources/icons/layout/Html_modified%402x.png
 [Adobe Brackets]: http://brackets.io/
 [Swing HTMLEditorKit Preview tab]: #swing-htmleditorkit-preview
