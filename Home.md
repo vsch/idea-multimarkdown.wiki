@@ -13,7 +13,7 @@ GitHub may recognize variants of Markdown syntax that this plugin will not and v
 
 [[Installation]]
 
-[[Adding GitHub Wiki to Your IntelliJ Project]]
+[[Adding GitHub Wiki to IntelliJ Project]]
 
 [[Customizing HTML Preview]]
 
