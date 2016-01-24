@@ -4,7 +4,7 @@
 
 [Plugin creates paragraph breaks where GitHub does not: Issue #91](../issues/91)
 
-[[Adding GitHub Wiki to Your IntelliJ Project]]
+[[Adding GitHub Wiki to IntelliJ Project]]
 
 [[Customizing HTML Preview]]
 
