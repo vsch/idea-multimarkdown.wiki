@@ -8,11 +8,23 @@
 
 ### Unanchored
 
+- [ ] move to bottom
+- [ ] sort alphabetically
+- [ ] remove unused
+
 * AbbreviationNode
 * ReferenceNode 
 * FootnoteNode 
 
 ### Block Elements
+
+- [ ] reflow to margins
+- [ ] indent lazy continuations
+- [ ] preserve line breaks 
+- [ ] max blank lines before
+- [ ] max blank lines after
+- [ ] keep indent spaces on blank lines 
+
 * FootnoteNode 
 * HtmlBlockNode 
 * ParaNode 
@@ -63,14 +75,14 @@
 
 * HeaderNode 
     * Atx Header
-        * Lead Marker
-        * Trailing Marker Space
+        * [ ] space after lead marker
+        * [ ] add trailing markers
         * One Line Text
-        * Convert to Setext
+        * [ ] Convert to Setext
     * Setext Header
         * One Line Text
         * One Line Marker Text
-        * Equalize
+        * Equalize marker to header
         * Convert to Atx
    
 * TocNode 
@@ -78,22 +90,18 @@
 ### In-Line Elements
 
 * AutoLinkNode 
-    * [ ] always wrap in <>
-    * [ ] always remove <>
+    * [ ] wrap in <>/remove <>/leave as is
 * CodeNode
 * FootnoteRefNode 
-    * [ ] space before
-    * [ ] no space before
-    * [ ] space after
-    * [ ] no space after
+    * [ ] space before/no space before/as is
+    * [ ] space after/no space after/as is
 * ExpImageNode 
-    * [ ] convert to reference
+    * [ ] convert to reference/leave as is
 * ExpLinkNode 
-    * [ ] convert to reference
+    * [ ] convert to reference/convert to wiki/leave as is
 * InlineHtmlNode 
 * MailLinkNode 
-    * [ ] always wrap in <>
-    * [ ] always remove <>
+    * [ ] wrap in <>/remove <>/leave as is
 * QuotedNode 
 * RefImageNode 
     * [ ] remove redundant implicit reference marker []
@@ -108,12 +116,11 @@
     * [ ] close open strike sequence at end of line
 * StrongEmphSuperNode 
     * Italic
-        * [ ] always use _
-        * [ ] always use *
+        * [ ] always use _/always use */leave as is
     * Bold
+        * [ ] always use _/always use */leave as is
 * WikiLinkNode
-    * [ ] always add text
-    * [ ] remove redundant text
+    * [ ] always add text/remove redundant text/leave as is
 * TextNode
 
 [test]: ../raw/master/assets/images/capabilities_sm.png
