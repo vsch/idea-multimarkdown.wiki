@@ -70,7 +70,7 @@
     - [x] go to definition
     - [x] renaming of link references
     - [x] annotation of unused footnotes
-- [ ] Live templating on typing .
+- [x] Live templating on typing .
     - [x] task list items: after a bullet list marker should insert `[ ]` on space or `[x]` on x
           or X.
     - [x] wiki links: should insert `[[]]`, leave the cursor inside and open completions.
