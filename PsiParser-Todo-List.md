@@ -29,11 +29,15 @@
     - [x] explicit to wiki where possible 
 - [ ] language injections
     - [x] fenced code blocks with language after the fenced code marker
-    - [x] fenced code blocks without language after the fenced code marker to take temporary language injection
+    - [x] fenced code blocks without language after the fenced code marker to take temporary
+          language injection
         - [x] language completions
     - [x] html blocks
-    - [ ] configuration for fenced code blocks to add prefix/suffix per language and block content to setup the right context for the code fragment so it does not generate unnecessary syntax errors
-    - [ ] configuration to add alias names for languages to make them compatible with server highlight processor
+    - [ ] configuration for fenced code blocks to add prefix/suffix per language and block
+          content to setup the right context for the code fragment so it does not generate
+          unnecessary syntax errors
+    - [ ] configuration to add alias names for languages to make them compatible with server
+          highlight processor
     - [x] injection handling of non-fenced verbatim by adding/removing indents in fragment
 - [x] for references
     - [x] find usages of references
@@ -66,16 +70,20 @@
     - [x] go to definition
     - [x] renaming of link references
     - [x] annotation of unused footnotes
-- [ ] Live templating on typing `[`
-    - [ ] task list items: after a bullet list marker should insert `[ ]` on space or `[x]` on x or X. 
-    - [ ] wiki links: should insert `[[]]`, leave the cursor inside and open completions. 
-    - [ ] explicit links: should insert `[]()` leave cursor inside `[]` for the first completion, then move between `()` and open link completions for links
-    - [ ] explicit links: whose target starts with `#` should offer link completion based on the text in `[]` and the available anchor links in the file.
-    - [ ] explicit image links, same as above but insert `![]()`
-    - [ ] references: insert `[]:`, leave cursor inside brackets, then move cursor  after `:`. 
-    - [ ] abbreviations: insert `*[]:`, leave cursor inside brackets, then move cursor  after `:`. 
+- [ ] Live templating on typing .
+    - [x] task list items: after a bullet list marker should insert `[ ]` on space or `[x]` on x
+          or X.
+    - [x] wiki links: should insert `[[]]`, leave the cursor inside and open completions.
+    - [x] explicit links: should insert `[]()` leave cursor inside `()`, then move between `[]`
+    - [x] **NOT NEEDED**. explicit links: whose target starts with `#` should offer link
+          completion based on the text in `[]` and the available anchor links in the file.
+    - [x] explicit image links, same as above but insert `![]()`
+    - [x] references: insert `[]:`, move cursor after `:`, then inside `()`.
+    - [x] abbreviations: insert `*[]:`, leave cursor inside brackets, then move cursor after
+          `:`.
 - [ ] document tree structure display
-- [ ] code completion of tables (insert table of x columns by y rows with blank header and body columns)
+- [ ] code completion of tables (insert table of x columns by y rows with blank header and body
+      columns)
 - [ ] code formatting
     - [ ] format fix indentations (to multiples of 4 or align with parent where possible)
     - [ ] format tables to expand/contract all columns to reflect the column sizes and alignment
