@@ -1,13 +1,25 @@
 
-idea-multimarkdown plugin provides **[Markdown] language support for [IntelliJ IDEA], [RubyMine], [PhpStorm], [WebStorm], [PyCharm], [AppCode], [Android Studio] and [DataGrip].**
+idea-multimarkdown plugin provides **[Markdown] language support for [IntelliJ IDEA],
+[RubyMine], [PhpStorm], [WebStorm], [PyCharm], [AppCode], [Android Studio] and [DataGrip].**
 
 **You can download it on the [JetBrains plugin page].**
 
-Previewing and syntax highlighting functionality is available in the Basic open source edition. Advanced features used for creating and maintaining markdown documents such as split editor, refactoring, find usages, validation, auto formatting and HTML page customizations only in the Enhanced licensed version. 30-day free trial licenses are available from [idea-multimarkdown] page on my website. 
+Previewing and syntax highlighting functionality is available in the Basic open source edition.
+Advanced features used for creating and maintaining markdown documents such as split editor,
+refactoring, find usages, validation, auto formatting and HTML page customizations only in the
+Enhanced licensed version. 30-day free trial licenses are available from [idea-multimarkdown]
+page on my website.
 
-The aim of this plugin is to be able to generate a preview that it is as close as possible to how the page will look on GitHub but do it with more IntelliJ environment intelligence to make editing and maintaining markdown documents easier. Developing with pleasure is only half the job. Real projects need to be documented. This plugin wants to extend the pleasure principle to the inevitable documentation part of the project.     
+The aim of this plugin is to be able to generate a preview that it is as close as possible to
+how the page will look on GitHub but do it with more IntelliJ environment intelligence to make
+editing and maintaining markdown documents easier. Developing with pleasure is only half the
+job. Real projects need to be documented. This plugin wants to extend the pleasure principle to
+the inevitable documentation part of the project.
 
-GitHub may recognize variants of Markdown syntax that this plugin will not and vice versa. This is due to the parser differences and the fact that GitHub has a few syntax modifications that conflict with original Markdown spec. This plugin uses [pegdown] library by [sirthias] with a few extensions added to make the rendering of GFM more faithful.
+GitHub may recognize variants of Markdown syntax that this plugin will not and vice versa. This
+is due to the parser differences and the fact that GitHub has a few syntax modifications that
+conflict with original Markdown spec. This plugin uses [pegdown] library by [sirthias] with a
+few extensions added to make the rendering of GFM more faithful.
 
 #### Table of Contents
 
@@ -26,7 +38,7 @@ GitHub may recognize variants of Markdown syntax that this plugin will not and v
 #### Troubleshooting Common Problems
 
 - [[Markdown Documents Have Light Background Patches|Troubleshooting Common Problems#markdown-documents-have-light-background-patches]]
-- [[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-now-working]] 
+- [[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-now-working]]
 - [[GitHub Links Do Not Work|Troubleshooting Common Problems#github-links-do-not-work]]
 - [[IDE Crashes or Hangs After New Version of the Plugin Is Installed|Troubleshooting Common Problems#ide-crashes-or-hangs-after-new-version-of-the-plugin-is-installed]]
                   
