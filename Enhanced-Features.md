@@ -1,0 +1,92 @@
+
+## Toolbar Actions
+
+![Screen Shot Toolbar](img/ScreenShot_toolbar.png) 
+
+| Button                                                                                                         | Action                     | Notes                                                               |
+|----------------------------------------------------------------------------------------------------------------|----------------------------|---------------------------------------------------------------------|
+| ![Editor Actions Wrap On Typing](../raw/master/resources/icons/editor_actions/Wrap_on_typing%402x.png)         | Toggle wrap on typing      |                                                                     |
+| ![Editor Actions Bold](../raw/master/resources/icons/editor_actions/Bold%402x.png)                             | Toggle bold text           |                                                                     |
+| ![Editor Actions Italic](../raw/master/resources/icons/editor_actions/Italic%402x.png)                         | Toggle italic text         |                                                                     |
+| ![Editor Actions Strikethrough](../raw/master/resources/icons/editor_actions/Strike_through%402x.png)          | Toggle strike through text |                                                                     |
+| ![Editor Actions Code Span](../raw/master/resources/icons/editor_actions/Code_span%402x.png)                   | Toggle code span           |                                                                     |
+| ![Icons Editor Actions Link](../raw/master/resources/icons/editor_actions/Link%402x.png)                       | Insert explicit link       |                                                                     |
+| ![Editor Actions Header Level Up](../raw/master/resources/icons/editor_actions/Header_level_up%402x.png)       | Increase header level      |                                                                     |
+| ![Editor Actions Header Level Down](../raw/master/resources/icons/editor_actions/Header_level_down%402x.png)   | Decrease header level      |                                                                     |
+| ![Editor Actions Header Toggle Type](../raw/master/resources/icons/editor_actions/Header_toggle_type%402x.png) | Toggle header type         |                                                                     |
+| ![Editor Actions List Unindent](../raw/master/resources/icons/editor_actions/List_unindent%402x.png)                                       | Indent list item           |                                                                     |
+| ![Editor Actions List Indent](../raw/master/resources/icons/editor_actions/List_indent%402x.png)                                         | Un-indent list item        |                                                                     |
+| ![Editor Actions Insert Table](../raw/master/resources/icons/editor_actions/Insert_table%402x.png)                                        | Insert table               | Inserts a 1x3 table that you can edit to add more rows and columns. |
+| ![Editor Actions Insert Table Row](../raw/master/resources/icons/editor_actions/Insert_table_row%402x.png)                                    | Insert table row           | Insert a row below the caret. Also done by ENTER                    |
+| ![Editor Actions Insert Table Column](../raw/master/resources/icons/editor_actions/Insert_table_column%402x.png)                                 | Insert table column        | Insert a column left of the column with caret.                      |
+| ![Delete Table Row](../raw/master/resources/icons/editor_actions/Delete_table_row%402x.png)                                    | Delete table row           | Delete the row with the caret. Also done by ENTER                   |
+| ![Delete Table Column](../raw/master/resources/icons/editor_actions/Delete_table_column%402x.png)                                 | Delete table column        | Delete the column with the column with caret.                       |
+| ![Editor Actions Reformat](../raw/master/resources/icons/editor_actions/Reformat%402x.png)                                            | Reformat current element   | Wrap paragraph or format table                                      |
+
+## Live Templates
+
+| Element       | Abbreviation    | Expansion                                               |
+|---------------|-----------------|---------------------------------------------------------|
+| Abbreviation  | `.abbreviation` | `*[]:`                                                  |
+| Code fence    | `.codefence`    | \`\`\` ... \`\`\`                                       |
+| Explicit link | `.link`         | `[]()`                                                  |
+| Footnote      | `.footnote`     | `[^]:`                                                  |
+| Footnote Ref  | `.rfootnote`    | `[^]`                                                   |
+| Image         | `.image`        | `![]()`                                                 |
+| Ref image     | `.rimage`       | `![][]`                                                 |
+| Ref link      | `.rlink`        | `[][]`                                                  |
+| Reference     | `.reference`    | `![]()`                                                 |
+| Table         | `.table`        | <pre><code>`|   |`&#10;`|---|`&#10;`|   |`</code></pre> |
+| Task          | `.task`         | `- [ ] `                                                |
+| Wiki link     | `.wikilink`     | `[[]]`                                                  |
+
+## As You Type Enhancements 
+
+### Wrap on Typing
+
+With `Wrap on typing` option enabled, typing in a text block will re-format the text block when
+a space is typed and the line containing the caret extends beyond the current right margin. This
+is done to reduce the overhead and typing delay when typing.
+
+BACKSPACE will reformat the paragraph every time.
+
+Additionally, typing/backspacing a space or a block quote `>` before the first character of a
+paragraph will optionally match the block quote markers and indentation on all the continuation
+lines for the paragraph. 
+
+Similarly, typing between a list marker and the first character of the paragraph will optionally
+indent the continuation lines to line them up with the first position of the text on the first 
+line. 
+
+![Table Auto Format](../raw/master/assets/images/TextWrap.gif) 
+
+### Auto-format table
+
+With `Auto-format table on typing` enabled will result in the table formatting options being
+applied as you edit the table. This does delay the typing but does make it easier to see the
+results. When performing extensive edits to a table you can temporarily turn off this options on 
+the toolbar.
+
+![Table Auto Format](../raw/master/assets/images/TableAutoFormat.gif) 
+
+If `Add missing columns` is enabled the typing before the leftmost pipe character will insert a
+column into the table before the first column. Typing after the rightmost pipe character will
+add a column after the last. If the table rows have un-even column numbers then reformatting a
+table via the `Format element` button will also add columns but will do so at a location based
+on the column that contains the caret. This way you can control where the missing columns are
+inserted. For full control you should use the `Insert table column` button. 
+
+Delete empty row/col on backspace will automatically delete a row or column when BACKSPACE
+results in an empty row/column. Row deletion has priority over column deletion.  
+
+Insert on ENTER will add an empty table row below the row that contains the caret.
+
+![Table Add Missing](../raw/master/assets/images/TableAddMissing.gif) 
+
+### Bold, Italic, Strikethrough 
+
+Automatic closing of bold, italic and strikethrough markers can be turned on in Editor > Code
+Style > MultiMarkdown. Enabling each option will add a closing character. If however you type a
+space after the initial character then the added closing one will be removed. 
+
+![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif) 

@@ -21,6 +21,8 @@ is due to the parser differences and the fact that GitHub has a few syntax modif
 conflict with original Markdown spec. This plugin uses [pegdown] library by [sirthias] with a
 few extensions added to make the rendering of GFM more faithful.
 
+[[Enhanced Features]]
+
 #### Table of Contents
 
 [[Installation]]
