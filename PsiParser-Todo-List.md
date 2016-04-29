@@ -6,15 +6,19 @@
     - [x] file move/rename to change reference links to new name/location
     - [x] find usages of references
     - [x] annotation of missing link targets
-    - [x] quick fixes for: missing targets, links with - instead of space, files with space instead of dash, character case mismatch between link and file, unreachable link (outside the wiki home directory)
+    - [x] quick fixes for: missing targets, links with - instead of space, files with space
+          instead of dash, character case mismatch between link and file, unreachable link
+          (outside the wiki home directory)
     - [x] inspections 
     - [x] wiki to explicit link
-    - [x] automatic wiki to explicit link refactoring when the target is moved out of wiki link range
+    - [x] automatic wiki to explicit link refactoring when the target is moved out of wiki link
+          range
 - [x] for image links
     - [x] file move/rename to change reference links to new name/location
     - [x] find usages of references
     - [x] link code completion for link to in-project image files
-    - [x] alt-text code completion by using the link file name to derive the text (similar to wiki link page ref to file name conversion)
+    - [x] alt-text code completion by using the link file name to derive the text (similar to
+          wiki link page ref to file name conversion)
     - [x] annotation of missing link targets
     - [x] quick fixes for: missing targets, links to non-image targets
     - [x] inspections 
