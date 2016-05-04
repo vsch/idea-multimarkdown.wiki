@@ -39,6 +39,7 @@ few extensions added to make the rendering of GFM more faithful.
 
 #### Troubleshooting Common Problems
 
+- [[Frequent Source of Problems: More than one Markdown plugin is enabled|Troubleshooting Common Problems#frequent-source-of-problems]]
 - [[Markdown Documents Have Light Background Patches|Troubleshooting Common Problems#markdown-documents-have-light-background-patches]]
 - [[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-not-working]]
 - [[GitHub Links Do Not Work|Troubleshooting Common Problems#github-links-do-not-work]]

@@ -6,6 +6,8 @@ exception to this is **[GFM]** which provides a preview rendered by chromium bro
 markdown to HTML converted by GitHub. It does not provide any language based features that
 create the conflict between other markdown plugins.
 
+![Screen Shot Plugin Conflict](../raw/master/assets/images/faq/ScreenShot_PluginConflict.png) 
+
 [GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
 
 ### Markdown Documents Have Light Background Patches 
