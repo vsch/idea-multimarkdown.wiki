@@ -25,9 +25,10 @@ You can install the plugin two different ways:
 
 3. Restart the IDE
 
-4. You should see the MultiMarkdown icon
-   ![icon image](../raw/master/resources/icons/application/multimarkdown.png) on all Markdown
-   files in your project.
+4. You should see the MultiMarkdown document icon
+   ![icon image](../raw/master/resources/icons/application/multimarkdown%402x.png) or the wiki page
+   icon ![icon image](../raw/master/resources/icons/application/wikimarkdown%402x.png) on all
+   Markdown files in your project.
 
 #### Choose Your Preview Type
 
