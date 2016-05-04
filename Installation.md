@@ -50,13 +50,13 @@ product numbers featuring year 2016 do not need additional steps to enable JavaF
 :exclamation: If you installed the plugin but are experiencing problems getting the JavaFX
 preview working please see the [JavaFX WebView HTML Preview Now Working] guide.
 
-### Configuring Options
+### Configuring the Plugin
 
 Being a feature rich plugin, idea-multimarkdown has many configuration options to customize its
 behavior for your use. You can find the various configuration options by category and related
 functionality in Preferences on OS X and settings on Windows/Linux under _Languages & Frameworks
 \> MultiMarkdown_ section. Please review a brief description of configuration categories in the
-[Configuration Settings](#other-configuration-options) section.
+[Configuration Settings](#configuration-settings) section.
 
 #### Entering Your License Code
 
@@ -85,7 +85,7 @@ Default renderer is Swing which works on all IDE, JDK and OS combinations. If Ja
 available, you will be prompted to switch or disable the notification. To manually switch the
 rendering browser use the _Rendering Browser_ drop down list box and select JavaFX WebView.  
 
-#### Other Configuration Options
+#### Configuration Settings
 
 The screen image shows all the sections in preferences or settings, depending on your platform,
 that contain idea-multimarkdown configuration items, with other sections removed from the image
