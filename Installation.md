@@ -1,29 +1,23 @@
 
-The plugin will work with versions as far back as build 133.1711, which is version 13.0 of IDEA.
-For standard HTML Preview rendering you can just install and use it. See
-[Installation Procedure](#installation-procedure)
-
 ### Requirements
 
-The plugin implements two HTML Preview rendering classes: old JEditorPane with HTMLEditorKit and
-new JavaFx WebView based preview. The JEditorPane preview is lightning fast and will run on JDK
-as old as 1.6 but has many HTML and CSS parsing limitations that make it impossible to get close
-to GitHub look and it was born long before retina displays were invented. Some of its elements
-look jagged on retina displays. That said, it will show the result but not exactly like GitHub.
-The JavaFx WebView based renderer is close to browser HTML, CSS and JavaScript implementation,
-retina aware but it does require that your IDE's boot JDK is 1.8.0u40 or later and is not a
-'speed demon'. It does look good.
+The plugin will work on a JetBrains product with minimum build of 141.1532, which is IDEA
+14.1.4.
+
+:warning: **Markdown plugins conflict with each other**. If you have more than one markdown
+plugin installed then you need to make sure that **only one is enabled at a time**. The only
+exception to this is **[GFM]** which provides a preview rendered by chromium browser engine and
+markdown to HTML converted by GitHub. It does not provide any language based features that
+create the conflict between other markdown plugins.
 
 ### Installation Procedure
 
 You can install the plugin two different ways:
 
-1. download the plugin from
-   [IntelliJ MultiMarkdown plugin](https://plugins.jetbrains.com/plugin?pr=&pluginId=7896) page
-   and install it from disk via <kbd>Preferences > Plugins</kbd> and clicking on <kbd>Install
-   plugin from disk...</kbd>
+1. download the plugin from [IntelliJ MultiMarkdown plugin] page and install it from disk via
+   Preferences \> Plugins and clicking on <kbd>Install plugin from disk... </kbd>
 
-2. Go to <kbd>Preferences > Plugins</kbd> and clicking on <kbd>Browse Repositories...</kbd> 
+2. Go to Preferences \> Plugins and clicking on Browse Repositories... 
     1. Select MultiMarkdown from the list of plugins. You can type 'markdown' into the search
        field to limit the list of plugins.
     2. In the right hand information panel click the install button
@@ -31,15 +25,89 @@ You can install the plugin two different ways:
 
 3. Restart the IDE
 
-4. You should see the MultiMarkdown icon
-   ![icon image](../raw/master/resources/icons/application/multimarkdown.png) on all Markdown
-   files in your project.
+4. You should see the MultiMarkdown document icon
+   ![icon image](../raw/master/resources/icons/application/multimarkdown%402x.png) or the wiki page
+   icon ![icon image](../raw/master/resources/icons/application/wikimarkdown%402x.png) on all
+   Markdown files in your project.
 
-### Additional Steps to get the new Preview 
+#### Choose Your Preview Type
 
-If you are running on JDK less than 1.8 you will need to change the boot JDK to get JavaFX
-preview. Please refer to the [[Changing Boot JDK]] instructions.
+Two HTML Preview options are available under Languages & Settings \> MultiMarkdown: Swing and
+JavaFx WebView based.
 
-If you installed the plugin but are experiencing problems please see the
-[[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-now-working]]
-guide.
+1. Swing based renderer is lightning fast, will run JDK as early as 1.6 but its limitations make
+   it impossible to get close to GitHub look and some of its elements look jagged on retina
+   displays. That said, it will show the result but not exactly like GitHub.
+
+2. JavaFx WebView based renderer is close to browser HTML, CSS and JavaScript implementation,
+   retina aware. It does require that your IDE's boot JDK is 1.8.0u40 or later and it is more
+   resource demanding. It does look good.
+
+:warning: If you are running on JDK earlier than 1.8 you will need to change the boot JDK to get
+JavaFX preview. Please refer to the [[Changing Boot JDK]] instructions. The latest IDEs, with
+product numbers featuring year 2016 do not need additional steps to enable JavaFX preview.
+
+:exclamation: If you installed the plugin but are experiencing problems getting the JavaFX
+preview working please see the [JavaFX WebView HTML Preview Now Working] guide.
+
+### Configuring Options
+
+Being a feature rich plugin, idea-multimarkdown has many configuration options to customize its
+behavior for your use. You can find the various configuration options by category and related
+functionality in Preferences on OS X and settings on Windows/Linux under _Languages & Frameworks
+\> MultiMarkdown_ section. Please review a brief description of configuration categories in the
+[Configuration Settings](#configuration-settings) section.
+
+#### Entering Your License Code
+
+If you have an idea-multimarkdown license then you should enter it into the **License
+Information** text box or use the <kbd>Load License from vladsch.com</kbd> button to open a
+dialog box that will allow you to enter your licensee e-mail and name then proceed to download
+it from the vladsch.com server.
+
+![Screenshot License Fetch](../raw/master/assets/images/faq/Screenshot_License_fetch.png) 
+
+:exclamation: You can set a license password on your license by logging into your
+[vladsch.com](https://vladsch.com/user) account setting the password for your license in the
+license list. If you have not set a license password then you should leave the password text box
+empty.
+
+#### Choosing an Update Channel
+
+Default settings will use the official plugin release channel. If you want to get updates before
+they are officially releases you can select the _Patch Release_ option in the <kbd>Check updates
+for:</kbd> drop down list box. Bleeding edge development releases can be accessed via _Early
+Access Program_ option.
+
+#### Selecting Rendering Browser
+
+Default renderer is Swing which works on all IDE, JDK and OS combinations. If JavaFX WebView is
+available, you will be prompted to switch or disable the notification. To manually switch the
+rendering browser use the _Rendering Browser_ drop down list box and select JavaFX WebView.  
+
+#### Configuration Settings
+
+The screen image shows all the sections in preferences or settings, depending on your platform,
+that contain idea-multimarkdown configuration items, with other sections removed from the image
+for brevity:
+
+![Screenshot Main Unlicensed](../raw/master/assets/images/faq/Screenshot_Main_unlicensed.png) 
+
+1. Code Folding - Fold by default settings
+2. Colors & Fonts \> MultiMarkdown - syntax highlighting color settings
+3. Code Style \> MultiMarkdown - wrap on typing, right margin, smart edit settings and element
+   formatting styles.
+4. Live Templates - MultiMarkdown template group contains the default live templates included in
+   the plugin
+5. Intentions - MultiMarkdown group contains the intention actions provided by the plugin.
+   Individual intentions can be disabled here.
+6. Languages & Frameworks \> MultiMarkdown - this contains the main settings for the update
+   channel selection, preview, application settings and licensing. Subsections include:
+    1. Parser - Markdown parser extensions and options. 
+    2. Stylesheet - Preview stylesheet options and customizations
+    3. HTML Generation - Preview HTML generation customizations
+    4. Notice - Copyright notices for libraries and code used by the plugin
+
+[GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
+[IntelliJ MultiMarkdown plugin]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
+[JavaFX WebView HTML Preview Now Working]: Troubleshooting-Common-Problems#javafx-webview-html-preview-now-working
