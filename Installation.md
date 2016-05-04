@@ -50,7 +50,7 @@ product numbers featuring year 2016 do not need additional steps to enable JavaF
 :exclamation: If you installed the plugin but are experiencing problems getting the JavaFX
 preview working please see the [JavaFX WebView HTML Preview Now Working] guide.
 
-### Configuring Options
+### Configuring the Plugin
 
 Being a feature rich plugin, idea-multimarkdown has many configuration options to customize its
 behavior for your use. You can find the various configuration options by category and related
@@ -76,8 +76,14 @@ empty.
 
 Default settings will use the official plugin release channel. If you want to get updates before
 they are officially releases you can select the _Patch Release_ option in the <kbd>Check updates
-for:</kbd> dropdown. Bleeding edge development releases can be accessed via _Early Access
-Program_ option.
+for:</kbd> drop down list box. Bleeding edge development releases can be accessed via _Early
+Access Program_ option.
+
+#### Selecting Rendering Browser
+
+Default renderer is Swing which works on all IDE, JDK and OS combinations. If JavaFX WebView is
+available, you will be prompted to switch or disable the notification. To manually switch the
+rendering browser use the _Rendering Browser_ drop down list box and select JavaFX WebView.  
 
 #### Configuration Settings
 
@@ -104,4 +110,4 @@ for brevity:
 
 [GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
 [IntelliJ MultiMarkdown plugin]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
-[JavaFX WebView HTML Preview Now Working]: Troubleshooting-Common-Problems#javafx-webview-html-preview-now-working
+[JavaFX WebView HTML Preview Now Working]: Troubleshooting-Common-Problems#javafx-webview-html-preview-not-working
