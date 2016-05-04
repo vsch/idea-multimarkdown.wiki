@@ -1,3 +1,13 @@
+### Frequent Source of Problems
+
+:warning: **Markdown plugins conflict with each other**. If you have more than one markdown
+plugin installed then you need to make sure that **only one is enabled at a time**. The only
+exception to this is **[GFM]** which provides a preview rendered by chromium browser engine and
+markdown to HTML converted by GitHub. It does not provide any language based features that
+create the conflict between other markdown plugins.
+
+[GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
+
 ### Markdown Documents Have Light Background Patches 
 
 This is caused by an incorrect parent scheme setting in your custom scheme. The custom scheme

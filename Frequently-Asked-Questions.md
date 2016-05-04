@@ -4,6 +4,10 @@
 
 [Plugin creates paragraph breaks where GitHub does not: Issue #91](../issues/91)
 
+[[JavaFX WebView HTML Preview Not Working|Troubleshooting Common Problems#javafx-webview-html-preview-not-working]]
+
+[[Frequent Source of Problems: More than one Markdown plugin is enabled|Troubleshooting Common Problems#frequent-source-of-problems]]
+
 [[Adding GitHub Wiki to IntelliJ Project]]
 
 [[Customizing HTML Preview]]
