@@ -40,7 +40,7 @@ few extensions added to make the rendering of GFM more faithful.
 #### Troubleshooting Common Problems
 
 - [[Markdown Documents Have Light Background Patches|Troubleshooting Common Problems#markdown-documents-have-light-background-patches]]
-- [[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-now-working]]
+- [[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-not-working]]
 - [[GitHub Links Do Not Work|Troubleshooting Common Problems#github-links-do-not-work]]
 - [[IDE Crashes or Hangs After New Version of the Plugin Is Installed|Troubleshooting Common Problems#ide-crashes-or-hangs-after-new-version-of-the-plugin-is-installed]]
                   
