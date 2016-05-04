@@ -23,7 +23,7 @@ This is usually caused by caches being corrupt and is not noticed after installi
 language plugin that requires re-indexing. Invalidate caches and restart. If the problem
 persists please open an issue in GitHub: [GitHub Issues](../issues)
 
-### JavaFX WebView HTML Preview Now Working
+### JavaFX WebView HTML Preview Not Working
 
 JavaFx WebView preview requires JDK 1.8 that includes `jfxrt.jar` in the JDK's `lib/ext`
 directory, which is its standard location.
