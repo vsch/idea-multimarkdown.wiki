@@ -72,7 +72,7 @@ rendered HTML href attribute. This means that you cannot put sub-directory refer
 wiki links. All links resolve strictly by page name, even if these pages are located in
 sub-directories. This means that all your wiki pages must have unique names in order to be
 resolvable. Pages with duplicate names will resolve, as far as I have tested, to the first page,
-alphabetically sorted by path. Note that this means that a page with .mardown extension will
+alphabetically sorted by path. Note that this means that a page with .markdown extension will
 match before one that has a .md extension, if the file paths are the same.
 
 This behaviour is duplicated by the plugin for GitHub wiki pages with any link that resolves to
@@ -112,7 +112,7 @@ a near future implementation.
 The easiest way to get the links right is to use completion in wiki links or in explicit link's
 address. If you want to resolve absolute addresses just type https:// into the link and then
 start auto complete. Similarly, if you want to resolve to a non-markdown file extension just
-enter the extension in the address part of the link and launch autocomplete. You can combine the
+enter the extension in the address part of the link and launch auto-complete. You can combine the
 two so `[ ](https://.java)` will show all available `.java` files using absolute links.
 
 
