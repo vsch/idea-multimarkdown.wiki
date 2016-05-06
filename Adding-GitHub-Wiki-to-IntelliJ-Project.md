@@ -106,8 +106,7 @@ image links must begin with wiki/. The same for explicit links, except in the ca
 links they will resolve both ways, with or without the wiki/ prefix.
 
 Keep this in mind when copying text between files. Refactoring on copy/paste is not yet
-implemented. Neither is link refactoring contained in a file if it is moved or renamed. This is
-a near future implementation.
+implemented.
 
 The easiest way to get the links right is to use completion in wiki links or in explicit link's
 address. If you want to resolve absolute addresses just type https:// into the link and then
