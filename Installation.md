@@ -48,9 +48,9 @@ JavaFX preview. Please refer to the [[Changing Boot JDK]] instructions. The late
 product numbers featuring year 2016 do not need additional steps to enable JavaFX preview.
 
 :exclamation: If you installed the plugin but are experiencing problems getting the JavaFX
-preview working please see the [JavaFX WebView HTML Preview Now Working] guide.
+preview working please see the [JavaFX WebView HTML Preview Not Working] guide.
 
-### Configuring the Plugin
+### Configuring the Plugins 
 
 Being a feature rich plugin, idea-multimarkdown has many configuration options to customize its
 behavior for your use. You can find the various configuration options by category and related
@@ -110,4 +110,4 @@ for brevity:
 
 [GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
 [IntelliJ MultiMarkdown plugin]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
-[JavaFX WebView HTML Preview Now Working]: Troubleshooting-Common-Problems#javafx-webview-html-preview-not-working
+[JavaFX WebView HTML Preview Not Working]: Troubleshooting-Common-Problems#javafx-webview-html-preview-not-working
