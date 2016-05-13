@@ -4,12 +4,12 @@ where. No validation is done on the custom CSS or HTML you add so you will have 
 customizations. That can be made easier by including the FireBug Lite script in JavaFx preview.
 The latter is only compatible with JavaFx WebView.
 
-Stylesheet customization settings are found in <kbd>Preferences > Languages & Frameworks >
-MultiMarkdown > Stylesheet</kbd>
+Stylesheet customization settings are found in Preferences on OS X and File/Settings on Windows
+and Linux, <kbd>Languages & Frameworks > Markdown > Stylesheet</kbd>
 
 ![Screen Shot Settings Css](../raw/master/assets/images/ScreenShot_settings_css.png)
 
-HTML customization settings are found in Multimarkdown preferences in HTML Generator section. It
+HTML customization settings are found in Markdown Navigator preferences in HTML Generator section. It
 has several text editor boxes which let you insert custom HTML code in a particular point in the
 generated HTML. The location of the insertion is shown in the form to make it easier to
 decipher.

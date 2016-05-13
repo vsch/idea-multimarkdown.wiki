@@ -14,26 +14,26 @@ create the conflict between other markdown plugins.
 
 You can install the plugin two different ways:
 
-1. download the plugin from [IntelliJ MultiMarkdown plugin] page and install it from disk via
+1. download the plugin from [IntelliJ Markdown Navigator plugin] page and install it from disk via
    Preferences \> Plugins and clicking on <kbd>Install plugin from disk... </kbd>
 
 2. Go to Preferences \> Plugins and clicking on Browse Repositories... 
-    1. Select MultiMarkdown from the list of plugins. You can type 'markdown' into the search
+    1. Select Markdown Navigator from the list of plugins. You can type 'markdown' into the search
        field to limit the list of plugins.
     2. In the right hand information panel click the install button
        ![button image](img/plugin-install-button.png).
 
 3. Restart the IDE
 
-4. You should see the MultiMarkdown document icon
-   ![icon image](../raw/master/resources/icons/application/multimarkdown%402x.png) or the wiki page
-   icon ![icon image](../raw/master/resources/icons/application/wikimarkdown%402x.png) on all
-   Markdown files in your project.
+4. You should see the Markdown Navigator document icon
+   ![icon image](../raw/master/resources/icons/application/multimarkdown%402x.png) or the
+   wiki page icon ![icon image](../raw/master/resources/icons/application/wikimarkdown%402x.png)
+   on all Markdown files in your project.
 
 #### Choose Your Preview Type
 
-Two HTML Preview options are available under Languages & Settings \> MultiMarkdown: Swing and
-JavaFx WebView based.
+Two HTML Preview options are available under Preferences on OS X and File/Settings on Windows
+and Linux, <kbd>Languages & Settings \> Markdown</kbd>: Swing and JavaFx WebView based.
 
 1. Swing based renderer is lightning fast, will run JDK as early as 1.6 but its limitations make
    it impossible to get close to GitHub look and some of its elements look jagged on retina
@@ -52,15 +52,15 @@ preview working please see the [JavaFX WebView HTML Preview Not Working] guide.
 
 ### Configuring the Plugins 
 
-Being a feature rich plugin, idea-multimarkdown has many configuration options to customize its
+Being a feature rich plugin, Markdown Navigator has many configuration options to customize its
 behavior for your use. You can find the various configuration options by category and related
-functionality in Preferences on OS X and settings on Windows/Linux under _Languages & Frameworks
-\> MultiMarkdown_ section. Please review a brief description of configuration categories in the
-[Configuration Settings](#configuration-settings) section.
+functionality in Preferences on OS X and settings on Windows/Linux under <kbd>Languages &
+Frameworks \> Markdown</kbd> section. Please review a brief description of configuration
+categories in the [Configuration Settings](#configuration-settings) section.
 
 #### Entering Your License Code
 
-If you have an idea-multimarkdown license then you should enter it into the **License
+If you have an Markdown Navigator license then you should enter it into the **License
 Information** text box or use the <kbd>Load License from vladsch.com</kbd> button to open a
 dialog box that will allow you to enter your licensee e-mail and name then proceed to download
 it from the vladsch.com server.
@@ -88,26 +88,26 @@ rendering browser use the _Rendering Browser_ drop down list box and select Java
 #### Configuration Settings
 
 The screen image shows all the sections in preferences or settings, depending on your platform,
-that contain idea-multimarkdown configuration items, with other sections removed from the image
+that contain Markdown Navigator configuration items, with other sections removed from the image
 for brevity:
 
 ![Screenshot Main Unlicensed](../raw/master/assets/images/faq/Screenshot_Main_unlicensed.png) 
 
 1. Code Folding - Fold by default settings
-2. Colors & Fonts \> MultiMarkdown - syntax highlighting color settings
-3. Code Style \> MultiMarkdown - wrap on typing, right margin, smart edit settings and element
+2. Colors & Fonts \> Markdown - syntax highlighting color settings
+3. Code Style \> Markdown - wrap on typing, right margin, smart edit settings and element
    formatting styles.
-4. Live Templates - MultiMarkdown template group contains the default live templates included in
+4. Live Templates - Markdown template group contains the default live templates included in
    the plugin
-5. Intentions - MultiMarkdown group contains the intention actions provided by the plugin.
-   Individual intentions can be disabled here.
-6. Languages & Frameworks \> MultiMarkdown - this contains the main settings for the update
-   channel selection, preview, application settings and licensing. Subsections include:
+5. Intentions - Markdown group contains the intention actions provided by the plugin. Individual
+   intentions can be disabled here.
+6. Languages & Frameworks \> Markdown - this contains the main settings for the update channel
+   selection, preview, application settings and licensing. Subsections include:
     1. Parser - Markdown parser extensions and options. 
     2. Stylesheet - Preview stylesheet options and customizations
     3. HTML Generation - Preview HTML generation customizations
     4. Notice - Copyright notices for libraries and code used by the plugin
 
 [GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
-[IntelliJ MultiMarkdown plugin]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
+[IntelliJ Markdown Navigator plugin]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
 [JavaFX WebView HTML Preview Not Working]: Troubleshooting-Common-Problems#javafx-webview-html-preview-not-working

@@ -94,4 +94,4 @@
     - [ ] renumber ordered list items to reflect position 
     - [ ] group/move references to top/bottom of file
 - [ ] code refactoring
-    - [ ] convert HTML table to/from MultiMarkdown table
+    - [ ] convert HTML table to/from Markdown table

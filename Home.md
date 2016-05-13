@@ -1,5 +1,5 @@
 
-idea-multimarkdown plugin provides **[Markdown] language support for [IntelliJ IDEA],
+**Markdown Navigator** plugin provides **[Markdown] language support for [IntelliJ IDEA],
 [RubyMine], [PhpStorm], [WebStorm], [PyCharm], [AppCode], [Android Studio] and [DataGrip].**
 
 **You can download it on the [JetBrains plugin page].**
@@ -7,11 +7,11 @@ idea-multimarkdown plugin provides **[Markdown] language support for [IntelliJ I
 Previewing and syntax highlighting functionality is available in the Basic open source edition.
 Advanced features used for creating and maintaining markdown documents such as split editor,
 refactoring, find usages, validation, auto formatting and HTML page customizations only in the
-Enhanced licensed version. 30-day free trial licenses are available from [idea-multimarkdown]
+Enhanced licensed version. 30-day free trial licenses are available from [Markdown Navigator]
 page on my website.
 
 The aim of this plugin is to be able to generate a preview that it is as close as possible to
-how the page will look on GitHub but do it with more IntelliJ environment intelligence to make
+how the page will look on GitHub but do it with more IntelliJ OpenAPI intelligence to make
 editing and maintaining markdown documents easier. Developing with pleasure is only half the
 job. Real projects need to be documented. This plugin wants to extend the pleasure principle to
 the inevitable documentation part of the project.
@@ -34,6 +34,8 @@ few extensions added to make the rendering of GFM more faithful.
 [[Changing Boot JDK]]
 
 [[Frequently Asked Questions]]
+
+[[Settings Affected by Plugin Name Change]]
 
 [[Feature Todo List]]
 
@@ -73,6 +75,6 @@ few extensions added to make the rendering of GFM more faithful.
 [Android Studio]: http://developer.android.com/sdk/installing/studio.html
 [DataGrip]: https://www.jetbrains.com/datagrip
 [JetBrains plugin page]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
-[idea-multimarkdown]: http://vladsch.com/product/multimarkdown
+[Markdown Navigator]: http://vladsch.com/product/markdown-navigator
 [pegdown]: http://pegdown.org
 [sirthias]: https://github.com/sirthias
