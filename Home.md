@@ -55,15 +55,15 @@ few extensions added to make the rendering of GFM more faithful.
 
 ![Screen Shot Html](raw/master/assets/images/ScreenShot_peek_html.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_color.png)
+![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Colors_and_Fonts.png)
 
 ![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_markdown.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_parser.png)
+![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Parser.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_css.png)
+![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Stylesheet.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_html.png)
+![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Html.png)
 
 [Markdown]: http://daringfireball.net/projects/markdown
 [IntelliJ IDEA]: http://www.jetbrains.com/idea
