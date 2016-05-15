@@ -1,5 +1,5 @@
 
-idea-multimarkdown plugin provides **[Markdown] language support for [IntelliJ IDEA],
+**Markdown Navigator** plugin provides **[Markdown] language support for [IntelliJ IDEA],
 [RubyMine], [PhpStorm], [WebStorm], [PyCharm], [AppCode], [Android Studio] and [DataGrip].**
 
 **You can download it on the [JetBrains plugin page].**
@@ -7,11 +7,11 @@ idea-multimarkdown plugin provides **[Markdown] language support for [IntelliJ I
 Previewing and syntax highlighting functionality is available in the Basic open source edition.
 Advanced features used for creating and maintaining markdown documents such as split editor,
 refactoring, find usages, validation, auto formatting and HTML page customizations only in the
-Enhanced licensed version. 30-day free trial licenses are available from [idea-multimarkdown]
+Enhanced licensed version. 30-day free trial licenses are available from [Markdown Navigator]
 page on my website.
 
 The aim of this plugin is to be able to generate a preview that it is as close as possible to
-how the page will look on GitHub but do it with more IntelliJ environment intelligence to make
+how the page will look on GitHub but do it with more IntelliJ OpenAPI intelligence to make
 editing and maintaining markdown documents easier. Developing with pleasure is only half the
 job. Real projects need to be documented. This plugin wants to extend the pleasure principle to
 the inevitable documentation part of the project.
@@ -35,6 +35,8 @@ few extensions added to make the rendering of GFM more faithful.
 
 [[Frequently Asked Questions]]
 
+[[Settings Affected by Plugin Name Change]]
+
 [[Feature Todo List]]
 
 #### Troubleshooting Common Problems
@@ -47,21 +49,21 @@ few extensions added to make the rendering of GFM more faithful.
                   
 #### Screen Shots
 
-![Screen Shot Source Preview Large](raw/master/assets/images/ScreenShot_preview.png)    
+![Screen Shot Source Preview Large](raw/master/assets/images/faq/ScreenShot_preview.png)    
 
-![Screen Shot Jfx Webview](raw/master/assets/images/ScreenShot_jfx_webview.png)
+![Screen Shot Jfx Webview](raw/master/assets/images/faq/ScreenShot_jfx_webview.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_peek_html.png)
+![Screen Shot Html](raw/master/assets/images/faq/ScreenShot_preview_html.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_color.png)
+![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Colors_and_Fonts.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_markdown.png)
+![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Main_licensed.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_parser.png)
+![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Parser.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_css.png)
+![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Stylesheet.png)
 
-![Screen Shot Html](raw/master/assets/images/ScreenShot_settings_html.png)
+![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Html.png)
 
 [Markdown]: http://daringfireball.net/projects/markdown
 [IntelliJ IDEA]: http://www.jetbrains.com/idea
@@ -73,6 +75,6 @@ few extensions added to make the rendering of GFM more faithful.
 [Android Studio]: http://developer.android.com/sdk/installing/studio.html
 [DataGrip]: https://www.jetbrains.com/datagrip
 [JetBrains plugin page]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
-[idea-multimarkdown]: http://vladsch.com/product/multimarkdown
+[Markdown Navigator]: http://vladsch.com/product/markdown-navigator
 [pegdown]: http://pegdown.org
 [sirthias]: https://github.com/sirthias

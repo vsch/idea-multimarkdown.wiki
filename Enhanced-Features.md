@@ -86,8 +86,8 @@ Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contai
 
 ### Bold, Italic, Strikethrough 
 
-Automatic closing of bold, italic and strikethrough markers can be turned on in Editor > Code
-Style > MultiMarkdown. Enabling each option will add a closing character. If however you type a
+Automatic closing of bold, italic and strikethrough markers can be turned on in <kbd>Editor > Code
+Style > Markdown</kbd>. Enabling each option will add a closing character. If however you type a
 space after the initial character then the added closing one will be removed. 
 
 ![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif) 
