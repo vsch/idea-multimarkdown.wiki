@@ -22,7 +22,7 @@ name="YourSchemeName" version="142" parent_scheme="Darcula">`.
 If it is `Default` then you need to change `parent_scheme="Default"` to
 `parent_scheme="Darcula"`. Otherwise, the IDE uses the wrong default colors from the plugin
 default color map. This would also affect other custom language plugins not just
-idea-multimarkdown.
+Markdown Navigator.
 
 Here is an example of a custom dark scheme with `parent_scheme="Default"` on the left and
 `parent_scheme="Darcula"` on the right:
@@ -35,6 +35,15 @@ This is usually caused by caches being corrupt and is not noticed after installi
 language plugin that requires re-indexing. Invalidate caches and restart. If the problem
 persists please open an issue in GitHub: [GitHub Issues](../issues)
 
+If you are using JavaFX WebView preview browser and your JRE is an Oracle JRE older than
+1.8.0u51 then it is quite possible that the combination is not stable. You should change the JRE
+to at least 1.8.0u51, which has shown to be the first stable version for use of JavaFX WebView
+preview browser for this plugin. Earlier versions of WebView have trouble with some image
+formats so your crashes can be content dependent.
+
+JetBrains bundled JRE older than 1.8.0u40b105 have also shown some issues with stability when
+displaying certain image files. 
+
 ### JavaFX WebView HTML Preview Not Working
 
 JavaFx WebView preview requires JDK 1.8.0u40 or later that includes `jfxrt.jar` in the JDK's
@@ -44,8 +53,8 @@ If `jfxrt.jar` is not found or the plugin cannot create the new editor class due
 will fall back to using the Swing preview browser: `JEditorPane` with `HTMLEditorKit` preview.
 
 If you change the boot JDK, see [[Changing Boot JDK]] for instructions, and want the plugin to
-use the new preview, deselect the `User Old Preview` in <kbd>Preferences > Other Settings >
-MultiMarkdown</kbd>.
+use the JavaFX preview, select the JavaFX as the Preview browser in Preferences on OS X and
+File/Settings on Windows and Linux, <kbd>Languages & Frameworks > Markdown</kbd>.
 
 ### GitHub Links Do Not Work
 
