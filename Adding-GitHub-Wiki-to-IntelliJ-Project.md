@@ -1,6 +1,6 @@
 
 GitHub wiki pages can be added as a sub-module of the main project and you will then be able to
-maintain the wiki in the IDE and use the MultiMarkdown plugin for editing and previewing.
+maintain the wiki in the IDE and use the Markdown Navigator plugin for editing and previewing.
 
 The IntelliJ IDE's commit and push will update your GitHub Wiki Pages.
 
@@ -23,22 +23,23 @@ adding images to GitHub issues where you can just drag and drop them from your c
    `idea-multimarkdown.wiki` subdirectory of the main project so that I can maintain these pages
    in the IDE using the plugin, while working on the plugin's source.
 
-    Name the subdirectory with a `.wiki` suffix. MultiMarkdown uses this marker to treat all
+    Name the subdirectory with a `.wiki` suffix. Markdown Navigator uses this marker to treat all
     Markdown files below as GitHub wiki pages and not regular Markdown files.
 
 3. You will now see the the wiki sub-module in your project.
-4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to <kbd>Preferences > Version
-   Control</kbd>. IntelliJ is aptly named and it already detected an **Unregistered VCS Root**
-   of the wiki subdirectory. Just click on the item for your wiki and then the <kbd>+</kbd>
-   button at the bottom of the pane as in the image below:
+4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to Preferences on OS X and
+   File/Settings on Windows and Linux, <kbd>Version Control</kbd>. IntelliJ is aptly named and
+   it already detected an **Unregistered VCS Root** of the wiki subdirectory. Just click on the
+   item for your wiki and then the <kbd>+</kbd> button at the bottom of the pane as in the image
+   below:
 
     ![vcs-settings-add-submodule.png](img/vcs-settings-add-submodule.png)
 
-5. Currently `GitHub syntax` check box is selected and disabled in <kbd>Preferences > Other
-   Settings > MultiMarkdown > Markdown Extensions</kbd>. GitHub's wiki links, with optional link
-   text, have link text come before the link address in wiki links, which is reversed from
-   Creole wiki link syntax. GitHub syntax is either `[[Link Text and Address]]` or `[[Link
-   Text|Link Address]]`.
+5. Currently `GitHub syntax` check box is selected and disabled in Preferences on OS X and
+   File/Settings on Windows and Linux, <kbd>Languages & Frameworks > Markdown > Parser</kbd>.
+   GitHub's wiki links, with optional link text, have link text come before the link address in
+   wiki links, which is reversed from Creole wiki link syntax. GitHub syntax is either `[[Link
+   Text and Address]]` or `[[Link Text|Link Address]]`.
 
 ## Maintaining wiki in the IDE
 
@@ -141,7 +142,10 @@ then all these details are handled by the plugin.
 
 **Automatic changes to references for the moved images is only available in the enhanced version
 of the plugin**, you can get a 30-day free trial here:
-[idea-multimarkdown enhanced](http://vladsch.com/product/multimarkdown)
+[Markdown Navigator Enhanced](http://vladsch.com/product/markdown-navigator)
+
+If you want to move existing images from the root wiki folder then use the IDE's change in files
+feature and use Regular expression to rename all your image references.
 
 If you want to move existing images from the root wiki folder then use the IDE's change in files
 feature and use Regular expression to rename all your image references.
