@@ -59,7 +59,7 @@ Similarly, typing between a list marker and the first character of the paragraph
 indent the continuation lines to line them up with the first position of the text on the first 
 line. 
 
-![Table Auto Format](../raw/master/assets/images/TextWrap.gif) 
+![Text Wrap](../raw/master/assets/images/TextWrap.gif) 
 
 ### Auto-format table
 

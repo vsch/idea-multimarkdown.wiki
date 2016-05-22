@@ -53,17 +53,17 @@ few extensions added to make the rendering of GFM more faithful.
 
 ![Screen Shot Jfx Webview](raw/master/assets/images/faq/ScreenShot_jfx_webview.png)
 
-![Screen Shot Html](raw/master/assets/images/faq/ScreenShot_preview_html.png)
+![Screen Shot Preview Html](raw/master/assets/images/faq/ScreenShot_preview_html.png)
 
-![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Colors_and_Fonts.png)
+![Screenshot Colors and Fonts](raw/master/assets/images/faq/Screenshot_Colors_and_Fonts.png)
 
-![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Main_licensed.png)
+![Screenshot Main Licensed](raw/master/assets/images/faq/Screenshot_Main_licensed.png)
 
-![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Parser.png)
+![Screenshot Parser](raw/master/assets/images/faq/Screenshot_Parser.png)
 
-![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Stylesheet.png)
+![Screenshot Stylesheet](raw/master/assets/images/faq/Screenshot_Stylesheet.png)
 
-![Screen Shot Html](raw/master/assets/images/faq/Screenshot_Html.png)
+![Screenshot Html](raw/master/assets/images/faq/Screenshot_Html.png)
 
 [Markdown]: http://daringfireball.net/projects/markdown
 [IntelliJ IDEA]: http://www.jetbrains.com/idea
