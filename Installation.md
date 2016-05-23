@@ -14,8 +14,8 @@ create the conflict between other markdown plugins.
 
 You can install the plugin two different ways:
 
-1. download the plugin from [IntelliJ Markdown Navigator plugin] page and install it from disk via
-   Preferences \> Plugins and clicking on <kbd>Install plugin from disk... </kbd>
+1. download the plugin from [IntelliJ Markdown Navigator plugin] page and install it from disk
+   via Preferences \> Plugins and clicking on <kbd>Install plugin from disk... </kbd>
 
 2. Go to Preferences \> Plugins and clicking on Browse Repositories... 
     1. Select Markdown Navigator from the list of plugins. You can type 'markdown' into the search
