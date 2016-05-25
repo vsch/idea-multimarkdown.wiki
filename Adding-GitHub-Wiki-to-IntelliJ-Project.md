@@ -147,6 +147,9 @@ of the plugin**, you can get a 30-day free trial here:
 If you want to move existing images from the root wiki folder then use the IDE's change in files
 feature and use Regular expression to rename all your image references.
 
+If you want to move existing images from the root wiki folder then use the IDE's change in files
+feature and use Regular expression to rename all your image references.
+
 ### File Naming Conventions
 
 #### Page, Link address and text
