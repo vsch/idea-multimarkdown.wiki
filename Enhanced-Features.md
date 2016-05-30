@@ -24,7 +24,8 @@
 | ![Editor Actions Insert Table Column](../raw/master/resources/icons/editor_actions/Insert_table_column%402x.png) | Insert table column        | Insert a column left of the column with caret.                      |
 | ![Delete Table Row](../raw/master/resources/icons/editor_actions/Delete_table_row%402x.png)                      | Delete table row           | Delete the row with the caret. Also done by <kbd>ENTER</kbd>        |
 | ![Delete Table Column](../raw/master/resources/icons/editor_actions/Delete_table_column%402x.png)                | Delete table column        | Delete the column with the column with caret.                       |
-| ![Editor Actions Reformat](../raw/master/resources/icons/editor_actions/Reformat%402x.png)                       | Reformat current element   | Wrap paragraph or format table                                      |
+| ![Editor Actions Reformat Element](../raw/master/resources/icons/editor_actions/Reformat_element%402x.png)       | Reformat current element   | Wrap paragraph or format table                                      |
+| ![Editor Actions Reformat Do](../raw/master/resources/icons/editor_actions/Reformat_document%402x.png)           | Reformat current document  | Apply code style to current document                                |
 
 ## Live Templates
 
