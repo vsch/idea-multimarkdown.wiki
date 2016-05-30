@@ -11,18 +11,21 @@
 | ![Editor Actions Strikethrough](../raw/master/resources/icons/editor_actions/Strike_through%402x.png)            | Toggle strike through text |                                                                     |
 | ![Editor Actions Code Span](../raw/master/resources/icons/editor_actions/Code_span%402x.png)                     | Toggle code span           |                                                                     |
 | ![Icons Editor Actions Link](../raw/master/resources/icons/editor_actions/Link%402x.png)                         | Insert explicit link       |                                                                     |
+| ![Editor Actions Quote Remove](../raw/master/resources/icons/editor_actions/Quote_remove%402x.png)               | Decrease quote level       |                                                                     |
+| ![Editor Actions Quote Add](../raw/master/resources/icons/editor_actions/Quote_add%402x.png)                     | Increase quote level       |                                                                     |
 | ![Editor Actions Header Level Up](../raw/master/resources/icons/editor_actions/Header_level_up%402x.png)         | Increase header level      |                                                                     |
 | ![Editor Actions Header Level Down](../raw/master/resources/icons/editor_actions/Header_level_down%402x.png)     | Decrease header level      |                                                                     |
 | ![Editor Actions Header Toggle Type](../raw/master/resources/icons/editor_actions/Header_toggle_type%402x.png)   | Toggle header type         |                                                                     |
-| ![Editor Actions List Unindent](../raw/master/resources/icons/editor_actions/List_unindent%402x.png)             | Indent list item           |                                                                     |
-| ![Editor Actions List Indent](../raw/master/resources/icons/editor_actions/List_indent%402x.png)                 | Un-indent list item        |                                                                     |
+| ![Editor Actions List Unindent](../raw/master/resources/icons/editor_actions/List_unindent%402x.png)             | Un-Indent list item        |                                                                     |
+| ![Editor Actions List Indent](../raw/master/resources/icons/editor_actions/List_indent%402x.png)                 | Indent list item           |                                                                     |
 | ![Auto Format Table](../raw/master/resources/icons/editor_actions/AutoFormat_table%402x.png)                     | Toggle auto-format table   | Toggle format table as you type mode.                               |
 | ![Editor Actions Insert Table](../raw/master/resources/icons/editor_actions/Insert_table%402x.png)               | Insert table               | Inserts a 1x3 table that you can edit to add more rows and columns. |
-| ![Editor Actions Insert Table Row](../raw/master/resources/icons/editor_actions/Insert_table_row%402x.png)       | Insert table row           | Insert a row below the caret. Also done by <kbd>ENTER</kbd>                    |
+| ![Editor Actions Insert Table Row](../raw/master/resources/icons/editor_actions/Insert_table_row%402x.png)       | Insert table row           | Insert a row below the caret. Also done by <kbd>ENTER</kbd>         |
 | ![Editor Actions Insert Table Column](../raw/master/resources/icons/editor_actions/Insert_table_column%402x.png) | Insert table column        | Insert a column left of the column with caret.                      |
-| ![Delete Table Row](../raw/master/resources/icons/editor_actions/Delete_table_row%402x.png)                      | Delete table row           | Delete the row with the caret. Also done by <kbd>ENTER</kbd>                   |
+| ![Delete Table Row](../raw/master/resources/icons/editor_actions/Delete_table_row%402x.png)                      | Delete table row           | Delete the row with the caret. Also done by <kbd>ENTER</kbd>        |
 | ![Delete Table Column](../raw/master/resources/icons/editor_actions/Delete_table_column%402x.png)                | Delete table column        | Delete the column with the column with caret.                       |
-| ![Editor Actions Reformat](../raw/master/resources/icons/editor_actions/Reformat%402x.png)                       | Reformat current element   | Wrap paragraph or format table                                      |
+| ![Editor Actions Reformat Element](../raw/master/resources/icons/editor_actions/Reformat_element%402x.png)       | Reformat current element   | Wrap paragraph or format table                                      |
+| ![Editor Actions Reformat Do](../raw/master/resources/icons/editor_actions/Reformat_document%402x.png)           | Reformat current document  | Apply code style to current document                                |
 
 ## Live Templates
 
@@ -59,7 +62,7 @@ Similarly, typing between a list marker and the first character of the paragraph
 indent the continuation lines to line them up with the first position of the text on the first 
 line. 
 
-![Table Auto Format](../raw/master/assets/images/TextWrap.gif) 
+![Text Wrap](../raw/master/assets/images/TextWrap.gif) 
 
 ### Auto-format table
 
@@ -77,8 +80,9 @@ table via the `Format element` button will also add columns but will do so at a 
 on the column that contains the caret. This way you can control where the missing columns are
 inserted. For full control you should use the `Insert table column` button. 
 
-Delete empty row/col on backspace will automatically delete a row or column when <kbd>BACKSPACE</kbd>
-results in an empty row/column. Row deletion has priority over column deletion.  
+Delete empty row/col on backspace will automatically delete a row or column when
+<kbd>BACKSPACE</kbd> results in an empty row/column. Row deletion has priority over column
+deletion.
 
 Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contains the caret.
 
@@ -86,8 +90,8 @@ Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contai
 
 ### Bold, Italic, Strikethrough 
 
-Automatic closing of bold, italic and strikethrough markers can be turned on in <kbd>Editor > Code
-Style > Markdown</kbd>. Enabling each option will add a closing character. If however you type a
-space after the initial character then the added closing one will be removed. 
+Automatic closing of bold, italic and strikethrough markers can be turned on in <kbd>Editor >
+Code Style > Markdown</kbd>. Enabling each option will add a closing character. If however you
+type a space after the initial character then the added closing one will be removed.
 
 ![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif) 

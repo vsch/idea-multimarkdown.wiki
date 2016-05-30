@@ -14,21 +14,22 @@ create the conflict between other markdown plugins.
 
 You can install the plugin two different ways:
 
-1. download the plugin from [IntelliJ Markdown Navigator plugin] page and install it from disk via
-   Preferences \> Plugins and clicking on <kbd>Install plugin from disk... </kbd>
+1. download the plugin from [IntelliJ Markdown Navigator plugin] page and install it from disk
+   via Preferences \> Plugins and clicking on <kbd>Install plugin from disk... </kbd>
 
 2. Go to Preferences \> Plugins and clicking on Browse Repositories... 
     1. Select Markdown Navigator from the list of plugins. You can type 'markdown' into the search
        field to limit the list of plugins.
     2. In the right hand information panel click the install button
-       ![button image](img/plugin-install-button.png).
+       ![Plugin Install Button](img/plugin-install-button.png).
 
 3. Restart the IDE
 
 4. You should see the Markdown Navigator document icon
-   ![icon image](../raw/master/resources/icons/application/multimarkdown%402x.png) or the
-   wiki page icon ![icon image](../raw/master/resources/icons/application/wikimarkdown%402x.png)
-   on all Markdown files in your project.
+   ![Markdown Document Icon](../raw/master/resources/icons/application/multimarkdown%402x.png)
+   or the wiki page icon
+   ![Wiki Page icon](../raw/master/resources/icons/application/wikimarkdown%402x.png) on all
+   Markdown files in your project.
 
 #### Choose Your Preview Type
 
