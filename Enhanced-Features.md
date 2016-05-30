@@ -49,8 +49,8 @@
 ### Wrap on Typing
 
 With `Wrap on typing` option enabled, typing in a text block will re-format the text block when
-a space is typed and the line containing the caret extends beyond the current right margin. This
-is done to reduce the overhead and typing delay when typing.
+a space is typed and the line containing the caret extends beyond the current right margin. The
+limitation on when wrapping is done is intended to reduce the overhead and delay when typing.
 
 <kbd><kbd>BACKSPACE</kbd></kbd> will reformat the paragraph every time.
 
