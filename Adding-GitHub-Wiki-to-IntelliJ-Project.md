@@ -1,4 +1,3 @@
-
 GitHub wiki pages can be added as a sub-module of the main project and you will then be able to
 maintain the wiki in the IDE and use the Markdown Navigator plugin for editing and previewing.
 
@@ -23,8 +22,8 @@ adding images to GitHub issues where you can just drag and drop them from your c
    `idea-multimarkdown.wiki` subdirectory of the main project so that I can maintain these pages
    in the IDE using the plugin, while working on the plugin's source.
 
-    Name the subdirectory with a `.wiki` suffix. Markdown Navigator uses this marker to treat all
-    Markdown files below as GitHub wiki pages and not regular Markdown files.
+    Name the subdirectory with a `.wiki` suffix. Markdown Navigator uses this marker to treat
+    all Markdown files below as GitHub wiki pages and not regular Markdown files.
 
 3. You will now see the the wiki sub-module in your project.
 4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to Preferences on OS X and
@@ -133,10 +132,10 @@ text](img/image-file-name.png)`.
 
 **NOTE** For the `Home` page you will need to include the either full GitHub URL to images in
 your wiki or add `wiki/` prefix to all relative image link addresses. The `Home` page resolves
-image link addresses relative to the main repository URL not the wiki/ URL. For the example above
-the link in the wiki home page should be `![alt text](wiki/img/image-file-name.png)`. The rest
-of the wiki pages behave more intuitively. If you use use the plugin's link address completion
-then all these details are handled by the plugin.
+image link addresses relative to the main repository URL not the wiki/ URL. For the example
+above the link in the wiki home page should be `![alt text](wiki/img/image-file-name.png)`. The
+rest of the wiki pages behave more intuitively. If you use use the plugin's link address
+completion then all these details are handled by the plugin.
 
 #### Moving images and updating references
 
@@ -169,7 +168,7 @@ Name#anchor-name]]` if you want the link text to be different from the page link
 Text|Page Name#anchor-name]]`
 
 Anchor refs are created automatically matching GitHub rules so that they will resolve correctly
-when the links with anchor refs are navigated on GitHub. 
+when the links with anchor refs are navigated on GitHub.
 
 You cannot have a wiki link with only an anchor reference as you can with explicit links. The
 plugin will highlight it as an unresolved link and offer a quick fix.

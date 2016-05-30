@@ -1,4 +1,3 @@
-
 **Markdown Navigator** plugin provides **[Markdown] language support for [IntelliJ IDEA],
 [RubyMine], [PhpStorm], [WebStorm], [PyCharm], [AppCode], [Android Studio] and [DataGrip].**
 
@@ -46,7 +45,7 @@ few extensions added to make the rendering of GFM more faithful.
 - [[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-not-working]]
 - [[GitHub Links Do Not Work|Troubleshooting Common Problems#github-links-do-not-work]]
 - [[IDE Crashes or Hangs After New Version of the Plugin Is Installed|Troubleshooting Common Problems#ide-crashes-or-hangs-after-new-version-of-the-plugin-is-installed]]
-                  
+
 #### Screen Shots
 
 ![Screen Shot Source Preview Large](raw/master/assets/images/faq/ScreenShot_preview.png)    
@@ -78,3 +77,4 @@ few extensions added to make the rendering of GFM more faithful.
 [Markdown Navigator]: http://vladsch.com/product/markdown-navigator
 [pegdown]: http://pegdown.org
 [sirthias]: https://github.com/sirthias
+
