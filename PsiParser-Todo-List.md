@@ -86,14 +86,14 @@
       - [x] references: insert `[]:`, move cursor after `:`, then inside `()`.
       - [x] abbreviations: insert `*[]:`, leave cursor inside brackets, then move cursor after
             `:`.
-- [ ] document tree structure display
-- [ ] code completion of tables (insert table of x columns by y rows with blank header and body
+- [x] document tree structure display
+- [x] code completion of tables (insert table of x columns by y rows with blank header and body
       columns)
-- [ ] code formatting
+- [x] code formatting
       - [ ] format fix indentations (to multiples of 4 or align with parent where possible)
-      - [ ] format tables to expand/contract all columns to reflect the column sizes and
+      - [x] format tables to expand/contract all columns to reflect the column sizes and
             alignment
-      - [ ] renumber ordered list items to reflect position
-      - [ ] group/move references to top/bottom of file
+      - [x] renumber ordered list items to reflect position
+      - [x] group/move references to top/bottom of file
 - [ ] code refactoring
       - [ ] convert HTML table to/from Markdown table

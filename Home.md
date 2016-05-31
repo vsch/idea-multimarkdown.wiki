@@ -26,6 +26,8 @@ few extensions added to make the rendering of GFM more faithful.
 
 [[Installation]]
 
+[[Document Format Options]]
+
 [[Adding GitHub Wiki to IntelliJ Project]]
 
 [[Customizing HTML Preview]]
@@ -35,8 +37,6 @@ few extensions added to make the rendering of GFM more faithful.
 [[Frequently Asked Questions]]
 
 [[Settings Affected by Plugin Name Change]]
-
-[[Feature Todo List]]
 
 #### Troubleshooting Common Problems
 
