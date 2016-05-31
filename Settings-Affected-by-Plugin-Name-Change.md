@@ -14,12 +14,13 @@ options were made:
    store the color scheme settings will not be changed until you make a change to any scheme
    causing them to be saved. Unless you are manipulating these files outside the IDE mechanism
    you need not worry about this detail.
-6. Live Template group changed to `Markdown` from `MultiMarkdown`. The renaming happens the first
-  time you start the IDE with the new plugin. However, for that session you may see two
-  `Markdown` groups in Live Templates. You can safely ignore this because only one group will be
-  visible the next time you start the IDE.
+6. Live Template group changed to `Markdown` from `MultiMarkdown`. The renaming happens the
+   first time you start the IDE with the new plugin. However, for that session you may see two
+   `Markdown` groups in Live Templates. You can safely ignore this because only one group will
+   be visible the next time you start the IDE.
 7. All configuration sections were changed to `Markdown` from `MultiMarkdown`
 8. Intention settings are not migrated. If you disabled some intentions in the `MultiMarkdown`
    group you will need to disable them again in the `Markdown` group.
 
 [Fletcher T. Penney's MultiMarkdown]: http://fletcherpenney.net/multimarkdown/
+

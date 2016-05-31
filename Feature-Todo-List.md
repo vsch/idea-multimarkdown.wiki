@@ -9,7 +9,7 @@
 
 ### Features to be included in licensed version:
 
-- [ ] Add header and footer HTML page custom text, with options to replace existing or include
+- [x] Add header and footer HTML page custom text, with options to replace existing or include
       above or below existing. So that greater user customizations can be achieved.
 - [x] Add validation of links to anchor links and set class to "absent" for those whose target
       anchor is missing

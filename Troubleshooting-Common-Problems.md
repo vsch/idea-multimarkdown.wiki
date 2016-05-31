@@ -6,7 +6,7 @@ exception to this is **[GFM]** which provides a preview rendered by chromium bro
 markdown to HTML converted by GitHub. It does not provide any language based features that
 create the conflict between other markdown plugins.
 
-![Screen Shot Plugin Conflict](../raw/master/assets/images/faq/ScreenShot_PluginConflict.png) 
+![Screen Shot Plugin Conflict](../raw/master/assets/images/faq/ScreenShot_PluginConflict.png)
 
 [GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
 
@@ -18,11 +18,11 @@ file will have the name of your scheme and a `.icls` extension.
 
 For a dark scheme the first line should have Darcula as the `parent_scheme` attribute: `<scheme
 name="YourSchemeName" version="142" parent_scheme="Darcula">`.
- 
+
 If it is `Default` then you need to change `parent_scheme="Default"` to
 `parent_scheme="Darcula"`. Otherwise, the IDE uses the wrong default colors from the plugin
-default color map. This would also affect other custom language plugins not just
-Markdown Navigator.
+default color map. This would also affect other custom language plugins not just Markdown
+Navigator.
 
 Here is an example of a custom dark scheme with `parent_scheme="Default"` on the left and
 `parent_scheme="Darcula"` on the right:
@@ -42,7 +42,7 @@ preview browser for this plugin. Earlier versions of WebView have trouble with s
 formats so your crashes can be content dependent.
 
 JetBrains bundled JRE older than 1.8.0u40b105 have also shown some issues with stability when
-displaying certain image files. 
+displaying certain image files.
 
 ### JavaFX WebView HTML Preview Not Working
 

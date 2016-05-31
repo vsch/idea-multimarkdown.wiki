@@ -1,12 +1,12 @@
 On OS X JetBrains bundled JDK gives superior text rendering quality to the Oracle JDK. Depending
 on the version you may or may not have the necessary javafx libraries.
 
-You can get the JRE version from the product's about box: 
+You can get the JRE version from the product's about box:
 
-![Screenshot About JDK](../raw/master/assets/images/faq/Screenshot_About_JDK.png) 
+![Screenshot About JDK](../raw/master/assets/images/faq/Screenshot_About_JDK.png)
 
-**Bundled JDK version 1.8.0u40b132** does not require changing the boot jdk and will support both
-Swing and JavaFX previews.
+**Bundled JDK version 1.8.0u40b132** does not require changing the boot jdk and will support
+both Swing and JavaFX previews.
 
 **Bundled JDK version 1.8.0u40b119** and earlier does not have JavaFX jar files which will be
 downloaded and installed by the plugin. However, the JDK is missing some native media libraries
@@ -32,9 +32,7 @@ full path of the location of the JDK you want the product to use:
 
 The list of directories used by the IDE is operating system dependent, see
 [Directories used by the IDE to store settings, caches, plugins and logs – JetBrains Support]
-    
+
 [Selecting the JDK version the IDE will run under]: https://intellij-support.jetbrains.com/hc/en-us/articles/206827547-Selecting-the-JDK-version-the-IDE-will-run-under
 [Directories used by the IDE to store settings, caches, plugins and logs – JetBrains Support]: https://intellij-support.jetbrains.com/hc/en-us/articles/206827437-Directories-used-by-the-IDE-to-store-settings-caches-plugins-and-logs
 [Creating a Bundled JDK With JavaFX for OS X]: https://vladsch.com/blog/12
-
-

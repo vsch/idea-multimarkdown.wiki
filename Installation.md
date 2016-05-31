@@ -1,4 +1,3 @@
-
 ### Requirements
 
 The plugin will work on a JetBrains product with minimum build of 141.1532, which is IDEA
@@ -17,9 +16,9 @@ You can install the plugin two different ways:
 1. download the plugin from [IntelliJ Markdown Navigator plugin] page and install it from disk
    via Preferences \> Plugins and clicking on <kbd>Install plugin from disk... </kbd>
 
-2. Go to Preferences \> Plugins and clicking on Browse Repositories... 
-    1. Select Markdown Navigator from the list of plugins. You can type 'markdown' into the search
-       field to limit the list of plugins.
+2. Go to Preferences \> Plugins and clicking on Browse Repositories...
+    1. Select Markdown Navigator from the list of plugins. You can type 'markdown' into the
+       search field to limit the list of plugins.
     2. In the right hand information panel click the install button
        ![Plugin Install Button](img/plugin-install-button.png).
 
@@ -66,7 +65,7 @@ Information** text box or use the <kbd>Load License from vladsch.com</kbd> butto
 dialog box that will allow you to enter your licensee e-mail and name then proceed to download
 it from the vladsch.com server.
 
-![Screenshot License Fetch](../raw/master/assets/images/faq/Screenshot_License_fetch.png) 
+![Screenshot License Fetch](../raw/master/assets/images/faq/Screenshot_License_fetch.png)
 
 :exclamation: You can set a license password on your license by logging into your
 [vladsch.com](https://vladsch.com/user) account setting the password for your license in the
@@ -92,19 +91,19 @@ The screen image shows all the sections in preferences or settings, depending on
 that contain Markdown Navigator configuration items, with other sections removed from the image
 for brevity:
 
-![Screenshot Main Unlicensed](../raw/master/assets/images/faq/Screenshot_Main_unlicensed.png) 
+![Screenshot Main Unlicensed](../raw/master/assets/images/faq/Screenshot_Main_unlicensed.png)
 
 1. Code Folding - Fold by default settings
 2. Colors & Fonts \> Markdown - syntax highlighting color settings
 3. Code Style \> Markdown - wrap on typing, right margin, smart edit settings and element
    formatting styles.
-4. Live Templates - Markdown template group contains the default live templates included in
-   the plugin
+4. Live Templates - Markdown template group contains the default live templates included in the
+   plugin
 5. Intentions - Markdown group contains the intention actions provided by the plugin. Individual
    intentions can be disabled here.
 6. Languages & Frameworks \> Markdown - this contains the main settings for the update channel
    selection, preview, application settings and licensing. Subsections include:
-    1. Parser - Markdown parser extensions and options. 
+    1. Parser - Markdown parser extensions and options.
     2. Stylesheet - Preview stylesheet options and customizations
     3. HTML Generation - Preview HTML generation customizations
     4. Notice - Copyright notices for libraries and code used by the plugin
@@ -112,3 +111,4 @@ for brevity:
 [GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
 [IntelliJ Markdown Navigator plugin]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
 [JavaFX WebView HTML Preview Not Working]: Troubleshooting-Common-Problems#javafx-webview-html-preview-not-working
+

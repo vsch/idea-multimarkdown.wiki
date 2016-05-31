@@ -9,10 +9,10 @@ and Linux, <kbd>Languages & Frameworks > Markdown > Stylesheet</kbd>
 
 ![Screen Shot Settings Css](../raw/master/assets/images/faq/Screenshot_Stylesheet.png)
 
-HTML customization settings are found in Markdown Navigator preferences in HTML Generator section. It
-has several text editor boxes which let you insert custom HTML code in a particular point in the
-generated HTML. The location of the insertion is shown in the form to make it easier to
-decipher.
+HTML customization settings are found in Markdown Navigator preferences in HTML Generator
+section. It has several text editor boxes which let you insert custom HTML code in a particular
+point in the generated HTML. The location of the insertion is shown in the form to make it
+easier to decipher.
 
 ![Screen Shot Settings Html](../raw/master/assets/images/faq/Screenshot_Html.png)
 

@@ -1,7 +1,6 @@
-
 ## Toolbar Actions
 
-![Screen Shot Toolbar](img/ScreenShot_toolbar.png) 
+![Screen Shot Toolbar](img/ScreenShot_toolbar.png)
 
 | Button                                                                                                           | Action                     | Notes                                                               |
 |------------------------------------------------------------------------------------------------------------------|----------------------------|---------------------------------------------------------------------|
@@ -56,29 +55,29 @@ limitation on when wrapping is done is intended to reduce the overhead and delay
 
 Additionally, typing/backspacing a space or a block quote `>` before the first character of a
 paragraph will optionally match the block quote markers and indentation on all the continuation
-lines for the paragraph. 
+lines for the paragraph.
 
 Similarly, typing between a list marker and the first character of the paragraph will optionally
-indent the continuation lines to line them up with the first position of the text on the first 
-line. 
+indent the continuation lines to line them up with the first position of the text on the first
+line.
 
-![Text Wrap](../raw/master/assets/images/TextWrap.gif) 
+![Text Wrap](../raw/master/assets/images/TextWrap.gif)
 
 ### Auto-format table
 
 With `Auto-format table on typing` enabled will result in the table formatting options being
 applied as you edit the table. This does delay the typing but does make it easier to see the
-results. When performing extensive edits to a table you can temporarily turn off this options on 
+results. When performing extensive edits to a table you can temporarily turn off this options on
 the toolbar.
 
-![Table Auto Format](../raw/master/assets/images/TableAutoFormat.gif) 
+![Table Auto Format](../raw/master/assets/images/TableAutoFormat.gif)
 
 If `Add missing columns` is enabled the typing before the leftmost pipe character will insert a
 column into the table before the first column. Typing after the rightmost pipe character will
 add a column after the last. If the table rows have un-even column numbers then reformatting a
 table via the `Format element` button will also add columns but will do so at a location based
 on the column that contains the caret. This way you can control where the missing columns are
-inserted. For full control you should use the `Insert table column` button. 
+inserted. For full control you should use the `Insert table column` button.
 
 Delete empty row/col on backspace will automatically delete a row or column when
 <kbd>BACKSPACE</kbd> results in an empty row/column. Row deletion has priority over column
@@ -86,7 +85,7 @@ deletion.
 
 Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contains the caret.
 
-![Table Add Missing](../raw/master/assets/images/TableAddMissing.gif) 
+![Table Add Missing](../raw/master/assets/images/TableAddMissing.gif)
 
 ### Bold, Italic, Strikethrough 
 
@@ -94,4 +93,4 @@ Automatic closing of bold, italic and strikethrough markers can be turned on in 
 Code Style > Markdown</kbd>. Enabling each option will add a closing character. If however you
 type a space after the initial character then the added closing one will be removed.
 
-![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif) 
+![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif)
