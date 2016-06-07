@@ -17,6 +17,8 @@
 | ![Editor Actions Header Toggle Type](../raw/master/resources/icons/editor_actions/Header_toggle_type%402x.png)   | Toggle header type         |                                                                     |
 | ![Editor Actions List Unindent](../raw/master/resources/icons/editor_actions/List_unindent%402x.png)             | Un-Indent list item        |                                                                     |
 | ![Editor Actions List Indent](../raw/master/resources/icons/editor_actions/List_indent%402x.png)                 | Indent list item           |                                                                     |
+| ![Editor Actions List Tight](../raw/master/resources/icons/editor_actions/List_tight%402x.png)                   | Single space list items    |                                                                     |
+| ![Editor Actions List Loose](../raw/master/resources/icons/editor_actions/List_loose%402x.png)                   | Double space list items    |                                                                     |
 | ![Auto Format Table](../raw/master/resources/icons/editor_actions/AutoFormat_table%402x.png)                     | Toggle auto-format table   | Toggle format table as you type mode.                               |
 | ![Editor Actions Insert Table](../raw/master/resources/icons/editor_actions/Insert_table%402x.png)               | Insert table               | Inserts a 1x3 table that you can edit to add more rows and columns. |
 | ![Editor Actions Insert Table Row](../raw/master/resources/icons/editor_actions/Insert_table_row%402x.png)       | Insert table row           | Insert a row below the caret. Also done by <kbd>ENTER</kbd>         |
