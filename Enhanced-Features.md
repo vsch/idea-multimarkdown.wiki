@@ -86,7 +86,7 @@ on the column that contains the caret. This way you can control where the missin
 inserted. For full control you should use the `Insert table column` button.
 
 Delete empty row/col on backspace will automatically delete a row or column when
-<kbd>BACKSPACE</kbd> results in an empty row/column. Row deletion has priority over column
+<kbd>BACKSPACE</kbd> is performed in an empty row/column. Row deletion has priority over column
 deletion.
 
 Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contains the caret.
