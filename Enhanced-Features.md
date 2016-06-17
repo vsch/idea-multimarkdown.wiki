@@ -38,6 +38,7 @@
 |---------------|-----------------|---------------------------------------------------------|
 | Abbreviation  | `.abbreviation` | `*[]: `                                                 |
 | Code fence    | `.codefence`    | \`\`\` ... \`\`\`                                       |
+| Emoji         | `.emoji`        | `::`                                                    |
 | Explicit link | `.link`         | `[]()`                                                  |
 | Footnote      | `.footnote`     | `[^]: `                                                 |
 | Footnote Ref  | `.rfootnote`    | `[^]`                                                   |
