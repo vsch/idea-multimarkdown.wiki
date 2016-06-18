@@ -54,8 +54,8 @@
         -------------
         ```
 
-    - [ ] Ordered list renumbering 
-    - [ ] List item indentation to match item, sub-item and lazy continuation indentations ie: 
+    - [x] Ordered list renumbering 
+    - [x] List item indentation to match item, sub-item and lazy continuation indentations ie: 
     
         ```
         1. List Item
@@ -122,6 +122,6 @@ file will contain source that will render equivalent results to the extension.
       abbreviated text:
 
     ```
-    <!--<[ABBR]>--><a href="#" title="Expanded Abbreviation" style="text-decoration: none">Abbr</a>
+    <!--<[ABBR]>--><a href="#" title="Expanded Abbreviation">Abbr</a>
     ```
 
