@@ -102,21 +102,30 @@ type a space after the initial character then the added closing one will be remo
 
 ![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif)
 
-### Table Of Contents
+### Simulated Table Of Contents
 
 Table of contents for your document can be generated for most standard markdown parsers that do
 not support a table of contents element. 
 
-Enable `Simulated TOC` in Languages & Frameworks > Markdown > Parser and choose whether you
-want: 
+The table of contents tag was chosen to appear as an unused reference definition that will not
+render on even plain vanilla markdown processors. Markdown Navigator automatically updates the
+lines after the tag when you format the element or document with Update TOC option enabled in
+Code Style > Markdown. 
 
+Some parsers require a blank line above the first list item, unless the preceding line is a
+header. For these parsers you will need to include a title so that the heading is generated.
+
+Enable `Simulated TOC` in Languages & Frameworks > Markdown > Parser. In Code Style > Markdown
+in the Table of Contents section choose among the following options: 
+
+- On format: do not change, update, remove generated toc text 
 - Markdown or HTML versions
 - to use only the heading text or include any inline formatting present in the heading
 - use bullet or number lists
 
-HTML handles skipped headers gracefully. Markdown cannot
-since it is impossible to created a list without a list item. Choose HTML version if your
-destination HTML parser supports HTML in markdown documents. GitHub supports both versions. 
+HTML handles skipped headers gracefully. Markdown cannot since it is impossible to create a list
+without a list item. Choose HTML version if your destination HTML parser supports HTML in
+markdown documents. GitHub supports both versions. 
 
 The TOC tag has the following format: `[TOC levels=#] #### "Table of Contents Title"` 
 
@@ -127,11 +136,6 @@ The TOC tag has the following format: `[TOC levels=#] #### "Table of Contents Ti
    above the table of contents listing.
 
 3. `"Title"` specifies the text the table of contents title.
-
-The table of contents tag was chosen to appear as a reference definition that will not render on
-even plain vanilla markdown processors. Markdown Navigator automatically updates the lines after the tag.
-Some parsers require a blank line above the first list item, unless the preceding line is a
-header. For these parsers you will need to include a title so that the heading is generated.
 
 The lines after the `[TOC]` tag are automatically updated to reflect the content of the
 document.
@@ -178,19 +182,20 @@ content:
 
 ```markdown
 [TOC levels=3]: #### "Table of Contents"  
-<h4>Table of Contents</h4>
-<ul>
-  <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
-    <ul>
-      <li><a href="#heading-11-some-italic">Heading 1.1 <em>some italic</em></a>
-        <ul>
-          <li><a href="#heading-111">Heading 1.1.1</a></li>
-          <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  <strong><em>some bold italic</em></strong></a></li>
-        </ul>
-      </li>
-    </ul>
-  </li>
-</ul>
+<div><h4>Table of Contents</h4>
+  <ul>
+    <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
+      <ul>
+        <li><a href="#heading-11-some-italic">Heading 1.1 <em>some italic</em></a>
+          <ul>
+            <li><a href="#heading-111">Heading 1.1.1</a></li>
+            <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  <strong><em>some bold italic</em></strong></a></li>
+          </ul>
+        </li>
+      </ul>
+    </li>
+  </ul>
+</div>
 ```
 
 
