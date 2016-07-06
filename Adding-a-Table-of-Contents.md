@@ -15,9 +15,9 @@ Style > Markdown.
 
 ### Updating Table Of Contents
 
-Enable `TOC` in Languages & Frameworks > Markdown > Parser. In Code Style > Markdown in the
-Table of Contents section you can choose among the following default options to use unless it is
-given in the `TOC` element:
+Enable `Table of Contents` in Languages & Frameworks > Markdown > Parser. In Code Style > Markdown in
+the Table of Contents section you can choose among the following default options to use unless
+it is given in the `[TOC]:#` element:
 
 - On format document: do not change, update, remove generated toc text.
 - Markdown or HTML versions.
