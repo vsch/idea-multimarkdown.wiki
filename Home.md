@@ -28,7 +28,7 @@ few extensions added to make the rendering of GFM more faithful.
 
 [[Document Format Options]]
 
-[[Creating a Table of Contents]]
+[[Adding a Table of Contents]]
 
 [[Adding GitHub Wiki to IntelliJ Project]]
 

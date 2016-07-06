@@ -29,8 +29,8 @@
 | ![Editor Actions Insert Table Column](../raw/master/resources/icons/editor_actions/Insert_table_column%402x.png)     | Insert table column        | Insert a column left of the column with caret.                                                                                 |
 | ![Delete Table Row](../raw/master/resources/icons/editor_actions/Delete_table_row%402x.png)                          | Delete table row           | Delete the row with the caret. Also done by <kbd>ENTER</kbd>                                                                   |
 | ![Delete Table Column](../raw/master/resources/icons/editor_actions/Delete_table_column%402x.png)                    | Delete table column        | Delete the column with the column with caret.                                                                                  |
-| ![Editor Actions Reformat Element](../raw/master/resources/icons/editor_actions/Reformat_element%402x.png)           | Reformat current element   | Wrap paragraph or format table                                                                                                 |
-| ![Editor Actions Reformat Do](../raw/master/resources/icons/editor_actions/Reformat_document%402x.png)               | Reformat current document  | Apply code style to current document                                                                                           |
+| ![Editor Actions Reformat Element]                                                                                   | Reformat current element   | Wrap paragraph or format table                                                                                                 |
+| ![Editor Actions Reformat Document]                                                                                  | Reformat current document  | Apply code style to current document                                                                                           |
 
 ## Live Templates
 
@@ -105,62 +105,13 @@ type a space after the initial character then the added closing one will be remo
 ### Updating Table Of Contents
 
 Table of contents for your document can be generated for standard markdown parsers that do not
-support a table of contents element. 
+support a table of contents element.
 
-The table of contents tag was chosen to appear as an unused reference definition that will not
-render on plain vanilla markdown processors. Markdown Navigator automatically updates the
-lines after the tag when you format the element or document with Update TOC option enabled in
-Code Style > Markdown. 
+The lines after the `[TOC]: #` tag are updated to reflect the content of the document when you
+reformat document ![Editor Actions Reformat Document] or reformat element
+![editor actions reformat element]. More details [[Adding a Table of Contents]]
 
-:warning: Some parsers require a blank line above the first list item, unless the preceding line is a
-header. For these parsers you will need to include a title so that the heading is generated.
-
-Enable `TOC` in Languages & Frameworks > Markdown > Parser. In Code Style > Markdown
-in the Table of Contents section you can choose among the following default options to use
-unless it is given in the `TOC` element: 
-
-- On format document: do not change, update, remove generated toc text.
-- Markdown or HTML versions.
-- to use only the heading text or include any inline formatting present in the heading. 
-- use bullet or number lists. 
-
-The TOC tag has the following format: `[TOC options]: #### "Table of Contents Title"` 
-
-1. `options` consists of space separated list of options:
-    
-    - `levels=levelList` where level list is a comma separated list of levels or ranges. Default
-      is to include heading levels 1 to 3. Examples: 
-        - `levels=4` include levels 1,2,3,4 
-        - `levels=2-4` include levels 2,3,4 
-        - `levels=2-4,5` include levels 2,3,4,5 
-        - `levels=1,3` include levels 1,3 
-    
-    - `html` generate HTML version of the TOC
-    
-    - `markdown` generate Markdown version of the TOC
-    
-    - `text` to only include the text component of the heading
-    
-    - `formatted` to include text and inline formatting
-    
-    - `bullets` or `unordered` to use a bullet list for the TOC items
-    
-    - `numeric` or `numbered` or `ordered` to use a numbered list for TOC items
-    
-    :exclamation: You only need to include enough letters of the option to distinguish it from other
-    options. Effectively this means that only the first letter is needed for all options.
-    
-2. `####` following the `[TOC]:` element specify the header level to use for the heading above
-   the table of contents listing. You need to include at least one `#` for the TOC element to be
-   recognized.
-
-3. `"Title"` specifies the text for the table of contents heading. If omitted or blank then no
-   heading will be generated for the table of contents.
-
-The lines after the `[TOC]: #` tag are updated to reflect the content of the document.
-
-Assuming these headers in the document the table of contents will have the following
-content: 
+For a toc element `[TOC levels=3]: #### "Table of Contents"` and these headers in the document:
 
 ```markdown
 # Heading **some bold** 1
@@ -171,28 +122,29 @@ content:
 ### Heading 2.0.1
 ```
 
-* * *
+After an update the table of contents element will look like the following:
 
 **Markdown version:**
 
 ```markdown
 [TOC levels=3]: #### "Table of Contents"  
-#### Table of Contents 
+#### Table of Contents
 - [Heading **some bold** 1](#heading-some-bold-1)
     - [Heading 1.1 _some italic_](#heading-11-some-italic)
         - [Heading 1.1.1](#heading-111)
         - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
 - [Heading 2](#heading-2)
-    - [Heading 2.0.1](#heading-201) 
+    - [Heading 2.0.1](#heading-201)
 ```
 
-#### Table of Contents 
+#### Table of Contents
+
 - [Heading **some bold** 1](#heading-some-bold-1)
     - [Heading 1.1 _some italic_](#heading-11-some-italic)
         - [Heading 1.1.1](#heading-111)
         - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
 - [Heading 2](#heading-2)
-    - [Heading 2.0.1](#heading-201) 
+    - [Heading 2.0.1](#heading-201)
 
 * * *
 
@@ -202,10 +154,13 @@ content:
 [TOC levels=3]: #### "Table of Contents"  
 <div><h4>Table of Contents</h4>
   <ul>
-    <li><a href="#heading-some-bold-1">Heading some bold 1</a>
+    <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
     <ul>
-      <li><a href="#heading-111">Heading 1.1.1</a></li>
-      <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  some bold italic</a>
+      <li><a href="#heading-11-some-italic">Heading 1.1 <em>some italic</em></a>
+      <ul>
+        <li><a href="#heading-111">Heading 1.1.1</a></li>
+        <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  <strong><em>some bold italic</em></strong></a>
+      </ul></li>
     </ul></li>
     <li><a href="#heading-2">Heading 2</a>
     <ul>
@@ -215,13 +170,15 @@ content:
 </div>
 ```
 
-
 <div><h4>Table of Contents</h4>
   <ul>
-    <li><a href="#heading-some-bold-1">Heading some bold 1</a>
+    <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
     <ul>
-      <li><a href="#heading-111">Heading 1.1.1</a></li>
-      <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  some bold italic</a>
+      <li><a href="#heading-11-some-italic">Heading 1.1 <em>some italic</em></a>
+      <ul>
+        <li><a href="#heading-111">Heading 1.1.1</a></li>
+        <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  <strong><em>some bold italic</em></strong></a>
+      </ul></li>
     </ul></li>
     <li><a href="#heading-2">Heading 2</a>
     <ul>
@@ -230,5 +187,5 @@ content:
   </ul>
 </div>
 
-
-
+[Editor Actions Reformat Element]: ../raw/master/resources/icons/editor_actions/Reformat_element%402x.png
+[Editor Actions Reformat Document]: ../raw/master/resources/icons/editor_actions/Reformat_document%402x.png
