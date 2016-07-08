@@ -28,10 +28,11 @@ the most comfortable way to configure your TOC settings and TOC markdown element
 
 ![Refactoring Screen Shot Edit TOC Options](../raw/master/assets/images/faq/refactoring/ScreenShot_Edit_TOC_Options.png) 
 
-- On format document: do not change, update, remove generated toc text.
-- Markdown or HTML versions.
-- to use only the heading text or include any inline formatting present in the heading.
-- use bullet or number lists.
+- On format document: do not change, **update**, remove generated toc text.
+- On save document: **format** or no action.
+- **Markdown** or HTML versions.
+- to use only the heading text or **include inline formatting**
+- use **bullet** or number lists.
 
 The TOC tag has the following format: `[TOC options]: # "Table of Contents Title"`
 
@@ -48,11 +49,11 @@ The TOC tag has the following format: `[TOC options]: # "Table of Contents Title
 
     - `markdown` generate Markdown version of the TOC
 
-    - `text` to only include the text component of the heading
+    - `text` to only include the text of the heading
 
     - `formatted` to include text and inline formatting
 
-    - `bullets` to use a bullet list for the TOC items
+    - `bullet` to use a bullet list for the TOC items
 
     - `numbered` to use a numbered list for TOC items
 
