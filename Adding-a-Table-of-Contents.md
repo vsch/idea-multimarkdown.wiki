@@ -19,12 +19,14 @@ Enable `Table of Contents` in Languages & Frameworks > Markdown > Parser. In Cod
 Markdown in the Table of Contents section you can choose among the following default options to
 use unless it is given in the `[TOC]:#`.
 
-### Configuring Format Options
+### TOC Format Options
 
 The TOC options are available in code style settings and in the `Edit Table of Contents options`
 intention. The latter will show a preview of your TOC element with heading from the same file
 and will allow you to copy the options you select to project code style settings. It is probably
 the most comfortable way to configure your TOC settings and TOC markdown elements.
+
+![Refactoring Screen Shot Edit TOC Options](../raw/master/assets/Faq/Refactoring/ScreenShot_Edit_TOC_Options.png) 
 
 - On format document: do not change, update, remove generated toc text.
 - Markdown or HTML versions.
@@ -36,11 +38,11 @@ The TOC tag has the following format: `[TOC options]: # "Table of Contents Title
 1. `options` consists of space separated list of options:
 
     - `levels=levelList` where level list is a comma separated list of levels or ranges. Default
-      is to include heading levels 1 to 3. Examples:
-        - `levels=4` include levels 1,2,3,4
-        - `levels=2-4` include levels 2,3,4
-        - `levels=2-4,5` include levels 2,3,4,5
-        - `levels=1,3` include levels 1,3
+      is to include heading levels 2 and 3. Examples:
+        - `levels=4` include levels 2,3 and 4
+        - `levels=2-4` include levels 2,3 and 4. same as `levels=4`
+        - `levels=2-4,5` include levels 2,3,4 and 5
+        - `levels=1,3` include levels 1 and 3
 
     - `html` generate HTML version of the TOC
 

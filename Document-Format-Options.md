@@ -1,18 +1,24 @@
-![Screenshot Code Style](../raw/master/assets/images/faq/Screenshot_CodeStyle.png)
-
 [TOC]: # 
 ### Table of Contents
+- [Editor > Code Style :: Markdown](#editor--code-style--markdown)
 - [General Options](#general-options)
 - [Text Formatting](#text-formatting)
 - [Arrange Elements](#arrange-elements)
 - [Header Options](#header-options)
     - [Atx Headers](#atx-headers)
+    - [Setext Headers](#setext-headers)
 - [Block Quote Options](#block-quote-options)
 - [Definition Options](#definition-options)
 - [List Item Options](#list-item-options)
 - [Code Fence and Verbatim Options](#code-fence-and-verbatim-options)
 - [Table of Contents Options](#table-of-contents-options)
 - [Table Options](#table-options)
+
+* * *
+
+## Editor > Code Style :: Markdown
+
+![Screenshot Code Style](../raw/master/assets/images/faq/Screenshot_CodeStyle.png)
 
 ## General Options
 
@@ -232,7 +238,7 @@ in the document by selecting the desired prefix
   number of columnns. 
 - `Space around |` when selected will put spaces around column separator and lead/trailing `|`
 - `Left Align Marker`, option on how to treat the optional left alignment marker  
-![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png) 
+  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png) 
     - `No Change` leave as is
     - `Add` add if it is missing and the column is left aligned  
     - `Remove` remove if the column is left aligned 

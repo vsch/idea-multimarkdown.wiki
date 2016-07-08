@@ -1,3 +1,15 @@
+[TOC]: # 
+### Table of Contents
+- [Toolbar Actions](#toolbar-actions)
+- [Live Templates](#live-templates)
+- [As You Type Enhancements](#as-you-type-enhancements)
+    - [Wrap on Typing](#wrap-on-typing)
+    - [Auto-format table](#auto-format-table)
+    - [Bold, Italic, Strikethrough](#bold-italic-strikethrough)
+    - [Table Of Contents](#table-of-contents)
+
+* * *
+
 ## Toolbar Actions
 
 ![Screen Shot Toolbar](img/ScreenShot_toolbar.png)
@@ -128,8 +140,8 @@ After an update the table of contents element will look like the following:
 **Markdown version:**
 
 ```markdown
-[TOC levels=1-3]: #### "Table of Contents"  
-#### Table of Contents
+[TOC levels=1-3]: #### "Contents"  
+#### Contents
 - [Heading **some bold** 1](#heading-some-bold-1)
     - [Heading 1.1 _some italic_](#heading-11-some-italic)
         - [Heading 1.1.1](#heading-111)
@@ -138,7 +150,7 @@ After an update the table of contents element will look like the following:
     - [Heading 2.0.1](#heading-201)
 ```
 
-#### Table of Contents
+#### Contents
 - [Heading **some bold** 1](#heading-some-bold-1)
     - [Heading 1.1 _some italic_](#heading-11-some-italic)
         - [Heading 1.1.1](#heading-111)
@@ -151,8 +163,8 @@ After an update the table of contents element will look like the following:
 **HTML version:**
 
 ```markdown
-[TOC levels=1-3]: #### "Table of Contents"  
-<div><h4>Table of Contents</h4>
+[TOC levels=1-3]: #### "Contents"  
+<div><h4>Contents</h4>
   <ul>
     <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
     <ul>
@@ -170,7 +182,7 @@ After an update the table of contents element will look like the following:
 </div>
 ```
 
-<div><h4>Table of Contents</h4>
+<div><h4>Contents</h4>
   <ul>
     <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
     <ul>
