@@ -1,6 +1,6 @@
 [TOC]: # 
 ### Table of Contents
-- [Editor > Code Style :: Markdown](#editor--code-style--markdown)
+- [Editor > Code Style > Markdown](#editor--code-style--markdown)
 - [General Options](#general-options)
 - [Text Formatting](#text-formatting)
 - [Arrange Elements](#arrange-elements)
@@ -16,7 +16,7 @@
 
 * * *
 
-## Editor > Code Style :: Markdown
+## Editor > Code Style > Markdown
 
 ![Screenshot Code Style](../raw/master/assets/images/faq/Screenshot_CodeStyle.png)
 
@@ -71,8 +71,8 @@
 
 Select how you want to arrange elements whose placement in the document does not affect the
 final rendering of HTML: abbreviations, footnotes and references. In all cases the ordering of
-the elements of the same type, relative to each other is preserved if sort option is
-`Not Sorted`.  
+the elements of the same type, relative to each other is preserved if sort option is `Not
+Sorted`.  
 ![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Placement.png)
 
 - `No Change` leave the elements where they are
@@ -84,9 +84,9 @@ the elements of the same type, relative to each other is preserved if sort optio
 ![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_PlacementSort.png)
 
 - `Not Sorted` leave the elements in the same relative order
-- `Sorted` elements are sorted by their reference id 
-- `Sorted, unused last` used and unused elements are grouped then sorted by their id within the 
-  group. 
+- `Sorted` elements are sorted by their reference id
+- `Sorted, unused last` used and unused elements are grouped then sorted by their id within the
+  group.
 
 ## Header Options
 
@@ -115,9 +115,9 @@ the elements of the same type, relative to each other is preserved if sort optio
 
 - `Equalize marker` will equalize the marker to the length of the heading text   
 - `on edit` if `Equalize marker` is selected enabling this option will also equalize the marker
-  when the header text is edited via typing or BACKSPACE 
+  when the header text is edited via typing or BACKSPACE
 - `on ENTER` if `Equalize marker` is selected enabling this option will also equalize the marker
-  when ENTER is hit on the text line or the marker line of the header. 
+  when ENTER is hit on the text line or the marker line of the header.
 
 ## Block Quote Options
 
@@ -170,14 +170,14 @@ in the document by selecting the desired prefix
 - `Right align numeric items` when selected ordered list items will be right aligned withing the
   parent list. :warning: GitHub will not interpret lists correctly when this option is selected.  
 - `List spacing` how to format lists  
-  ![Screen Shot Style List Spacing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListSpacing.png) 
+  ![Screen Shot Style List Spacing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListSpacing.png)
     - `No Change` controlled by blank lines between items
-    - `Loose if has loose item` make all items loose if a list has one loosely spaced item 
+    - `Loose if has loose item` make all items loose if a list has one loosely spaced item
     - `Tight if has tight item` make all items tight if a list has one tightly spaced item
     - `Loose` always loose
     - `Tight` always tight
 - `Bullet list marker` marker to use for the bullet lists  
-   ![Screen Shot Style List Bullet](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListBullet.png) 
+  ![Screen Shot Style List Bullet](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListBullet.png)
     - `No Change` leave markers unchanged
     - `-` change all to dashes  
     - `*` change all to dashes  
@@ -199,7 +199,7 @@ in the document by selecting the desired prefix
 
 - Code Fence Marker options allow you to select what characters to use for the markers and the
   minimum number of these characters.   
-  ![Codestyle Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png) 
+  ![Codestyle Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png)
 - Code Fence `Match closing marker to opening marker` when selected will make the closing marker
   use the same characters as the opening marker
 - Code Fence `Minimize Code Indent` when selected will remove extra indentation from the
@@ -212,46 +212,47 @@ in the document by selecting the desired prefix
 ![Screen Shot Style Tables](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TOC.png)
 
 - `On Format` on document or element re-format action behavior for TOC elements. Generated
-  content will be unchanged, updated or removed. 
+  content will be unchanged, updated or removed.
 - `Default Title Level` the default heading level for the table of contents title when the TOC
-  title does have leading `#` to specify the heading level. 
+  title does have leading `#` to specify the heading level.
 - `Default Title` default title for table of contents when the TOC tag does not have a title
-  provided. If blank then no heading will be generated. 
-- `Language` language that will be used for the generated title: markdown or html 
+  provided. If blank then no heading will be generated.
+- `Language` language that will be used for the generated title: markdown or html
 - `Link Label` label for the link in the table of contents to use only the text of the heading
   or to include inline formatting
-- `List Type` link type for the table of contents: bullet or numbered 
+- `List Type` link type for the table of contents: bullet or numbered
 - `Include Levels` heading levels to be included in the table of contents. By default level 1
   headings are excluded since these are used as the document heading.  
-    
+
 ## Table Options
 
 ![Screen Shot Style Tables](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Tables.png)
 
-- `Auto-format on typing` when selected will format table when typing or using BACKSPACE inside table
+- `Auto-format on typing` when selected will format table when typing or using BACKSPACE inside
+  table
 - `Auto-format on editing separator line` when selected will auto-format table when the
-  separator line is modified by typing or using BACKSPACE 
+  separator line is modified by typing or using BACKSPACE
 - `Leading and trailing pipes` when selected leading and trailing `|` characters are added to
   the table row. Note that this option can only be turned off if `Auto-format on typing` is
-  disabled. 
+  disabled.
 - `Add Missing Columns` when selected will fill out missing columns so that all rows have equal
-  number of columnns. 
+  number of columnns.
 - `Space around |` when selected will put spaces around column separator and lead/trailing `|`
 - `Left Align Marker`, option on how to treat the optional left alignment marker  
-  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png) 
+  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
     - `No Change` leave as is
     - `Add` add if it is missing and the column is left aligned  
-    - `Remove` remove if the column is left aligned 
+    - `Remove` remove if the column is left aligned
 - `Align columns` when selected will use spaces to pad columns to equal width on every row
 - `Apply column alignment` when selected will apply column alignment to column text
 - `Trim cell text` when selected will trim table cell text. Only enabled if `Align columns` is
-  disabled. 
+  disabled.
 - `On ENTER` `add row` when enabled will add an empty row when ENTER is used within a table
 - `On BACKSPACE delete empty`
     - 'row' when enabled using BACKSPACE in an empty row or one that becomes empty after the
       BACKSPACE operation will delete the row
     - 'column' when enabled using BACKSPACE in an empty column or one that becomes empty after
       the BACKSPACE operation will delete the column
-    
+
     :exclamation: Deleting a row has priority over deleting a column. If in a single BACKSPACE
     operation both the row and column are empty or become empty then the Row will be deleted.
