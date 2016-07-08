@@ -1,4 +1,18 @@
-![Screenshot Code Style](../raw/master/assets/Faq/Screenshot_CodeStyle.png)
+![Screenshot Code Style](../raw/master/assets/images/faq/Screenshot_CodeStyle.png)
+
+[TOC]: # 
+### Table of Contents
+- [General Options](#general-options)
+- [Text Formatting](#text-formatting)
+- [Arrange Elements](#arrange-elements)
+- [Header Options](#header-options)
+    - [Atx Headers](#atx-headers)
+- [Block Quote Options](#block-quote-options)
+- [Definition Options](#definition-options)
+- [List Item Options](#list-item-options)
+- [Code Fence and Verbatim Options](#code-fence-and-verbatim-options)
+- [Table of Contents Options](#table-of-contents-options)
+- [Table Options](#table-options)
 
 ## General Options
 
@@ -33,7 +47,7 @@
 - `Keep Hard Breaks` when selected Markdown hard breaks, which are two or more spaces before an
   end of line will be preserved. Otherwise, they will be ignored and removed from the document.
 - `Keep at start of line` selects when image and link elements should be placed at the start of
-  line when wrapping text.
+  line when wrapping text.  
   ![Screen Shot Style Jekyll Templates](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_JekyllTemplates.png)
     - `None` let these elements wrap normally
     - `Jekyll templates` keep element at start of line when the file has Jekyll front matter
@@ -51,7 +65,8 @@
 
 Select how you want to arrange elements whose placement in the document does not affect the
 final rendering of HTML: abbreviations, footnotes and references. In all cases the ordering of
-the elements of the same type, relative to each other is preserved.  
+the elements of the same type, relative to each other is preserved if sort option is
+`Not Sorted`.  
 ![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Placement.png)
 
 - `No Change` leave the elements where they are
@@ -59,6 +74,13 @@ the elements of the same type, relative to each other is preserved.
 - `Group With First` group all elements with the first such element in the document
 - `Group With Last` group all elements with the first such element in the document
 - `Document Bottom` move all elements to the bottom of the document
+
+![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_PlacementSort.png)
+
+- `Not Sorted` leave the elements in the same relative order
+- `Sorted` elements are sorted by their reference id 
+- `Sorted, unused last` used and unused elements are grouped then sorted by their id within the 
+  group. 
 
 ## Header Options
 
@@ -82,6 +104,14 @@ the elements of the same type, relative to each other is preserved.
 - `on edit` if selected the `Trailing Markers` option will be applied when the header text is
   modified by typing or BACKSPACE
 - `on ENTER` if selected the `Trailing Markers` option will be applied when ENTER key is used
+
+### Setext Headers
+
+- `Equalize marker` will equalize the marker to the length of the heading text   
+- `on edit` if `Equalize marker` is selected enabling this option will also equalize the marker
+  when the header text is edited via typing or BACKSPACE 
+- `on ENTER` if `Equalize marker` is selected enabling this option will also equalize the marker
+  when ENTER is hit on the text line or the marker line of the header. 
 
 ## Block Quote Options
 
@@ -132,7 +162,21 @@ in the document by selecting the desired prefix
 - `Renumber ordered list items` when selected ordered list items will be renumbered to reflect
   their ordinal position within the parent list.
 - `Right align numeric items` when selected ordered list items will be right aligned withing the
-  parent list. 
+  parent list. :warning: GitHub will not interpret lists correctly when this option is selected.  
+- `List spacing` how to format lists  
+  ![Screen Shot Style List Spacing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListSpacing.png) 
+    - `No Change` controlled by blank lines between items
+    - `Loose if has loose item` make all items loose if a list has one loosely spaced item 
+    - `Tight if has tight item` make all items tight if a list has one tightly spaced item
+    - `Loose` always loose
+    - `Tight` always tight
+- `Bullet list marker` marker to use for the bullet lists  
+   ![Screen Shot Style List Bullet](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListBullet.png) 
+    - `No Change` leave markers unchanged
+    - `-` change all to dashes  
+    - `*` change all to dashes  
+    - `+` change all to dashes  
+- `New bullet item marker` item marker used by actions to create list items.  
 - `Task Item Case` specifies the case to use for the closed task items:  
   ![Screen Shot Style Task Item Case](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TaskItemCase.png)
 - `add on ENTER` if selected will add an empty item when ENTER key is used
@@ -157,6 +201,23 @@ in the document by selecting the desired prefix
 - Verbatim `Minimize Code Indent` when selected will remove extra indentation from the contents
   of the verbatim block
 
+## Table of Contents Options
+
+![Screen Shot Style Tables](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TOC.png)
+
+- `On Format` on document or element re-format action behavior for TOC elements. Generated
+  content will be unchanged, updated or removed. 
+- `Default Title Level` the default heading level for the table of contents title when the TOC
+  title does have leading `#` to specify the heading level. 
+- `Default Title` default title for table of contents when the TOC tag does not have a title
+  provided. If blank then no heading will be generated. 
+- `Language` language that will be used for the generated title: markdown or html 
+- `Link Label` label for the link in the table of contents to use only the text of the heading
+  or to include inline formatting
+- `List Type` link type for the table of contents: bullet or numbered 
+- `Include Levels` heading levels to be included in the table of contents. By default level 1
+  headings are excluded since these are used as the document heading.  
+    
 ## Table Options
 
 ![Screen Shot Style Tables](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Tables.png)

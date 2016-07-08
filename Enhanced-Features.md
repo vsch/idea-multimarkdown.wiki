@@ -29,26 +29,27 @@
 | ![Editor Actions Insert Table Column](../raw/master/resources/icons/editor_actions/Insert_table_column%402x.png)     | Insert table column        | Insert a column left of the column with caret.                                                                                 |
 | ![Delete Table Row](../raw/master/resources/icons/editor_actions/Delete_table_row%402x.png)                          | Delete table row           | Delete the row with the caret. Also done by <kbd>ENTER</kbd>                                                                   |
 | ![Delete Table Column](../raw/master/resources/icons/editor_actions/Delete_table_column%402x.png)                    | Delete table column        | Delete the column with the column with caret.                                                                                  |
-| ![Editor Actions Reformat Element]                                                                                   | Reformat current element   | Wrap paragraph or format table                                                                                                 |
+| ![Editor Actions Reformat Element]                                                                                   | Reformat current element   | Wrap paragraph, format table or update table of contents element                                                               |
 | ![Editor Actions Reformat Document]                                                                                  | Reformat current document  | Apply code style to current document                                                                                           |
 
 ## Live Templates
 
-| Element       | Abbreviation    | Expansion                                               |
-|---------------|-----------------|---------------------------------------------------------|
-| Abbreviation  | `.abbreviation` | `*[]: `                                                 |
-| Code fence    | `.codefence`    | \`\`\` ... \`\`\`                                       |
-| Emoji         | `.emoji`        | `::`                                                    |
-| Explicit link | `.link`         | `[]()`                                                  |
-| Footnote      | `.footnote`     | `[^]: `                                                 |
-| Footnote Ref  | `.rfootnote`    | `[^]`                                                   |
-| Image         | `.image`        | `![]()`                                                 |
-| Ref image     | `.rimage`       | `![][]`                                                 |
-| Ref link      | `.rlink`        | `[][]`                                                  |
-| Reference     | `.reference`    | `[]: `                                                  |
-| Table         | `.table`        | <pre><code>`|   |`&#10;`|---|`&#10;`|   |`</code></pre> |
-| Task          | `.task`         | `- [ ] `                                                |
-| Wiki link     | `.wikilink`     | `[[]]`                                                  |
+| Element           | Abbreviation    | Expansion                                               |
+|-------------------|-----------------|---------------------------------------------------------|
+| Abbreviation      | `.abbreviation` | `*[]: `                                                 |
+| Code fence        | `.codefence`    | \`\`\` ... \`\`\`                                       |
+| Emoji             | `.emoji`        | `::`                                                    |
+| Explicit link     | `.link`         | `[]()`                                                  |
+| Footnote          | `.footnote`     | `[^]: `                                                 |
+| Footnote Ref      | `.rfootnote`    | `[^]`                                                   |
+| Image             | `.image`        | `![]()`                                                 |
+| Ref image         | `.rimage`       | `![][]`                                                 |
+| Ref link          | `.rlink`        | `[][]`                                                  |
+| Reference         | `.reference`    | `[]: `                                                  |
+| Table             | `.table`        | <pre><code>`|   |`&#10;`|---|`&#10;`|   |`</code></pre> |
+| Task              | `.task`         | `- [ ] `                                                |
+| Table of Contents | `.toc`          | `[TOC]: #`                                             |
+| Wiki link         | `.wikilink`     | `[[]]`                                                  |
 
 ## As You Type Enhancements 
 
@@ -102,14 +103,14 @@ type a space after the initial character then the added closing one will be remo
 
 ![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif)
 
-### Updating Table Of Contents
+### Table Of Contents
 
 Table of contents for your document can be generated for standard markdown parsers that do not
 support a table of contents element.
 
 The lines after the `[TOC]: #` tag are updated to reflect the content of the document when you
 reformat document ![Editor Actions Reformat Document] or reformat element
-![editor actions reformat element]. More details [[Adding a Table of Contents]]
+![editor actions reformat element]. More details in [[Adding a Table of Contents]]
 
 For a toc element `[TOC levels=3]: #### "Table of Contents"` and these headers in the document:
 
@@ -127,7 +128,7 @@ After an update the table of contents element will look like the following:
 **Markdown version:**
 
 ```markdown
-[TOC levels=3]: #### "Table of Contents"  
+[TOC levels=1-3]: #### "Table of Contents"  
 #### Table of Contents
 - [Heading **some bold** 1](#heading-some-bold-1)
     - [Heading 1.1 _some italic_](#heading-11-some-italic)
@@ -138,7 +139,6 @@ After an update the table of contents element will look like the following:
 ```
 
 #### Table of Contents
-
 - [Heading **some bold** 1](#heading-some-bold-1)
     - [Heading 1.1 _some italic_](#heading-11-some-italic)
         - [Heading 1.1.1](#heading-111)
@@ -151,7 +151,7 @@ After an update the table of contents element will look like the following:
 **HTML version:**
 
 ```markdown
-[TOC levels=3]: #### "Table of Contents"  
+[TOC levels=1-3]: #### "Table of Contents"  
 <div><h4>Table of Contents</h4>
   <ul>
     <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>

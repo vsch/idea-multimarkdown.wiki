@@ -13,18 +13,25 @@ Style > Markdown.
     If you have any list items following the table of contents that match the list style of the
     table of contents, then other parsers will include them in the table of contents list. To  
 
-### Updating Table Of Contents
+### Enabling Table Of Contents
 
-Enable `Table of Contents` in Languages & Frameworks > Markdown > Parser. In Code Style > Markdown in
-the Table of Contents section you can choose among the following default options to use unless
-it is given in the `[TOC]:#` element:
+Enable `Table of Contents` in Languages & Frameworks > Markdown > Parser. In Code Style >
+Markdown in the Table of Contents section you can choose among the following default options to
+use unless it is given in the `[TOC]:#`.
+
+### Configuring Format Options
+
+The TOC options are available in code style settings and in the `Edit Table of Contents options`
+intention. The latter will show a preview of your TOC element with heading from the same file
+and will allow you to copy the options you select to project code style settings. It is probably
+the most comfortable way to configure your TOC settings and TOC markdown elements.
 
 - On format document: do not change, update, remove generated toc text.
 - Markdown or HTML versions.
 - to use only the heading text or include any inline formatting present in the heading.
 - use bullet or number lists.
 
-The TOC tag has the following format: `[TOC options]: #### "Table of Contents Title"`
+The TOC tag has the following format: `[TOC options]: # "Table of Contents Title"`
 
 1. `options` consists of space separated list of options:
 
@@ -43,19 +50,14 @@ The TOC tag has the following format: `[TOC options]: #### "Table of Contents Ti
 
     - `formatted` to include text and inline formatting
 
-    - `bullets` or `unordered` to use a bullet list for the TOC items
+    - `bullets` to use a bullet list for the TOC items
 
-    - `numeric` or `numbered` or `ordered` to use a numbered list for TOC items
+    - `numbered` to use a numbered list for TOC items
 
-    :exclamation: You only need to include enough letters of the option to distinguish it from
-    other options. Effectively this means that only the first letter is needed for all options.
-
-2. `####` following the `[TOC]:` element specify the header level to use for the heading above
-   the table of contents listing. You need to include at least one `#` for the TOC element to be
-   recognized.
-
-3. `"Title"` specifies the text for the table of contents heading. If omitted or blank then no
-   heading will be generated for the table of contents.
+2. `"Title"` specifies the text for the table of contents heading. If omitted or blank then no
+   heading will be generated for the table of contents. `#` prefix in the title will specify the
+   header level to use for the heading above the table of contents listing. If no `#` prefix is
+   used then the heading level will be taken from project settings. 
 
 The lines after the `[TOC]: #` tag are updated to reflect the content of the document.
 
