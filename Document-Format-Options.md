@@ -212,17 +212,17 @@ in the document by selecting the desired prefix
 ![Screen Shot Style Tables](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TOC.png)
 
 - `On Format` on document or element re-format action behavior for TOC elements. Generated
-  content will be unchanged, updated or removed.
+  content will be unchanged, **updated** or removed.
+- `On Save` on document save: **format** or no action.
 - `Default Title Level` the default heading level for the table of contents title when the TOC
-  title does have leading `#` to specify the heading level.
+  title does have leading `#`'s to specify the heading level. Default **3**.
 - `Default Title` default title for table of contents when the TOC tag does not have a title
-  provided. If blank then no heading will be generated.
-- `Language` language that will be used for the generated title: markdown or html
+  provided. If blank then no heading will be generated. Default **`Table of Contents`**
+- `Language` language that will be used for the generated title: **markdown** or html
 - `Link Label` label for the link in the table of contents to use only the text of the heading
-  or to include inline formatting
-- `List Type` link type for the table of contents: bullet or numbered
-- `Include Levels` heading levels to be included in the table of contents. By default level 1
-  headings are excluded since these are used as the document heading.  
+  or to **include inline formatting**.
+- `List Type` link type for the table of contents: **bullet** or numbered
+- `Include Levels` heading levels to be included in the table of contents. Default **2-3**
 
 ## Table Options
 
