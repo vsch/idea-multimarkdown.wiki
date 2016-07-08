@@ -26,7 +26,7 @@ intention. The latter will show a preview of your TOC element with heading from 
 and will allow you to copy the options you select to project code style settings. It is probably
 the most comfortable way to configure your TOC settings and TOC markdown elements.
 
-![Refactoring Screen Shot Edit TOC Options](../raw/master/assets/Faq/Refactoring/ScreenShot_Edit_TOC_Options.png) 
+![Refactoring Screen Shot Edit TOC Options](../raw/master/assets/images/faq/refactoring/ScreenShot_Edit_TOC_Options.png) 
 
 - On format document: do not change, update, remove generated toc text.
 - Markdown or HTML versions.
