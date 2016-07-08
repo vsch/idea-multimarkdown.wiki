@@ -1,3 +1,15 @@
+[TOC]: # 
+### Table of Contents
+- [Toolbar Actions](#toolbar-actions)
+- [Live Templates](#live-templates)
+- [As You Type Enhancements](#as-you-type-enhancements)
+    - [Wrap on Typing](#wrap-on-typing)
+    - [Auto-format table](#auto-format-table)
+    - [Bold, Italic, Strikethrough](#bold-italic-strikethrough)
+    - [Table Of Contents](#table-of-contents)
+
+* * *
+
 ## Toolbar Actions
 
 ![Screen Shot Toolbar](img/ScreenShot_toolbar.png)
@@ -29,26 +41,27 @@
 | ![Editor Actions Insert Table Column](../raw/master/resources/icons/editor_actions/Insert_table_column%402x.png)     | Insert table column        | Insert a column left of the column with caret.                                                                                 |
 | ![Delete Table Row](../raw/master/resources/icons/editor_actions/Delete_table_row%402x.png)                          | Delete table row           | Delete the row with the caret. Also done by <kbd>ENTER</kbd>                                                                   |
 | ![Delete Table Column](../raw/master/resources/icons/editor_actions/Delete_table_column%402x.png)                    | Delete table column        | Delete the column with the column with caret.                                                                                  |
-| ![Editor Actions Reformat Element](../raw/master/resources/icons/editor_actions/Reformat_element%402x.png)           | Reformat current element   | Wrap paragraph or format table                                                                                                 |
-| ![Editor Actions Reformat Do](../raw/master/resources/icons/editor_actions/Reformat_document%402x.png)               | Reformat current document  | Apply code style to current document                                                                                           |
+| ![Editor Actions Reformat Element]                                                                                   | Reformat current element   | Wrap paragraph, format table or update table of contents element                                                               |
+| ![Editor Actions Reformat Document]                                                                                  | Reformat current document  | Apply code style to current document                                                                                           |
 
 ## Live Templates
 
-| Element       | Abbreviation    | Expansion                                               |
-|---------------|-----------------|---------------------------------------------------------|
-| Abbreviation  | `.abbreviation` | `*[]: `                                                 |
-| Code fence    | `.codefence`    | \`\`\` ... \`\`\`                                       |
-| Emoji         | `.emoji`        | `::`                                                    |
-| Explicit link | `.link`         | `[]()`                                                  |
-| Footnote      | `.footnote`     | `[^]: `                                                 |
-| Footnote Ref  | `.rfootnote`    | `[^]`                                                   |
-| Image         | `.image`        | `![]()`                                                 |
-| Ref image     | `.rimage`       | `![][]`                                                 |
-| Ref link      | `.rlink`        | `[][]`                                                  |
-| Reference     | `.reference`    | `[]: `                                                  |
-| Table         | `.table`        | <pre><code>`|   |`&#10;`|---|`&#10;`|   |`</code></pre> |
-| Task          | `.task`         | `- [ ] `                                                |
-| Wiki link     | `.wikilink`     | `[[]]`                                                  |
+| Element           | Abbreviation    | Expansion                                               |
+|-------------------|-----------------|---------------------------------------------------------|
+| Abbreviation      | `.abbreviation` | `*[]: `                                                 |
+| Code fence        | `.codefence`    | \`\`\` ... \`\`\`                                       |
+| Emoji             | `.emoji`        | `::`                                                    |
+| Explicit link     | `.link`         | `[]()`                                                  |
+| Footnote          | `.footnote`     | `[^]: `                                                 |
+| Footnote Ref      | `.rfootnote`    | `[^]`                                                   |
+| Image             | `.image`        | `![]()`                                                 |
+| Ref image         | `.rimage`       | `![][]`                                                 |
+| Ref link          | `.rlink`        | `[][]`                                                  |
+| Reference         | `.reference`    | `[]: `                                                  |
+| Table             | `.table`        | <pre><code>`|   |`&#10;`|---|`&#10;`|   |`</code></pre> |
+| Task              | `.task`         | `- [ ] `                                                |
+| Table of Contents | `.toc`          | `[TOC]: #`                                             |
+| Wiki link         | `.wikilink`     | `[[]]`                                                  |
 
 ## As You Type Enhancements 
 
@@ -101,3 +114,90 @@ Code Style > Markdown</kbd>. Enabling each option will add a closing character. 
 type a space after the initial character then the added closing one will be removed.
 
 ![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif)
+
+### Table Of Contents
+
+Table of contents for your document can be generated for standard markdown parsers that do not
+support a table of contents element.
+
+The lines after the `[TOC]: #` tag are updated to reflect the content of the document when you
+reformat document ![Editor Actions Reformat Document] or reformat element
+![editor actions reformat element]. More details in [[Adding a Table of Contents]]
+
+For a toc element `[TOC levels=3]: #### "Table of Contents"` and these headers in the document:
+
+```markdown
+# Heading **some bold** 1
+## Heading 1.1 _some italic_
+### Heading 1.1.1
+### Heading 1.1.2  **_some bold italic_**
+# Heading 2
+### Heading 2.0.1
+```
+
+After an update the table of contents element will look like the following:
+
+**Markdown version:**
+
+```markdown
+[TOC levels=1-3]: #### "Contents"  
+#### Contents
+- [Heading **some bold** 1](#heading-some-bold-1)
+    - [Heading 1.1 _some italic_](#heading-11-some-italic)
+        - [Heading 1.1.1](#heading-111)
+        - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
+- [Heading 2](#heading-2)
+    - [Heading 2.0.1](#heading-201)
+```
+
+#### Contents
+- [Heading **some bold** 1](#heading-some-bold-1)
+    - [Heading 1.1 _some italic_](#heading-11-some-italic)
+        - [Heading 1.1.1](#heading-111)
+        - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
+- [Heading 2](#heading-2)
+    - [Heading 2.0.1](#heading-201)
+
+* * *
+
+**HTML version:**
+
+```markdown
+[TOC levels=1-3]: #### "Contents"  
+<div><h4>Contents</h4>
+  <ul>
+    <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
+    <ul>
+      <li><a href="#heading-11-some-italic">Heading 1.1 <em>some italic</em></a>
+      <ul>
+        <li><a href="#heading-111">Heading 1.1.1</a></li>
+        <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  <strong><em>some bold italic</em></strong></a>
+      </ul></li>
+    </ul></li>
+    <li><a href="#heading-2">Heading 2</a>
+    <ul>
+      <li><a href="#heading-201">Heading 2.0.1</a></li>
+    </ul></li>
+  </ul>
+</div>
+```
+
+<div><h4>Contents</h4>
+  <ul>
+    <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
+    <ul>
+      <li><a href="#heading-11-some-italic">Heading 1.1 <em>some italic</em></a>
+      <ul>
+        <li><a href="#heading-111">Heading 1.1.1</a></li>
+        <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  <strong><em>some bold italic</em></strong></a>
+      </ul></li>
+    </ul></li>
+    <li><a href="#heading-2">Heading 2</a>
+    <ul>
+      <li><a href="#heading-201">Heading 2.0.1</a></li>
+    </ul></li>
+  </ul>
+</div>
+
+[Editor Actions Reformat Element]: ../raw/master/resources/icons/editor_actions/Reformat_element%402x.png
+[Editor Actions Reformat Document]: ../raw/master/resources/icons/editor_actions/Reformat_document%402x.png
