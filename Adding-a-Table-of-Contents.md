@@ -34,9 +34,9 @@ the most comfortable way to configure your TOC settings and TOC markdown element
 - to use only the heading text or **include inline formatting**
 - use **bullet** or number lists.
 
-The TOC tag has the following format: `[TOC options]: # "Table of Contents Title"`
+The TOC tag has the following format: `[TOC style]: # "Title"`
 
-1. `options` consists of space separated list of options:
+1. `style` consists of space separated list of options:
 
     - `levels=levelList` where level list is a comma separated list of levels or ranges. Default
       is to include heading levels 2 and 3. Examples:
