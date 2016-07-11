@@ -80,7 +80,7 @@ Assuming these headers in the document the table of contents will have the follo
 **Markdown version:**
 
 ```markdown
-[TOC levels=1-3]: #### "Table of Contents"  
+[TOC levels=1-3]: # "#### Table of Contents"  
 #### Table of Contents 
 - [Heading **some bold** 1](#heading-some-bold-1)
     - [Heading 1.1 _some italic_](#heading-11-some-italic)
@@ -104,7 +104,7 @@ Assuming these headers in the document the table of contents will have the follo
 **HTML version:**
 
 ```markdown
-[TOC levels=1-3]: #### "Table of Contents"  
+[TOC levels=1-3]: # "#### Table of Contents"  
 <div><h4>Table of Contents</h4>
   <ul>
     <li><a href="#heading-some-bold-1">Heading some bold 1</a>
