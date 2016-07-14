@@ -103,11 +103,11 @@ file will contain source that will render equivalent results to the extension.
 - [ ] Removal of redundant trailing blanks to allow cleanup of trailing blanks where they are
       not significant to markdown syntax.
 
-- [ ] Automatic `[TOC]` expansion for parsers that don't support the tag. This is automatically
+- [x] Automatic `[TOC]` expansion for parsers that don't support the tag. This is automatically
       updated on save and expanded for the HTML preview and text tabs.
 
     ```
-    <!--<[TOC]>-->
+    [TOC]:#
     1. Level 1 heading
         1. Level 2 heading
     2. Another Level 1 heading
