@@ -18,14 +18,17 @@ adding images to GitHub issues where you can just drag and drop them from your c
 2. Clone the wiki to a subdirectory of your project. The wiki URL is your project URL's with
    `.wiki.git` at the end. For example idea-markdown URL is
    <https://github.com/vsch/idea-multimarkdown> its wiki git repository is at
-   `https://github.com/vsch/idea-multimarkdown.wiki.git`. I cloned it to the
-   `idea-multimarkdown.wiki` subdirectory of the main project so that I can maintain these pages
-   in the IDE using the plugin, while working on the plugin's source.
+   `https://github.com/vsch/idea-multimarkdown.wiki.git`. Clone it to the
+   `idea-multimarkdown.wiki` subdirectory of the main project so that you can maintain these
+   pages in the IDE using the plugin, while working on the plugin's source and so that the
+   plugin will know that it is a wiki for the main project.
 
-    Name the subdirectory with a `.wiki` suffix. Markdown Navigator uses this marker to treat
-    all Markdown files below as GitHub wiki pages and not regular Markdown files.
+    :warning: Name the subdirectory with the same name as the main project directory with a
+    `.wiki` suffix. Markdown Navigator uses this to treat all Markdown files below it as GitHub
+    wiki pages for the project and not regular Markdown files.
 
 3. You will now see the the wiki sub-module in your project.
+
 4. Add the wiki as a VCS sub-module to your IntelliJ IDE by going to Preferences on OS X and
    File/Settings on Windows and Linux, <kbd>Version Control</kbd>. IntelliJ is aptly named and
    it already detected an **Unregistered VCS Root** of the wiki subdirectory. Just click on the
