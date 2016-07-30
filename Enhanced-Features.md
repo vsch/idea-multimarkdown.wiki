@@ -1,4 +1,5 @@
 [TOC]: # 
+
 ### Table of Contents
 - [Split Layout Control](#split-layout-control)
 - [Live Templates](#live-templates)
@@ -160,6 +161,7 @@ After an update the table of contents element will look like the following:
 
 ```markdown
 [TOC levels=1-3]: #### "Contents"  
+
 #### Contents
 - [Heading **some bold** 1](#heading-some-bold-1)
     - [Heading 1.1 _some italic_](#heading-11-some-italic)
@@ -184,6 +186,7 @@ After an update the table of contents element will look like the following:
 
 ```markdown
 [TOC levels=1-3]: #### "Contents"  
+
 <div><h4>Contents</h4>
   <ul>
     <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>

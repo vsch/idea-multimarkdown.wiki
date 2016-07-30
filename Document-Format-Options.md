@@ -1,4 +1,5 @@
 [TOC]: # 
+
 ### Table of Contents
 - [Editor > Code Style > Markdown](#editor--code-style--markdown)
 - [General Options](#general-options)
@@ -18,7 +19,7 @@
 
 ## Editor > Code Style > Markdown
 
-![Screenshot Code Style](../raw/master/assets/images/faq/Screenshot_CodeStyle.png)
+![Screen Shot Code Style](../raw/master/assets/images/faq/Screenshot_CodeStyle.png)
 
 ## General Options
 
@@ -40,7 +41,7 @@
 
 - `Keep blank lines` maximum blank lines to keep in the document
 - `Wrap on typing`  
-  ![Screenshot Code Style Wrap On Typing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_WrapOptions.png)
+  ![Screen Shot Code Style Wrap On Typing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_WrapOptions.png)
     - `Default` use the IDE setting for wrap on typing
     - `No Wrap` do not wrap on typing
     - `Wrap` wrap on typing and BACKSPACE
@@ -50,8 +51,10 @@
 ![Screen Shot Style Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Text.png)
 
 - `Wrap text` when selected text will be wrapped to margins
+
 - `Keep Hard Breaks` when selected Markdown hard breaks, which are two or more spaces before an
   end of line will be preserved. Otherwise, they will be ignored and removed from the document.
+
 - `Keep at start of line` selects when image and link elements should be placed at the start of
   line when wrapping text.  
   ![Screen Shot Style Jekyll Templates](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_JekyllTemplates.png)
@@ -59,6 +62,7 @@
     - `Jekyll templates` keep element at start of line when the file has Jekyll front matter
       section
     - `All files` keep elements at start of line in all files.
+
 - `Smart Edit` selects which characters should automatically create a closing copy on typing.
   The closing copy will be removed if a space is typed.
     - `Asterisks`
@@ -100,6 +104,7 @@ Sorted`.
     - `Add` add space after `#`
     - `Remove` remove space after `#`. To allow headers without the space after the `#` you need
       to have the `Atx Header Space` parser option disabled
+
 - `Trailing Markers`  
   ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AtxTrailingMarkers.png)
     - `No Change` leave as is
@@ -107,8 +112,10 @@ Sorted`.
     - `Equalize`, if trailing `#` are present then equalize their number to the header's leading
       `#`'s
     - `Remove`, always remove trailing `#`
+
 - `on edit` if selected the `Trailing Markers` option will be applied when the header text is
   modified by typing or BACKSPACE
+
 - `on ENTER` if selected the `Trailing Markers` option will be applied when ENTER key is used
 
 ### Setext Headers
@@ -162,13 +169,17 @@ in the document by selecting the desired prefix
 - `Align first line text` when selected the item text block will have its left edge of text
   aligned with the starting position of the text for the item, regardless of the `Continuation
   Lines` option in General Options set for all text blocks.
+
 - `Align child blocks to item left text edge` if selected child text blocks and other elements
   of a list item will be indented to align with the left edge of the item's text, when markdown
-  synax allows the extra leading spaces.
+  syntax allows the extra leading spaces.
+
 - `Renumber ordered list items` when selected ordered list items will be renumbered to reflect
   their ordinal position within the parent list.
+
 - `Right align numeric items` when selected ordered list items will be right aligned withing the
   parent list. :warning: GitHub will not interpret lists correctly when this option is selected.  
+
 - `List spacing` how to format lists  
   ![Screen Shot Style List Spacing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListSpacing.png)
     - `No Change` controlled by blank lines between items
@@ -176,20 +187,27 @@ in the document by selecting the desired prefix
     - `Tight if has tight item` make all items tight if a list has one tightly spaced item
     - `Loose` always loose
     - `Tight` always tight
+
 - `Bullet list marker` marker to use for the bullet lists  
   ![Screen Shot Style List Bullet](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListBullet.png)
     - `No Change` leave markers unchanged
     - `-` change all to dashes  
-    - `*` change all to dashes  
-    - `+` change all to dashes  
+    - `*` change all to asterisks  
+    - `+` change all to pluses  
+
 - `New bullet item marker` item marker used by actions to create list items.  
+
 - `Task Item Case` specifies the case to use for the closed task items:  
   ![Screen Shot Style Task Item Case](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TaskItemCase.png)
+
 - `add on ENTER` if selected will add an empty item when ENTER key is used
+
 - `add loose item on ENTER` if selected will add an empty item when ENTER key is used on a blank
   line that has a list item above it.
+
 - `Remove empty on BACKSPACE` when selected will remove the list item prefix when BACKSPACE is
   used right before or anywhere inside the item prefix marker.
+
 - `Remove empty on ENTER` when selected an empty list item will be removed when ENTER is used on
   the line containing the item.
 
@@ -200,10 +218,13 @@ in the document by selecting the desired prefix
 - Code Fence Marker options allow you to select what characters to use for the markers and the
   minimum number of these characters.   
   ![Codestyle Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png)
+
 - Code Fence `Match closing marker to opening marker` when selected will make the closing marker
   use the same characters as the opening marker
+
 - Code Fence `Minimize Code Indent` when selected will remove extra indentation from the
   contents of the code fence
+
 - Verbatim `Minimize Code Indent` when selected will remove extra indentation from the contents
   of the verbatim block
 
@@ -213,16 +234,29 @@ in the document by selecting the desired prefix
 
 - `On Format` on document or element re-format action behavior for TOC elements. Generated
   content will be unchanged, **updated** or removed.
+
 - `On Save` on document save: **format** or no action.
+
 - `Default Title Level` the default heading level for the table of contents title when the TOC
   title does have leading `#`'s to specify the heading level. Default **3**.
+
 - `Default Title` default title for table of contents when the TOC tag does not have a title
   provided. If blank then no heading will be generated. Default **`Table of Contents`**
+
 - `Language` language that will be used for the generated title: **markdown** or html
+
 - `Link Label` label for the link in the table of contents to use only the text of the heading
   or to **include inline formatting**.
+
 - `List Type` link type for the table of contents: **bullet** or numbered
+
 - `Include Levels` heading levels to be included in the table of contents. Default **2-3**
+
+:information_source: Parser table of contents option, in <kbd>Languages & Frameworks \> Markdown
+\> Parser</kbd>, "Generate Blank Line Spacer" controls whether a blank line after the `[TOC]:#`
+element is allowed. When enabled the generated TOC contents will insert a blank line between the
+element and the generated contents. This option is recommended for greatest compatibility with
+all markdown parsers.
 
 ## Table Options
 
@@ -230,24 +264,34 @@ in the document by selecting the desired prefix
 
 - `Auto-format on typing` when selected will format table when typing or using BACKSPACE inside
   table
+
 - `Auto-format on editing separator line` when selected will auto-format table when the
   separator line is modified by typing or using BACKSPACE
+
 - `Leading and trailing pipes` when selected leading and trailing `|` characters are added to
   the table row. Note that this option can only be turned off if `Auto-format on typing` is
   disabled.
+
 - `Add Missing Columns` when selected will fill out missing columns so that all rows have equal
-  number of columnns.
+  number of columns.
+
 - `Space around |` when selected will put spaces around column separator and lead/trailing `|`
+
 - `Left Align Marker`, option on how to treat the optional left alignment marker  
   ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
     - `No Change` leave as is
     - `Add` add if it is missing and the column is left aligned  
     - `Remove` remove if the column is left aligned
+
 - `Align columns` when selected will use spaces to pad columns to equal width on every row
+
 - `Apply column alignment` when selected will apply column alignment to column text
+
 - `Trim cell text` when selected will trim table cell text. Only enabled if `Align columns` is
   disabled.
+
 - `On ENTER` `add row` when enabled will add an empty row when ENTER is used within a table
+
 - `On BACKSPACE delete empty`
     - 'row' when enabled using BACKSPACE in an empty row or one that becomes empty after the
       BACKSPACE operation will delete the row
@@ -256,3 +300,4 @@ in the document by selecting the desired prefix
 
     :exclamation: Deleting a row has priority over deleting a column. If in a single BACKSPACE
     operation both the row and column are empty or become empty then the Row will be deleted.
+
