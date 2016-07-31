@@ -6,7 +6,7 @@
 Previewing and syntax highlighting functionality is available in the Basic open source edition.
 Advanced features used for creating and maintaining markdown documents such as split editor,
 refactoring, find usages, validation, auto formatting and HTML page customizations only in the
-Enhanced licensed version. 30-day free trial licenses are available from [Markdown Navigator]
+Enhanced licensed version. 15-day free trial licenses are available from [Markdown Navigator]
 page on my website.
 
 The aim of this plugin is to be able to generate a preview that it is as close as possible to
