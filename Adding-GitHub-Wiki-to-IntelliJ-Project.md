@@ -143,7 +143,7 @@ completion then all these details are handled by the plugin.
 #### Moving images and updating references
 
 **Automatic changes to references for the moved images is only available in the enhanced version
-of the plugin**, you can get a 30-day free trial here:
+of the plugin**, you can get a 15-day free trial here:
 [Markdown Navigator Enhanced](http://vladsch.com/product/markdown-navigator)
 
 If you want to move existing images from the root wiki folder then use the IDE's change in files
