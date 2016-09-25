@@ -63,6 +63,7 @@ Actions available but not in the toolbar. Can be mapped to shortcuts.
 | ![Delete Table Column](../raw/master/resources/icons/editor_actions/Delete_table_column%402x.png)                    | Delete table column        | Delete the column with the column with caret.                                                                                  |
 | ![Editor Actions Reformat Element]                                                                                   | Reformat current element   | Wrap paragraph, format table or update table of contents element                                                               |
 | ![Editor Actions Reformat Document]                                                                                  | Reformat current document  | Apply code style to current document                                                                                           |
+| ![Editor Actions Reformat Document](../raw/master/resources/icons/editor_actions/Copy_jira%402x.png)                 | Copy JIRA formatted text   | Copy current selection or document as JIRA formatted text                                                                      |
 
 ## Live Templates
 
