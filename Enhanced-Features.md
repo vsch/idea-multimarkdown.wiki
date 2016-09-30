@@ -7,6 +7,7 @@
     - [Wrap on Typing](#wrap-on-typing)
     - [Auto-format table](#auto-format-table)
     - [Bold, Italic, Strikethrough](#bold-italic-strikethrough)
+    - [Copy/Paste](#copypaste)
     - [Table Of Contents](#table-of-contents)
 
 * * *
@@ -135,6 +136,16 @@ Code Style > Markdown</kbd>. Enabling each option will add a closing character. 
 type a space after the initial character then the added closing one will be removed.
 
 ![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif)
+
+### Copy/Paste 
+
+When pasting markdown text copied from a markdown file link and footnote references will
+automatically paste the references at the end of the file so that these references resolve in
+the destination file.
+
+Links and link references will also be adjusted to reflect the change in the source reference
+file. The destination link address format will be changed to absolute URL format if the
+destination file link cannot be resolved in the original link format.
 
 ### Table Of Contents
 
