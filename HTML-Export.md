@@ -5,6 +5,16 @@ based rendering configuration.
 
 ### Options
 
+Generated HTML will only be exported automatically for files whose rendering profile HTML export
+configuration has `Export HTML on save` selected and only when a file is saved. If you change
+the HTML export configuration the files are not automatically exported until they are modified
+and saved. 
+
+After changing the export configuration you should invoke `Export Markdown as HTML` action on
+the Tools menu, which will export all automatically exportable markdown files in the project.
+Subsequent modifications to markdown files will update the generated HTML when the files are
+saved.
+
 * `Parent Dir` - contains the path prefix to be removed from the Markdown file. The remaining
 part of the path will be appended to the `Target Dir` text to result in the final exported HTML
 file path.
@@ -34,4 +44,3 @@ automatically exportable markdown files in the project.
 
 :information_source: You can insert macros in place of hard-coded paths in all text fields
 expecting a path. 
-
