@@ -83,7 +83,7 @@ Access Program_ option.
 
 Default renderer is Swing which works on all IDE, JDK and OS combinations. If JavaFX WebView is
 available, you will be prompted to switch or disable the notification. To manually switch the
-rendering browser use the _Rendering Browser_ drop down list box and select JavaFX WebView.  
+rendering browser use the _Rendering Browser_ drop down list box and select JavaFX WebView.
 
 #### Configuration Settings
 
@@ -106,7 +106,10 @@ for brevity:
     1. Parser - Markdown parser extensions and options.
     2. Stylesheet - Preview stylesheet options and customizations
     3. HTML Generation - Preview HTML generation customizations
-    4. Notice - Copyright notices for libraries and code used by the plugin
+    4. HTML Export - Optional exporting of generated HTML
+    5. Rendering - Scope based rendering configuration
+    6. Profiles - Rendering profiles for use in scope based rendering
+    7. Notice - Copyright notices for libraries and code used by the plugin
 
 [GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
 [IntelliJ Markdown Navigator plugin]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896

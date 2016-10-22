@@ -34,6 +34,8 @@ few extensions added to make the rendering of GFM more faithful.
 
 [[Customizing HTML Preview]]
 
+[[HTML Export]]
+
 [[Changing Boot JDK]]
 
 [[Frequently Asked Questions]]
