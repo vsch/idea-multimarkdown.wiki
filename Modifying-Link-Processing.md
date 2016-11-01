@@ -36,3 +36,11 @@ The second table lists patterns applied to link address text before applying it 
 link address. This happens during completions, intentions and annotation quick fixes. These
 patterns will be searched in the the order provided and the first match will be applied.
 
+:warning: These text based replacements are done in the link processing engine once a link
+address is generated changing the original addressing format for completions, intentions, etc.
+For example if you create a mapping of `file:///` to `/` then invoking an intention to change
+link to `file:` absolute format will result in the same address as repository relative
+addressing format, making the `file:` absolute format no longer available. The same applies to
+completions. The `file:` completion format will also generate repository relative addressing.
+Use multiple invocation of completions to cycle through available addressing formats.
+
