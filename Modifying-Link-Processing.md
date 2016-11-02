@@ -16,7 +16,7 @@ scopes.
 - `Pattern` the pattern to use for matching
 - `Replace by ...` the replacement string to use in case of a match
 
-For example, with pattern typ set to prefix, pattern set to `{{ static_root }}/` and replace by
+For example, with pattern type set to prefix, pattern set to `{{ static_root }}/` and replace by
 in link ref set to `/` will cause link addresses that start with `{{ static_root }}/` to be
 treated as repository relative and for the project markdown files will match files in the
 project directory.
