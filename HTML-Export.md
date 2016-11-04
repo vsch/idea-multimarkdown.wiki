@@ -8,7 +8,7 @@ based rendering configuration.
 Generated HTML will only be exported automatically for files whose rendering profile HTML export
 configuration has `Export HTML on save` selected and only when a file is saved. If you change
 the HTML export configuration the files are not automatically exported until they are modified
-and saved. 
+and saved.
 
 After changing the export configuration you should invoke `Export Markdown as HTML` action on
 the Tools menu, which will export all automatically exportable markdown files in the project.
@@ -38,12 +38,20 @@ file path.
   copied to the `Image Dir`
 * `Image Dir` - If selected then the directory where linked image files should be copied.
   Otherwise, `Target Dir` + `/img`.
-* Image File path option: 
+* Image File path option:  
+![Screenshot Html Export Image Path Options](../raw/master/assets/images/faq/Screenshot_HtmlExport_ImagePathOptions.png)
     * `Add path relative to project` - preserve the path of the image file under the project
       base path
     * `Add file name only` - do not preserve path structure under the project base directory and
       only use the image file name. :warning: duplicate file names are not checked and will
       result in the image file with the latest modification time to be copied.
+* `Export Markdown to HTML on settings change` - If selected then all Markdown files whose
+  rendering profile has `Export on save` selected will be exported.
+
+* `Export Markdown to HTML on project open` - If selected then all Markdown files whose
+  rendering profile has `Export on save` selected will be exported on project open. Otherwise,
+  files will only be written out if the destination does not exist or is older than the source
+  file, based on its modification time stamp.
 
 :warning: only files whose target directory is located under the project base directory will be
 exported. This is to prevent wild exports due to an erroneous configuration of export
@@ -57,4 +65,4 @@ automatically exportable markdown files in the project.
 :warning: Image files are only copied if the target does not exist or is older than the source.
 
 :information_source: You can insert macros in place of hard-coded paths in all text fields
-expecting a path. 
+expecting a path.
