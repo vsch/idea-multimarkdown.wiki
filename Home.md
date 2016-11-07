@@ -24,24 +24,15 @@ few extensions added to make the rendering of GFM more faithful.
 
 #### Table of Contents
 
-[[Installation]]
-
-[[Document Format Options]]
-
-[[Adding a Table of Contents]]
-
-[[Adding GitHub Wiki to IntelliJ Project]]
-
-[[Customizing HTML Preview]]
-
-[[HTML Export]]
-
-[[Modifying Link Processing]]
-
-[[Changing Boot JDK]]
-
-[[Frequently Asked Questions]]
-
+[[Installation]]  
+[[Document Format Options]]  
+[[Adding a Table of Contents]]  
+[[Adding GitHub Wiki to IntelliJ Project]]  
+[[Customizing HTML Preview]]  
+[[HTML Export]]  
+[[Modifying Link Processing]]  
+[[Changing Boot JDK]]  
+[[Frequently Asked Questions]]  
 [[Settings Affected by Plugin Name Change]]
 
 #### Troubleshooting Common Problems
@@ -54,7 +45,7 @@ few extensions added to make the rendering of GFM more faithful.
 
 #### Screen Shots
 
-![Screen Shot Source Preview Large](raw/master/assets/images/faq/ScreenShot_preview.png)    
+![Screen Shot Source Preview Large](raw/master/assets/images/faq/ScreenShot_preview.png)
 
 ![Screen Shot Jfx Webview](raw/master/assets/images/faq/ScreenShot_jfx_webview.png)
 
