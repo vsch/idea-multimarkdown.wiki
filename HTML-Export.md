@@ -10,10 +10,13 @@ configuration has `Export HTML on save` selected and only when a file is saved. 
 the HTML export configuration the files are not automatically exported until they are modified
 and saved.
 
-After changing the export configuration you should invoke `Export Markdown as HTML` action on
-the Tools menu, which will export all automatically exportable markdown files in the project.
+You can always invoke `Export Markdown as HTML` action on the Tools menu, which will export all
+automatically exportable markdown files in the project. Changing the plugin settings will 
+re-export all files and remove any that were previously exported but are no longer exported.
 Subsequent modifications to markdown files will update the generated HTML when the files are
 saved.
+
+![Menu Screenshot Tools Menu](../raw/master/assets/images/faq/menu/Screenshot_ToolsMenu.png) 
 
 * `Parent Dir` - contains the path prefix to be removed from the Markdown file. The remaining
 part of the path will be appended to the `Target Dir` text to result in the final exported HTML
@@ -39,7 +42,7 @@ file path.
 * `Image Dir` - If selected then the directory where linked image files should be copied.
   Otherwise, `Target Dir` + `/img`.
 * Image File path option:  
-![Screenshot Html Export Image Path Options](../raw/master/assets/images/faq/Screenshot_HtmlExport_ImagePathOptions.png)
+  ![Screenshot Html Export Image Path Options](../raw/master/assets/images/faq/Screenshot_HtmlExport_ImagePathOptions.png)
     * `Add path relative to project` - preserve the path of the image file under the project
       base path
     * `Add file name only` - do not preserve path structure under the project base directory and
