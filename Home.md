@@ -55,7 +55,7 @@ few extensions added to make the rendering of GFM more faithful.
 
 ![Screenshot Main Licensed](raw/master/assets/images/faq/Screenshot_Main_licensed.png)
 
-![Screenshot Parser](raw/master/assets/images/faq/Screenshot_Parser.png)
+![Screenshot Parser](raw/master/assets/images/faq/Screenshot_Parser_Settings.png)
 
 ![Screenshot Stylesheet](raw/master/assets/images/faq/Screenshot_Stylesheet.png)
 
