@@ -24,17 +24,29 @@ project directory.
 To allow completion to generate link addresses with the same prefix use the reverse of the
 pattern and replace by in link ref for pattern and replace by in link text in the second table.
 
-#### Markdown link resolution 
+Use the test sample for text and file path conversions to see if your mapping correspond to what
+you had in mind.
+
+#### Markdown link resolution
 
 The first table lists patterns applied to markdown link address text before trying to resolve
 the target file. These patterns will be searched in the the order provided and the first match
 will be applied.
 
-#### Markdown link generation 
+#### Markdown link generation
 
 The second table lists patterns applied to link address text before applying it to a markdown
 link address. This happens during completions, intentions and annotation quick fixes. These
 patterns will be searched in the the order provided and the first match will be applied.
+
+#### Grouping Expressions
+
+The first rule to match the text/file reference from a group of patterns will be run. The rest
+will be ignored.
+
+If you have prefix rules and suffix rules you will need to put them into separate groups so that
+a rule from both groups will be applied to a link or a file reference.
+
 
 :warning: These text based replacements are done in the link processing engine once a link
 address is generated changing the original addressing format for completions, intentions, etc.
@@ -44,3 +56,27 @@ addressing format, making the `file:` absolute format no longer available. The s
 completions. The `file:` completion format will also generate repository relative addressing.
 Use multiple invocation of completions to cycle through available addressing formats.
 
+#### Jekyll Front Matter
+
+You can use a similar method to allow refactoring of the jekyll `permalink:` value when
+refactoring file names.
+
+![Screenshot Link Map Settings](../raw/master/assets/images/faq/Screenshot_LinkMap_Jekyll_Settings.png)
+
+The process is similar but a caveat: the text span in the element text pattern which is
+replicated in the To File Reference via regex groups (numeric or named) will be replaced by the
+`To Element Text` results when the file is renamed. For convenience and debugging your patterns
+the part of the text conversion pattern that will be replaced is highlighted in the file path
+test result box.
+
+To ignore path in the permalink and only have the file name refactored use the following:
+
+For text conversion:
+
+- pattern regex: `(?:^|\n)permalink:\s+(?:(?:.*)/)*([^\s]+)\.html(?:\s|$)`
+- to file reference text: `$1.md`
+
+For file path pattern:
+
+- pattern regex: `(?:(?:.*)/)*([^/]+)\.md(?:\s|$)`
+- to file reference text: `$1`
