@@ -69,14 +69,15 @@ replicated in the To File Reference via regex groups (numeric or named) will be 
 the part of the text conversion pattern that will be replaced is highlighted in the file path
 test result box.
 
-To ignore path in the permalink and only have the file name refactored use the following:
+To ignore path in the permalink (only have the file name refactored) and change the `.md` extension to
+`.html` use the following:
 
 For text conversion:
 
 - pattern regex: `(?:^|\n)permalink:\s+(?:(?:.*)/)*([^\s]+)\.html(?:\s|$)`
 - to file reference text: `$1.md`
 
-For file path pattern:
+For file path conversion:
 
 - pattern regex: `(?:(?:.*)/)*([^/]+)\.md(?:\s|$)`
 - to file reference text: `$1`
