@@ -41,10 +41,11 @@
 
 - `Keep blank lines` maximum blank lines to keep in the document
 - `Wrap on typing`  
-  ![Screen Shot Code Style Wrap On Typing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_WrapOptions.png)
+      ![Screen Shot Code Style Wrap On Typing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_WrapOptions.png)
     - `Default` use the IDE setting for wrap on typing
     - `No Wrap` do not wrap on typing
     - `Wrap` wrap on typing and BACKSPACE
+    - `Disabled if soft wrapped` checked  
 
 ## Text Formatting    
 
