@@ -10,6 +10,7 @@
     - [Copy/Paste](#copypaste)
     - [Table Of Contents](#table-of-contents)
 
+
 * * *
 
 ## Split Layout Control
@@ -70,22 +71,40 @@ Actions available but not in the toolbar. Can be mapped to shortcuts.
 
 ## Live Templates
 
-| Element           | Abbreviation    | Expansion                                               |
-|-------------------|-----------------|---------------------------------------------------------|
-| Abbreviation      | `.abbreviation` | `*[]: `                                                 |
-| Code fence        | `.codefence`    | \`\`\` ... \`\`\`                                       |
-| Emoji             | `.emoji`        | `::`                                                    |
-| Explicit link     | `.link`         | `[]()`                                                  |
-| Footnote          | `.footnote`     | `[^]: `                                                 |
-| Footnote Ref      | `.rfootnote`    | `[^]`                                                   |
-| Image             | `.image`        | `![]()`                                                 |
-| Ref image         | `.rimage`       | `![][]`                                                 |
-| Ref link          | `.rlink`        | `[][]`                                                  |
-| Reference         | `.reference`    | `[]: `                                                  |
-| Table             | `.table`        | <pre><code>`|   |`&#10;`|---|`&#10;`|   |`</code></pre> |
-| Task              | `.task`         | `- [ ] `                                                |
-| Table of Contents | `.toc`          | `[TOC]: #`                                              |
-| Wiki link         | `.wikilink`     | `[[]]`                                                  |
+| Element            | Abbreviation    | Expansion                                                      |
+|--------------------|-----------------|----------------------------------------------------------------|
+| Abbreviation       | `.abbreviation` | `*[]: `                                                        |
+| Code fence         | `.codefence`    | \`\`\` ... \`\`\`                                              |
+| Collapsed Markdown | `.collapse`     | `&nbsp;<details><summary>...<summary>...`<br>`&nbsp;<details>` |
+| Emoji              | `.emoji`        | `::`                                                           |
+| Explicit link      | `.link`         | `[]()`                                                         |
+| Footnote           | `.footnote`     | `[^]: `                                                        |
+| Footnote Ref       | `.rfootnote`    | `[^]`                                                          |
+| Image              | `.image`        | `![]()`                                                        |
+| Ref image          | `.rimage`       | `![][]`                                                        |
+| Ref link           | `.rlink`        | `[][]`                                                         |
+| Reference          | `.reference`    | `[]: `                                                         |
+| Table              | `.table`        | `|   |`<br>`|---|`<br>`|   |`                                  |
+| Task               | `.task`         | `- [ ] `                                                       |
+| Table of Contents  | `.toc`          | `[TOC]: #`                                                     |
+| Wiki link          | `.wikilink`     | `[[]]`                                                         |
+
+&nbsp;<details open><summary>**Collapsed Markdown** live template must be enabled in _Live Templates
+\> Markdown_</summary>
+
+Collapsed Markdown creates a collapsible markdown snippet that will be correctly rendered on
+GitHub. This Live Template comes disabled by default and must be enabled before it will be
+available for completions.
+
+Since the preview is updated as changes to the markdown document is made the `<details>` tags
+will be refreshed in the closed form after every update. To make it easier to work on a document
+with `<detail>` tags you should enable the `Details tag opener` scrip in Stylesheet settings so
+that these tags will be opened after every update. 
+
+:warning: Swing browser does not support this tag and will simply render the text contained in
+this section.
+
+&nbsp;</details>
 
 ## As You Type Enhancements 
 

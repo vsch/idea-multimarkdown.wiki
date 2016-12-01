@@ -15,9 +15,12 @@ Style > Markdown.
 
 ### Enabling Table Of Contents
 
-Enable `Table of Contents` in Languages & Frameworks > Markdown > Parser. In Code Style >
-Markdown in the Table of Contents section you can choose among the following default options to
-use unless it is given in the `[TOC]:#`.
+Enable `Table of Contents` in Languages & Frameworks > Markdown > Parser. 
+
+![Screenshot Parser TOC](../raw/master/assets/images/faq/Screenshot_Parser_TOC.png) 
+
+In Code Style > Markdown in the Table of Contents section you can choose among the following
+default options to use unless it is given in the `[TOC]:#`.
 
 ### TOC Format Options
 
