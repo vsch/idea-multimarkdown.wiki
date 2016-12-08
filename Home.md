@@ -12,13 +12,13 @@ page on my website.
 The aim of this plugin is to be able to generate a preview that it is as close as possible to
 how the page will look on GitHub but do it with more IntelliJ OpenAPI intelligence to make
 editing and maintaining markdown documents easier. Developing with pleasure is only half the
-job. Real projects need to be documented. This plugin wants to extend the pleasure principle to
-the inevitable documentation part of the project.
+job. Real projects need to be documented. This plugin extends the joy principle to the
+inevitable documentation part of the project.
 
-GitHub may recognize variants of Markdown syntax that this plugin will not and vice versa. This
-is due to the parser differences and the fact that GitHub has a few syntax modifications that
-conflict with original Markdown spec. This plugin uses [pegdown] library by [sirthias] with a
-few extensions added to make the rendering of GFM more faithful.
+With the new Markdown parser implementation, [flexmark-java], the plugin is evolving towards
+allowing user selectable target Markdown processor for making the preview, formatting and
+annotations reflect the idiosyncrasies to which the document will be subjected at its final
+destination.
 
 [[Enhanced Features]]
 
@@ -61,17 +61,19 @@ few extensions added to make the rendering of GFM more faithful.
 
 ![Screenshot Html](raw/master/assets/images/faq/Screenshot_Html.png)
 
-[Markdown]: http://daringfireball.net/projects/markdown
-[IntelliJ IDEA]: http://www.jetbrains.com/idea
-[RubyMine]: http://www.jetbrains.com/ruby
-[PhpStorm]: http://www.jetbrains.com/phpstorm
-[WebStorm]: http://www.jetbrains.com/webstorm
-[PyCharm]: http://www.jetbrains.com/pycharm
-[AppCode]: http://www.jetbrains.com/objc
+
 [Android Studio]: http://developer.android.com/sdk/installing/studio.html
+[AppCode]: http://www.jetbrains.com/objc
 [DataGrip]: https://www.jetbrains.com/datagrip
+[IntelliJ IDEA]: http://www.jetbrains.com/idea
 [JetBrains plugin page]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
+[Markdown]: http://daringfireball.net/projects/markdown
 [Markdown Navigator]: http://vladsch.com/product/markdown-navigator
+[PhpStorm]: http://www.jetbrains.com/phpstorm
+[PyCharm]: http://www.jetbrains.com/pycharm
+[RubyMine]: http://www.jetbrains.com/ruby
+[WebStorm]: http://www.jetbrains.com/webstorm
+[flexmark-java]: https://github.com/vsch/flexmark-java
 [pegdown]: http://pegdown.org
 [sirthias]: https://github.com/sirthias
 
