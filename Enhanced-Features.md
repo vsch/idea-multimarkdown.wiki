@@ -319,46 +319,46 @@ After an update the table of contents element will look like the following:
   </ul>
 </div>
 
-[Auto Format Table]: ../raw/master/resources/icons/editor_actions/AutoFormat_table%402x.png
-[Cycle Editor Preview]: ../raw/master/resources/icons/layout/Cycle_editor_preview%402x.png
-[Cycle Html]: ../raw/master/resources/icons/layout/Cycle_html%402x.png
-[Delete Table Column]: ../raw/master/resources/icons/editor_actions/Delete_table_column%402x.png
-[Delete Table Row]: ../raw/master/resources/icons/editor_actions/Delete_table_row%402x.png
-[Editor Actions Bold]: ../raw/master/resources/icons/editor_actions/Bold%402x.png
-[Editor Actions Code Span]: ../raw/master/resources/icons/editor_actions/Code_span%402x.png
-[Editor Actions Copy HTML mime]: ../raw/master/resources/icons/editor_actions/Copy_html_mime%402x.png
-[Editor Actions Copy Jira]: ../raw/master/resources/icons/editor_actions/Copy_jira%402x.png
-[Editor Actions Copy You Track]: ../raw/master/resources/icons/editor_actions/Copy_you_track%402x.png
-[Editor Actions Export Html]: ../raw/master/resources/icons/editor_actions/Export_html%402x.png
-[Editor Actions Header Level Down]: ../raw/master/resources/icons/editor_actions/Header_level_down%402x.png
-[Editor Actions Header Level Up]: ../raw/master/resources/icons/editor_actions/Header_level_up%402x.png
-[Editor Actions Header Toggle Type]: ../raw/master/resources/icons/editor_actions/Header_toggle_type%402x.png
-[Editor Actions Insert Table]: ../raw/master/resources/icons/editor_actions/Insert_table%402x.png
-[Editor Actions Insert Table Column]: ../raw/master/resources/icons/editor_actions/Insert_table_column%402x.png
-[Editor Actions Insert Table Row]: ../raw/master/resources/icons/editor_actions/Insert_table_row%402x.png
-[Editor Actions Italic]: ../raw/master/resources/icons/editor_actions/Italic%402x.png
-[Editor Actions List Bullet Items]: ../raw/master/resources/icons/editor_actions/List_bullet_items%402x.png
-[Editor Actions List Indent]: ../raw/master/resources/icons/editor_actions/List_indent%402x.png
-[Editor Actions List Loose]: ../raw/master/resources/icons/editor_actions/List_loose%402x.png
-[Editor Actions List Ordered Items]: ../raw/master/resources/icons/editor_actions/List_ordered_items%402x.png
-[Editor Actions List Task Items]: ../raw/master/resources/icons/editor_actions/List_task_items%402x.png
-[Editor Actions List Tight]: ../raw/master/resources/icons/editor_actions/List_tight%402x.png
-[Editor Actions List Toggle Item Done]: ../raw/master/resources/icons/editor_actions/List_toggle_item_done%402x.png
-[Editor Actions List Unindent]: ../raw/master/resources/icons/editor_actions/List_unindent%402x.png
-[Editor Actions Quote Add]: ../raw/master/resources/icons/editor_actions/Quote_add%402x.png
-[Editor Actions Quote Remove]: ../raw/master/resources/icons/editor_actions/Quote_remove%402x.png
-[Editor Actions Reformat Document]: ../raw/master/resources/icons/editor_actions/Reformat_document%402x.png
-[Editor Actions Reformat Element]: ../raw/master/resources/icons/editor_actions/Reformat_element%402x.png
-[Editor Actions Strikethrough]: ../raw/master/resources/icons/editor_actions/Strike_through%402x.png
-[Editor Actions Wrap On Typing]: ../raw/master/resources/icons/editor_actions/Wrap_on_typing%402x.png
-[Editor Preview]: ../raw/master/resources/icons/layout/Editor_preview%402x.png
-[Editor only]: ../raw/master/resources/icons/layout/Editor_only%402x.png
-[Html Modified]: ../raw/master/resources/icons/layout/Html_modified%402x.png
-[Html Preview]: ../raw/master/resources/icons/layout/Html_preview%402x.png
-[Html Unmodified]: ../raw/master/resources/icons/layout/Html_unmodified%402x.png
-[Icons Editor Actions Link]: ../raw/master/resources/icons/editor_actions/Link%402x.png
-[Preview Only]: ../raw/master/resources/icons/layout/Preview_only%402x.png
-[Print preview]: ../raw/master/resources/icons/layout/Print_preview%402x.png
-[Toggle Editor Preview]: ../raw/master/resources/icons/layout/Toggle_editor_preview%402x.png
+[Auto Format Table]: ../raw/master/resources/icons/editor_actions/AutoFormat_table.png
+[Cycle Editor Preview]: ../raw/master/resources/icons/layout/Cycle_editor_preview.png
+[Cycle Html]: ../raw/master/resources/icons/layout/Cycle_html.png
+[Delete Table Column]: ../raw/master/resources/icons/editor_actions/Delete_table_column.png
+[Delete Table Row]: ../raw/master/resources/icons/editor_actions/Delete_table_row.png
+[Editor Actions Bold]: ../raw/master/resources/icons/editor_actions/Bold.png
+[Editor Actions Code Span]: ../raw/master/resources/icons/editor_actions/Code_span.png
+[Editor Actions Copy HTML mime]: ../raw/master/resources/icons/editor_actions/Copy_html_mime.png
+[Editor Actions Copy Jira]: ../raw/master/resources/icons/editor_actions/Copy_jira.png
+[Editor Actions Copy You Track]: ../raw/master/resources/icons/editor_actions/Copy_you_track.png
+[Editor Actions Export Html]: ../raw/master/resources/icons/editor_actions/Export_html.png
+[Editor Actions Header Level Down]: ../raw/master/resources/icons/editor_actions/Header_level_down.png
+[Editor Actions Header Level Up]: ../raw/master/resources/icons/editor_actions/Header_level_up.png
+[Editor Actions Header Toggle Type]: ../raw/master/resources/icons/editor_actions/Header_toggle_type.png
+[Editor Actions Insert Table]: ../raw/master/resources/icons/editor_actions/Insert_table.png
+[Editor Actions Insert Table Column]: ../raw/master/resources/icons/editor_actions/Insert_table_column.png
+[Editor Actions Insert Table Row]: ../raw/master/resources/icons/editor_actions/Insert_table_row.png
+[Editor Actions Italic]: ../raw/master/resources/icons/editor_actions/Italic.png
+[Editor Actions List Bullet Items]: ../raw/master/resources/icons/editor_actions/List_bullet_items.png
+[Editor Actions List Indent]: ../raw/master/resources/icons/editor_actions/List_indent.png
+[Editor Actions List Loose]: ../raw/master/resources/icons/editor_actions/List_loose.png
+[Editor Actions List Ordered Items]: ../raw/master/resources/icons/editor_actions/List_ordered_items.png
+[Editor Actions List Task Items]: ../raw/master/resources/icons/editor_actions/List_task_items.png
+[Editor Actions List Tight]: ../raw/master/resources/icons/editor_actions/List_tight.png
+[Editor Actions List Toggle Item Done]: ../raw/master/resources/icons/editor_actions/List_toggle_item_done.png
+[Editor Actions List Unindent]: ../raw/master/resources/icons/editor_actions/List_unindent.png
+[Editor Actions Quote Add]: ../raw/master/resources/icons/editor_actions/Quote_add.png
+[Editor Actions Quote Remove]: ../raw/master/resources/icons/editor_actions/Quote_remove.png
+[Editor Actions Reformat Document]: ../raw/master/resources/icons/editor_actions/Reformat_document.png
+[Editor Actions Reformat Element]: ../raw/master/resources/icons/editor_actions/Reformat_element.png
+[Editor Actions Strikethrough]: ../raw/master/resources/icons/editor_actions/Strike_through.png
+[Editor Actions Wrap On Typing]: ../raw/master/resources/icons/editor_actions/Wrap_on_typing.png
+[Editor Preview]: ../raw/master/resources/icons/layout/Editor_preview.png
+[Editor only]: ../raw/master/resources/icons/layout/Editor_only.png
+[Html Modified]: ../raw/master/resources/icons/layout/Html_modified.png
+[Html Preview]: ../raw/master/resources/icons/layout/Html_preview.png
+[Html Unmodified]: ../raw/master/resources/icons/layout/Html_unmodified.png
+[Icons Editor Actions Link]: ../raw/master/resources/icons/editor_actions/Link.png
+[Preview Only]: ../raw/master/resources/icons/layout/Preview_only.png
+[Print preview]: ../raw/master/resources/icons/layout/Print_preview.png
+[Toggle Editor Preview]: ../raw/master/resources/icons/layout/Toggle_editor_preview.png
 [html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 
