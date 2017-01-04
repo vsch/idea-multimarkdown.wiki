@@ -5,6 +5,7 @@
 - [Live Templates](#live-templates)
 - [Surround Live Templates](#surround-live-templates)
 - [Actions and Keymap](#actions-and-keymap)
+    - [Style Toggle Actions](#style-toggle-actions)
     - [Table Navigation](#table-navigation)
 - [As You Type Enhancements](#as-you-type-enhancements)
     - [Wrap on Typing](#wrap-on-typing)
@@ -119,6 +120,9 @@ this section.
 | Collapsed Markdown        | `CM`         | Surround selection with Markdown Collapsible section        |
 | Formatter off/on comments | `EM`         | Surround selection with Markdown @formatter off/on comments |
 
+The formatter off/on wrapping can be used to manually control formatting of a section or
+sections of a document while allowing the rest of the document formatting to be automated.
+
 ## Actions and Keymap
 
 All actions defined by the Markdown Navigator plugin can be used to create custom key mapping
@@ -126,6 +130,20 @@ under Keymap > Plug-ins > Markdown Navigator under Preferences (OS X)/settings (
 
 This includes all toolbar button actions and view toggling actions, which lets you customize
 your shortcuts to your most frequently used actions.
+
+### Style Toggle Actions
+
+The style toggle actions for: bold, italic, strikethrough, and inline code will toggle their
+corresponding style on/off for word or selection. When used without a selection with the caret
+at beginning or end of word they will apply the style to the word, delimited by spaces and with
+any punctuations at the end of the word ignored. Default punctuation symbols are `.,:;?!` and
+can be customized in the main options panel for Markdown Navigator in `Languages & Frameworks` >
+`Markdown`
+
+The default behavior for the inline code toggle actions is to toggle the inline code like it was
+a text style. To make this action add more back ticks around the inline code element when the
+caret is at the end of it, turn off the `Toggle inline code like text style` in the main options
+panel for Markdown Navigator in `Languages & Frameworks` > `Markdown`
 
 ### Table Navigation
 
