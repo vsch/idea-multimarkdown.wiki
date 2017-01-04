@@ -6,12 +6,13 @@ render on plain vanilla markdown processors. Markdown Navigator automatically up
 after the tag when you format the element or document with Update TOC option enabled in Code
 Style > Markdown.
 
-- :warning: Some parsers require a blank line above the first list item, unless the preceding
-  line is a header. For these parsers you will need to include a title so that the heading is
-  generated.
+- :warning: Some parsers require a blank line above the first list item. For maximum
+  compatibility enable the `Generate blank line spacer` option in parser settings.
 
-    If you have any list items following the table of contents that match the list style of the
-    table of contents, then other parsers will include them in the table of contents list. To
+  If you have any list items following the table of contents that match the list style of the
+  table of contents, then other parsers will include them in the table of contents list. To
+  prevent the merging of table of contents generated list with a list following the TOC add an
+  HTML block comment after the TOC.
 
 ### Enabling Table Of Contents
 
@@ -20,7 +21,7 @@ Enable `Table of Contents` in Languages & Frameworks > Markdown > Parser.
 ![Screenshot Parser TOC](../raw/master/assets/images/faq/Screenshot_Parser_TOC.png)
 
 In Code Style > Markdown in the Table of Contents section you can choose among the following
-default options to use unless it is given in the `[TOC]:#`.
+default options to use unless it is given in the `[TOC]:#` element text.
 
 ### TOC Format Options
 
