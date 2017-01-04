@@ -15,9 +15,9 @@ Style > Markdown.
 
 ### Enabling Table Of Contents
 
-Enable `Table of Contents` in Languages & Frameworks > Markdown > Parser. 
+Enable `Table of Contents` in Languages & Frameworks > Markdown > Parser.
 
-![Screenshot Parser TOC](../raw/master/assets/images/faq/Screenshot_Parser_TOC.png) 
+![Screenshot Parser TOC](../raw/master/assets/images/faq/Screenshot_Parser_TOC.png)
 
 In Code Style > Markdown in the Table of Contents section you can choose among the following
 default options to use unless it is given in the `[TOC]:#`.
@@ -36,6 +36,7 @@ the most comfortable way to configure your TOC settings and TOC markdown element
 - **Markdown** or HTML versions.
 - to use only the heading text or **include inline formatting**
 - use **bullet** or number lists.
+- generate hierarchical table of contents or flat, reversed sorted.
 
 The TOC tag has the following format: `[TOC style]: # "Title"`
 
@@ -59,6 +60,18 @@ The TOC tag has the following format: `[TOC style]: # "Title"`
     - `bullet` to use a bullet list for the TOC items
 
     - `numbered` to use a numbered list for TOC items
+
+    - `numbered` to use a numbered list for TOC items
+
+    - `hierarchy` hierarchical list of headings
+
+    - `flat` flat list of headings
+
+    - `reversed` flat reversed list of headings
+
+    - `increasing` flat, alphabetically increasing by heading text
+
+    - `decreasing` flat, alphabetically decreasing by heading text
 
 2. `"Title"` specifies the text for the table of contents heading. If omitted or blank then no
    heading will be generated for the table of contents. `#` prefix in the title will specify the

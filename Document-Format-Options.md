@@ -1,4 +1,4 @@
-[TOC]: # 
+[TOC]: #
 
 ### Table of Contents
 - [Editor > Code Style > Markdown](#editor--code-style--markdown)
@@ -15,6 +15,7 @@
 - [Table of Contents Options](#table-of-contents-options)
 - [Table Options](#table-options)
 
+
 * * *
 
 ## Editor > Code Style > Markdown
@@ -30,24 +31,37 @@
 
 - `Continuation Lines` specifies the indentation to use on continuation lines.  
   ![Screen Shot Style Continuation Lines](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ContinuationLines.png)
-    - `Align left text edge` will indent continuation lines so that they align with the text of
-      the first line.
-    - `None` continuation lines will start at the first column
-    - `Indent` continuation lines will line up with the indentation level of the text block
-    - `Indent +1 level` continuation lines will line up with the indentation level of the text
-      block +4 spaces.
-    - `Indent +2 levels` continuation lines will line up with the indentation level of the text
-      block +8 spaces.
+  - `Align left text edge` will indent continuation lines so that they align with the text of
+    the first line.
+  - `None` continuation lines will start at the first column
+  - `Indent` continuation lines will line up with the indentation level of the text block
+  - `Indent +1 level` continuation lines will line up with the indentation level of the text
+    block +4 spaces.
+  - `Indent +2 levels` continuation lines will line up with the indentation level of the text
+    block +8 spaces.
 
 - `Keep blank lines` maximum blank lines to keep in the document
-- `Wrap on typing`  
-      ![Screen Shot Code Style Wrap On Typing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_WrapOptions.png)
-    - `Default` use the IDE setting for wrap on typing
-    - `No Wrap` do not wrap on typing
-    - `Wrap` wrap on typing and BACKSPACE
-    - `Disabled if soft wrapped` checked  
 
-## Text Formatting    
+- `Wrap on typing`  
+  ![Screen Shot Code Style Wrap On Typing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_WrapOptions.png)
+  - `Default` use the IDE setting for wrap on typing
+  - `No Wrap` do not wrap on typing
+  - `Wrap` wrap on typing and BACKSPACE
+  - `Disabled if soft wrapped` checked
+
+- `Trailing Spaces`:  
+  ![Screen Shot Style Trailing Spaces](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TrailingSpaces.png)
+  - `Keep all trailing spaces`: leave all as is
+  - `Keep line break spaces`: keep line break spaces, delete the rest
+  - `Trim all trailing spaces`: trim all trailing spaces
+
+- Document: general treatment of trailing spaces in document
+
+- Fenced/Indented Code: treatment of trailing spaces in fenced/indented code
+
+- Flexmark Example: treatment of trailing spaces in flexmark-java spec example
+
+## Text Formatting
 
 ![Screen Shot Style Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Text.png)
 
@@ -56,19 +70,20 @@
 - `Keep Hard Breaks` when selected Markdown hard breaks, which are two or more spaces before an
   end of line will be preserved. Otherwise, they will be ignored and removed from the document.
 
+- `When soft wrap is enabled`  
+  ![Screen Shot Style Softwrap Margin](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_SoftwrapMargin.png)
+  - `Disable`: wrapping is disabled when soft wrap mode is on
+  - `Keep enabled`: wrapping is enabled when soft wrap mode is on
+  - `Infinite right margin`: wrapping is enabled when soft wrap mode is on but right margin is
+    set to infinity, effectively combining all element text on a single line.
+
 - `Keep at start of line` selects when image and link elements should be placed at the start of
   line when wrapping text.  
   ![Screen Shot Style Jekyll Templates](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_JekyllTemplates.png)
-    - `None` let these elements wrap normally
-    - `Jekyll templates` keep element at start of line when the file has Jekyll front matter
-      section
-    - `All files` keep elements at start of line in all files.
-
-- `Smart Edit` selects which characters should automatically create a closing copy on typing.
-  The closing copy will be removed if a space is typed.
-    - `Asterisks`
-    - `Underscores`
-    - `Tilde`
+  - `None` let these elements wrap normally
+  - `Jekyll templates` keep element at start of line when the file has Jekyll front matter
+    section
+  - `All files` keep elements at start of line in all files.
 
 ## Arrange Elements
 
@@ -99,20 +114,20 @@ Sorted`.
 
 ### Atx Headers
 
-- `Space after marker`   
+- `Space after marker`  
   ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
-    - `No Change` leave as is
-    - `Add` add space after `#`
-    - `Remove` remove space after `#`. To allow headers without the space after the `#` you need
-      to have the `Atx Header Space` parser option disabled
+  - `No Change` leave as is
+  - `Add` add space after `#`
+  - `Remove` remove space after `#`. To allow headers without the space after the `#` you need
+    to have the `Atx Header Space` parser option disabled
 
 - `Trailing Markers`  
   ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AtxTrailingMarkers.png)
-    - `No Change` leave as is
-    - `Add` always add matching trailing `#` at end of header text
-    - `Equalize`, if trailing `#` are present then equalize their number to the header's leading
-      `#`'s
-    - `Remove`, always remove trailing `#`
+  - `No Change` leave as is
+  - `Add` always add matching trailing `#` at end of header text
+  - `Equalize`, if trailing `#` are present then equalize their number to the header's leading
+    `#`'s
+  - `Remove`, always remove trailing `#`
 
 - `on edit` if selected the `Trailing Markers` option will be applied when the header text is
   modified by typing or BACKSPACE
@@ -121,7 +136,7 @@ Sorted`.
 
 ### Setext Headers
 
-- `Equalize marker` will equalize the marker to the length of the heading text   
+- `Equalize marker` will equalize the marker to the length of the heading text
 - `on edit` if `Equalize marker` is selected enabling this option will also equalize the marker
   when the header text is edited via typing or BACKSPACE
 - `on ENTER` if `Equalize marker` is selected enabling this option will also equalize the marker
@@ -133,30 +148,30 @@ Sorted`.
 
 - `First Line Markers` selects the format to use for first line markers  
   ![Screen Shot Style Bq First Line Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BQFirstLineMarkers.png)
-    - `No Change` leave as is
-    - `Compact` for nested block quotes eliminate space after `>` where possible: e.g. `>>>block
-      quoted text`
-    - `Compact with Space` for nested block quotes eliminate space between `>` but leave a space
-      after the last `>`: e.g. `>>> block quoted text`
-    - `Spaced` always place a space after every `>`. e.g. `> > > block quoted text`
+  - `No Change` leave as is
+  - `Compact` for nested block quotes eliminate space after `>` where possible: e.g. `>>>block
+    quoted text`
+  - `Compact with Space` for nested block quotes eliminate space between `>` but leave a space
+    after the last `>`: e.g. `>>> block quoted text`
+  - `Spaced` always place a space after every `>`. e.g. `> > > block quoted text`
 
 - `Continuation Line Markers` selects the format to use for continuation lines of the block
-  quoted text   
+  quoted text  
   ![Screen Shot Style BQ Cont Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BQContMarkers.png)
-    - `Add As First` use same option as the first line markers
-    - `Compact` for nested block quotes eliminate space after `>` where possible: e.g. `>>>block
-      quoted text`
-    - `Compact with Space` for nested block quotes eliminate space between `>` but leave a space
-      after the last `>`: e.g. `>>> block quoted text`
-    - `Spaced` always place a space after every `>`. e.g. `> > > block quoted text`
-    - `Remove` remove block quote prefix from the continuation lines of a block
+  - `Add As First` use same option as the first line markers
+  - `Compact` for nested block quotes eliminate space after `>` where possible: e.g. `>>>block
+    quoted text`
+  - `Compact with Space` for nested block quotes eliminate space between `>` but leave a space
+    after the last `>`: e.g. `>>> block quoted text`
+  - `Spaced` always place a space after every `>`. e.g. `> > > block quoted text`
+  - `Remove` remove block quote prefix from the continuation lines of a block
 
 ## Definition Options
 
 ![Screen Shot Style Definitions](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Definitions.png)
 
 Markdown Navigator recognizes both `:` and `~` as a definition prefix. You can change the format
-in the document by selecting the desired prefix   
+in the document by selecting the desired prefix  
 ![master assets faq codestyle screen shot style definition markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DefinitionMarkers.png)
 
 - `Any` leave as is
@@ -179,27 +194,39 @@ in the document by selecting the desired prefix
   their ordinal position within the parent list.
 
 - `Right align numeric items` when selected ordered list items will be right aligned withing the
-  parent list. :warning: GitHub will not interpret lists correctly when this option is selected.  
+  parent list. :warning: GitHub will not interpret lists correctly when this option is selected.
 
 - `List spacing` how to format lists  
   ![Screen Shot Style List Spacing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListSpacing.png)
-    - `No Change` controlled by blank lines between items
-    - `Loose if has loose item` make all items loose if a list has one loosely spaced item
-    - `Tight if has tight item` make all items tight if a list has one tightly spaced item
-    - `Loose` always loose
-    - `Tight` always tight
+  - `No Change` controlled by blank lines between items
+  - `Loose if has loose item` make all items loose if a list has one loosely spaced item
+  - `Tight if has tight item` make all items tight if a list has one tightly spaced item
+  - `Loose` always loose
+  - `Tight` always tight
 
 - `Bullet list marker` marker to use for the bullet lists  
   ![Screen Shot Style List Bullet](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListBullet.png)
-    - `No Change` leave markers unchanged
-    - `-` change all to dashes  
-    - `*` change all to asterisks  
-    - `+` change all to pluses  
+  - `No Change` leave markers unchanged
+  - `-` change all to dashes
+  - `*` change all to asterisks
+  - `+` change all to pluses
 
-- `New bullet item marker` item marker used by actions to create list items.  
+- `New bullet item marker` item marker used by actions to create list items.
 
-- `Task Item Case` specifies the case to use for the closed task items:  
+- `Task List Item Case` specifies the case to use for the closed task items:  
   ![Screen Shot Style Task Item Case](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TaskItemCase.png)
+
+- `Task List Item Placement` specifies how task items are to be ordered on document format:  
+  ![Screen Shot Style List Task Item Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListTaskItemPlacement.png)
+  - `No Change`: leave all list item ordering as is
+  - `Incomplete first`: put incomplete task items first in the list, followed by the rest
+  - `Has incomplete first`: put incomplete task items and ones that have incomplete nested task
+    items first in the list, followed by the rest
+  - `Incomplete first, complete to non-task`: put incomplete task items first in the list,
+    followed by the rest, change complete task items to regular list items
+  - `Has incomplete first, complete to non-task`: put incomplete task items and ones that have
+    incomplete nested task items first in the list, followed by the rest, change complete task
+    items to regular list items
 
 - `add on ENTER` if selected will add an empty item when ENTER key is used
 
@@ -217,8 +244,11 @@ in the document by selecting the desired prefix
 ![Screen Shot Style Verbatim](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Verbatim.png)
 
 - Code Fence Marker options allow you to select what characters to use for the markers and the
-  minimum number of these characters.   
+  minimum number of these characters.  
   ![Codestyle Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png)
+
+- Code Fence `Space before language info` when selected will add a space between the opening
+  marker and language info
 
 - Code Fence `Match closing marker to opening marker` when selected will make the closing marker
   use the same characters as the opening marker
@@ -251,6 +281,15 @@ in the document by selecting the desired prefix
 
 - `List Type` link type for the table of contents: **bullet** or numbered
 
+- `List Structure` how to display the structure of the headings  
+  ![Screen Shot Style TOC List Structure](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TOC_ListStructure.png)
+  - `Hierarchy`: hierarchy of headings
+  - `Flat`: flat list in order of appearance in the document
+  - `Reversed`: flat list in reverse order of appearance in the document
+  - `Alphabetical`: flat list in sorted in alphabetical order based on heading text
+  - `Reverse Alphabetical`: flat list in sorted in reverse alphabetical order based on heading
+    text
+
 - `Include Levels` heading levels to be included in the table of contents. Default **2-3**
 
 :information_source: Parser table of contents option, in <kbd>Languages & Frameworks \> Markdown
@@ -280,9 +319,9 @@ all markdown parsers.
 
 - `Left Align Marker`, option on how to treat the optional left alignment marker  
   ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
-    - `No Change` leave as is
-    - `Add` add if it is missing and the column is left aligned  
-    - `Remove` remove if the column is left aligned
+  - `No Change` leave as is
+  - `Add` add if it is missing and the column is left aligned
+  - `Remove` remove if the column is left aligned
 
 - `Align columns` when selected will use spaces to pad columns to equal width on every row
 
@@ -294,11 +333,11 @@ all markdown parsers.
 - `On ENTER` `add row` when enabled will add an empty row when ENTER is used within a table
 
 - `On BACKSPACE delete empty`
-    - 'row' when enabled using BACKSPACE in an empty row or one that becomes empty after the
-      BACKSPACE operation will delete the row
-    - 'column' when enabled using BACKSPACE in an empty column or one that becomes empty after
-      the BACKSPACE operation will delete the column
+  - 'row' when enabled using BACKSPACE in an empty row or one that becomes empty after the
+    BACKSPACE operation will delete the row
+  - 'column' when enabled using BACKSPACE in an empty column or one that becomes empty after the
+    BACKSPACE operation will delete the column
 
-    :exclamation: Deleting a row has priority over deleting a column. If in a single BACKSPACE
-    operation both the row and column are empty or become empty then the Row will be deleted.
+  :exclamation: Deleting a row has priority over deleting a column. If in a single BACKSPACE
+  operation both the row and column are empty or become empty then the Row will be deleted.
 

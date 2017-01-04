@@ -1,13 +1,16 @@
-[TOC]: # 
+[TOC]: #
 
 ### Table of Contents
 - [Split Layout Control](#split-layout-control)
 - [Live Templates](#live-templates)
+- [Surround Live Templates](#surround-live-templates)
+- [Actions and Keymap](#actions-and-keymap)
+    - [Table Navigation](#table-navigation)
 - [As You Type Enhancements](#as-you-type-enhancements)
     - [Wrap on Typing](#wrap-on-typing)
     - [Auto-format table](#auto-format-table)
-    - [Bold, Italic, Strikethrough](#bold-italic-strikethrough)
     - [Copy/Paste](#copypaste)
+    - [Copy Markdown to HTML formatted text](#copy-markdown-to-html-formatted-text)
     - [Table Of Contents](#table-of-contents)
 
 
@@ -37,45 +40,46 @@ Actions available but not in the toolbar. Can be mapped to shortcuts.
 
 ![Screen Shot Toolbar](img/ScreenShot_toolbar.png)
 
-| Button                                  | Action                       | Notes                                                                                                                          |
-|-----------------------------------------|------------------------------|--------------------------------------------------------------------------------------------------------------------------------|
-| ![Editor Actions Wrap On Typing]        | Toggle wrap on typing        |                                                                                                                                |
-| ![Editor Actions Bold]                  | Toggle bold text             |                                                                                                                                |
-| ![Editor Actions Italic]                | Toggle italic text           |                                                                                                                                |
-| ![Editor Actions Strikethrough]         | Toggle strike through text   |                                                                                                                                |
-| ![Editor Actions Code Span]             | Toggle code span             |                                                                                                                                |
-| ![Icons Editor Actions Link]            | Insert explicit link         |                                                                                                                                |
-| ![Editor Actions Quote Remove]          | Decrease quote level         |                                                                                                                                |
-| ![Editor Actions Quote Add]             | Increase quote level         |                                                                                                                                |
-| ![Editor Actions Header Level Up]       | Increase header level        |                                                                                                                                |
-| ![Editor Actions Header Level Down]     | Decrease header level        |                                                                                                                                |
-| ![Editor Actions Header Toggle Type]    | Toggle header type           |                                                                                                                                |
-| ![Editor Actions List Unindent]         | Un-Indent list item          |                                                                                                                                |
-| ![Editor Actions List Indent]           | Indent list item             |                                                                                                                                |
-| ![Editor Actions List Tight]            | Single space list            | Single space all items in a list. Caret placed on one of the list items                                                        |
-| ![Editor Actions List Loose]            | Double space list            | Double space all items in a list. Caret placed on one of the list items                                                        |
-| ![Editor Actions List Bullet Items]     | Bullet list                  | Convert caret item or items in selection  to bullet list items. If all are already bullet items then convert to plain text     |
-| ![Editor Actions List Ordered Items]    | Numbered list                | Convert caret item or items in selection  to numbered list items. If all are already numbered items then convert to plain text |
-| ![Editor Actions List Task Items]       | Task list                    | Convert caret item or items in selection  to task list items. If all are already task items then convert to plain text         |
-| ![Editor Actions List Toggle Item Done] | Toggle task item done        | Toggle done status of caret item or items in selection                                                                         |
-| ![Auto Format Table]                    | Toggle auto-format table     | Toggle format table as you type mode.                                                                                          |
-| ![Editor Actions Insert Table]          | Insert table                 | Inserts a 1x3 table that you can edit to add more rows and columns.                                                            |
-| ![Editor Actions Insert Table Row]      | Insert table row             | Insert a row below the caret. Also done by <kbd>ENTER</kbd>                                                                    |
-| ![Editor Actions Insert Table Column]   | Insert table column          | Insert a column left of the column with caret.                                                                                 |
-| ![Delete Table Row]                     | Delete table row             | Delete the row with the caret. Also done by <kbd>ENTER</kbd>                                                                   |
-| ![Delete Table Column]                  | Delete table column          | Delete the column with the column with caret.                                                                                  |
-| ![Editor Actions Reformat Element]      | Reformat current element     | Wrap paragraph, format table or update table of contents element                                                               |
-| ![Editor Actions Reformat Document]     | Reformat current document    | Apply code style to current document                                                                                           |
-| ![Editor Actions Copy Jira]             | Copy JIRA formatted text     | Copy current selection or document as JIRA formatted text                                                                      |
-| ![Editor Actions Copy You Track]        | Copy YouTrack formatted text | Copy current selection or document as YouTrack formatted text                                                                  |
-| ![Editor Actions Export Html]           | Export Rendered Html         | Export rendered HTML as per rendering profile                                                                                  |
+| Button                                  | Action                       | Notes                                                                                                                                                      |
+|-----------------------------------------|------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![Editor Actions Wrap On Typing]        | Toggle wrap on typing        |                                                                                                                                                            |
+| ![Editor Actions Bold]                  | Toggle bold text             |                                                                                                                                                            |
+| ![Editor Actions Italic]                | Toggle italic text           |                                                                                                                                                            |
+| ![Editor Actions Strikethrough]         | Toggle strike through text   |                                                                                                                                                            |
+| ![Editor Actions Code Span]             | Toggle code span             |                                                                                                                                                            |
+| ![Icons Editor Actions Link]            | Insert explicit link         |                                                                                                                                                            |
+| ![Editor Actions Quote Remove]          | Decrease quote level         |                                                                                                                                                            |
+| ![Editor Actions Quote Add]             | Increase quote level         |                                                                                                                                                            |
+| ![Editor Actions Header Level Up]       | Increase header level        |                                                                                                                                                            |
+| ![Editor Actions Header Level Down]     | Decrease header level        |                                                                                                                                                            |
+| ![Editor Actions Header Toggle Type]    | Toggle header type           |                                                                                                                                                            |
+| ![Editor Actions List Unindent]         | Un-Indent list item          |                                                                                                                                                            |
+| ![Editor Actions List Indent]           | Indent list item             |                                                                                                                                                            |
+| ![Editor Actions List Tight]            | Single space list            | Single space all items in a list. Caret placed on one of the list items                                                                                    |
+| ![Editor Actions List Loose]            | Double space list            | Double space all items in a list. Caret placed on one of the list items                                                                                    |
+| ![Editor Actions List Bullet Items]     | Bullet list                  | Convert caret item or items in selection  to bullet list items. If all are already bullet items then convert to plain text                                 |
+| ![Editor Actions List Ordered Items]    | Numbered list                | Convert caret item or items in selection  to numbered list items. If all are already numbered items then convert to plain text                             |
+| ![Editor Actions List Task Items]       | Task list                    | Convert caret item or items in selection  to task list items. If all are already task items then convert to plain text                                     |
+| ![Editor Actions List Toggle Item Done] | Toggle task item done        | Toggle done status of caret item or items in selection                                                                                                     |
+| ![Auto Format Table]                    | Toggle auto-format table     | Toggle format table as you type mode.                                                                                                                      |
+| ![Editor Actions Insert Table]          | Insert table                 | Inserts a 1x3 table that you can edit to add more rows and columns.                                                                                        |
+| ![Editor Actions Insert Table Row]      | Insert table row             | Insert a row below the caret. Also done by <kbd>ENTER</kbd>                                                                                                |
+| ![Editor Actions Insert Table Column]   | Insert table column          | Insert a column left of the column with caret.                                                                                                             |
+| ![Delete Table Row]                     | Delete table row             | Delete the row with the caret. Also done by <kbd>ENTER</kbd>                                                                                               |
+| ![Delete Table Column]                  | Delete table column          | Delete the column with the column with caret.                                                                                                              |
+| ![Editor Actions Reformat Element]      | Reformat current element     | Wrap paragraph, format table or update table of contents element                                                                                           |
+| ![Editor Actions Reformat Document]     | Reformat current document    | Apply code style to current document                                                                                                                       |
+| ![Editor Actions Copy Jira]             | Copy JIRA formatted text     | Copy current selection or document as JIRA formatted text                                                                                                  |
+| ![Editor Actions Copy You Track]        | Copy YouTrack formatted text | Copy current selection or document as YouTrack formatted text                                                                                              |
+| ![Editor Actions Copy HTML mime]        | Copy HTML formatted text     | Copy current selection or document as HTML formatted text that can be pasted into applications that support the format. i.e. e-mail, word processing, etc. |
+| ![Editor Actions Export Html]           | Export Rendered Html         | Export rendered HTML as per rendering profile                                                                                                              |
 
 ## Live Templates
 
 | Element            | Abbreviation    | Expansion                                                      |
 |--------------------|-----------------|----------------------------------------------------------------|
 | Abbreviation       | `.abbreviation` | `*[]: `                                                        |
-| Code fence         | `.codefence`    | \`\`\` ... \`\`\`                                              |
+| Fenced Code        | `.codefence`    | \`\`\` ... \`\`\`                                              |
 | Collapsed Markdown | `.collapse`     | `&nbsp;<details><summary>...<summary>...`<br>`&nbsp;<details>` |
 | Emoji              | `.emoji`        | `::`                                                           |
 | Explicit link      | `.link`         | `[]()`                                                         |
@@ -107,7 +111,29 @@ this section.
 
 &nbsp;</details>
 
-## As You Type Enhancements 
+## Surround Live Templates
+
+| Element                   | Abbreviation | Expansion                                                   |
+|---------------------------|--------------|-------------------------------------------------------------|
+| Fenced Code               | `MM`         | Surround selection with Markdown Fenced Code                |
+| Collapsed Markdown        | `CM`         | Surround selection with Markdown Collapsible section        |
+| Formatter off/on comments | `EM`         | Surround selection with Markdown @formatter off/on comments |
+
+## Actions and Keymap
+
+All actions defined by the Markdown Navigator plugin can be used to create custom key mapping
+under Keymap > Plug-ins > Markdown Navigator under Preferences (OS X)/settings (Win/UX).
+
+This includes all toolbar button actions and view toggling actions, which lets you customize
+your shortcuts to your most frequently used actions.
+
+### Table Navigation
+
+There are actions to navigate to next/previous cell/start/end. The Cell navigation will stop on
+Cell Start and Cell End. Actions "With Selection" will extend the selection, the others don't.
+All will stop at start/end of table row and wrap to next/previous row if it exists.
+
+## As You Type Enhancements
 
 ### Wrap on Typing
 
@@ -151,15 +177,7 @@ Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contai
 
 ![Table Add Missing](../raw/master/assets/images/TableAddMissing.gif)
 
-### Bold, Italic, Strikethrough 
-
-Automatic closing of bold, italic and strikethrough markers can be turned on in <kbd>Editor >
-Code Style > Markdown</kbd>. Enabling each option will add a closing character. If however you
-type a space after the initial character then the added closing one will be removed.
-
-![Assets Smart Edit](../raw/master/assets/images/SmartEdit.gif)
-
-### Copy/Paste 
+### Copy/Paste
 
 When pasting markdown text copied from a markdown file link and footnote references will
 automatically paste the references at the end of the file so that these references resolve in
@@ -168,6 +186,33 @@ the destination file.
 Links and link references will also be adjusted to reflect the change in the source reference
 file. The destination link address format will be changed to absolute URL format if the
 destination file link cannot be resolved in the original link format.
+
+### Copy Markdown to HTML formatted text
+
+`Copy Markdown to HTML formatted text` will copy the current selection or document if there is
+no selection, to the clipboard as HTML formatted mime content which can be pasted into any
+application that supports HTML formatted content such as e-mail or word processing application.
+
+This action is available in the toolbar and in the main menu under `Tools` > `Markdown
+Navigator` > `Copy Markdown`
+
+Rendering profile for this action can be customized by creating a Profile named
+`COPY_HTML_MIME`, `Preview` settings are not used. `Parser`, `Stylesheet` and `HTML Generation`
+will allow customization of what HTML formatted text is copied.
+
+Note that the HTML stylesheet is not a standard CSS format file since the HTML element styles
+are set via the `style` attribute for each element. The style sheet is a simplified format with
+each line containing the selector and all the styles for the element. When rendering markdown to
+HTML, this stylesheet is parsed and the styles contained for each selector are applied to the
+matching elements.
+
+Use [html_mime_default.css] as a starting template. All style settings must be contained in a
+single matching one line entry since they are set in each element and there is no stylesheet.
+The "css" text is parsed with a simple parser, one line comments stripped out and each line's
+style attributed to element selector, with style to be added to the element's style attribute.
+The "parent" selector is based on Markdown AST hierarchy and not actual HTML, so any HTML tags
+surrounding Markdown elements will have no effect. The classes are hardcoded into the attribute
+provider such as: `tr.odd`, `tr.even` and `li.loose` based on Markdown AST.
 
 ### Table Of Contents
 
@@ -194,7 +239,7 @@ After an update the table of contents element will look like the following:
 **Markdown version:**
 
 ```markdown
-[TOC levels=1-3]: #### "Contents"  
+[TOC levels=1-3]: #### "Contents"
 
 #### Contents
 - [Heading **some bold** 1](#heading-some-bold-1)
@@ -208,18 +253,18 @@ After an update the table of contents element will look like the following:
 #### Contents
 
 - [Heading **some bold** 1](#heading-some-bold-1)
-    - [Heading 1.1 _some italic_](#heading-11-some-italic)
-        - [Heading 1.1.1](#heading-111)
-        - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
+  - [Heading 1.1 _some italic_](#heading-11-some-italic)
+    - [Heading 1.1.1](#heading-111)
+    - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
 - [Heading 2](#heading-2)
-    - [Heading 2.0.1](#heading-201)
+  - [Heading 2.0.1](#heading-201)
 
 * * *
 
 **HTML version:**
 
 ```markdown
-[TOC levels=1-3]: #### "Contents"  
+[TOC levels=1-3]: #### "Contents"
 
 <div><h4>Contents</h4>
   <ul>
@@ -255,7 +300,6 @@ After an update the table of contents element will look like the following:
     </ul></li>
   </ul>
 </div>
-
 
 [Auto Format Table]: ../raw/master/resources/icons/editor_actions/AutoFormat_table%402x.png
 [Cycle Editor Preview]: ../raw/master/resources/icons/layout/Cycle_editor_preview%402x.png
@@ -264,6 +308,7 @@ After an update the table of contents element will look like the following:
 [Delete Table Row]: ../raw/master/resources/icons/editor_actions/Delete_table_row%402x.png
 [Editor Actions Bold]: ../raw/master/resources/icons/editor_actions/Bold%402x.png
 [Editor Actions Code Span]: ../raw/master/resources/icons/editor_actions/Code_span%402x.png
+[Editor Actions Copy HTML mime]: ../raw/master/resources/icons/editor_actions/Copy_html_mime%402x.png
 [Editor Actions Copy Jira]: ../raw/master/resources/icons/editor_actions/Copy_jira%402x.png
 [Editor Actions Copy You Track]: ../raw/master/resources/icons/editor_actions/Copy_you_track%402x.png
 [Editor Actions Export Html]: ../raw/master/resources/icons/editor_actions/Export_html%402x.png
@@ -297,4 +342,5 @@ After an update the table of contents element will look like the following:
 [Preview Only]: ../raw/master/resources/icons/layout/Preview_only%402x.png
 [Print preview]: ../raw/master/resources/icons/layout/Print_preview%402x.png
 [Toggle Editor Preview]: ../raw/master/resources/icons/layout/Toggle_editor_preview%402x.png
+[html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 
