@@ -29,7 +29,7 @@
 - `Use character font width` option when selected will use character's font width in wrapping
   and table column alignment. Otherwise, all characters are assumed to be fixed width.
 
-- `Continuation Lines` specifies the indentation to use on continuation lines.  
+- `Continuation Lines` specifies the indentation to use on continuation lines.
   ![Screen Shot Style Continuation Lines](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ContinuationLines.png)
   - `Align left text edge` will indent continuation lines so that they align with the text of
     the first line.
@@ -42,14 +42,14 @@
 
 - `Keep blank lines` maximum blank lines to keep in the document
 
-- `Wrap on typing`  
+- `Wrap on typing`
   ![Screen Shot Code Style Wrap On Typing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_WrapOptions.png)
   - `Default` use the IDE setting for wrap on typing
   - `No Wrap` do not wrap on typing
   - `Wrap` wrap on typing and BACKSPACE
   - `Disabled if soft wrapped` checked
 
-- `Trailing Spaces`:  
+- `Trailing Spaces`:
   ![Screen Shot Style Trailing Spaces](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TrailingSpaces.png)
   - `Keep all trailing spaces`: leave all as is
   - `Keep line break spaces`: keep line break spaces, delete the rest
@@ -70,7 +70,7 @@
 - `Keep Hard Breaks` when selected Markdown hard breaks, which are two or more spaces before an
   end of line will be preserved. Otherwise, they will be ignored and removed from the document.
 
-- `When soft wrap is enabled`  
+- `When soft wrap is enabled`
   ![Screen Shot Style Softwrap Margin](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_SoftwrapMargin.png)
   - `Disable`: wrapping is disabled when soft wrap mode is on
   - `Keep enabled`: wrapping is enabled when soft wrap mode is on
@@ -78,7 +78,7 @@
     set to infinity, effectively combining all element text on a single line.
 
 - `Keep at start of line` selects when image and link elements should be placed at the start of
-  line when wrapping text.  
+  line when wrapping text.
   ![Screen Shot Style Jekyll Templates](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_JekyllTemplates.png)
   - `None` let these elements wrap normally
   - `Jekyll templates` keep element at start of line when the file has Jekyll front matter
@@ -92,7 +92,7 @@
 Select how you want to arrange elements whose placement in the document does not affect the
 final rendering of HTML: abbreviations, footnotes and references. In all cases the ordering of
 the elements of the same type, relative to each other is preserved if sort option is `Not
-Sorted`.  
+Sorted`.
 ![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Placement.png)
 
 - `No Change` leave the elements where they are
@@ -114,14 +114,14 @@ Sorted`.
 
 ### Atx Headers
 
-- `Space after marker`  
+- `Space after marker`
   ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
   - `No Change` leave as is
   - `Add` add space after `#`
   - `Remove` remove space after `#`. To allow headers without the space after the `#` you need
     to have the `Atx Header Space` parser option disabled
 
-- `Trailing Markers`  
+- `Trailing Markers`
   ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AtxTrailingMarkers.png)
   - `No Change` leave as is
   - `Add` always add matching trailing `#` at end of header text
@@ -146,7 +146,7 @@ Sorted`.
 
 ![Screen Shot Style Block Quotes](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BlockQuotes.png)
 
-- `First Line Markers` selects the format to use for first line markers  
+- `First Line Markers` selects the format to use for first line markers
   ![Screen Shot Style Bq First Line Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BQFirstLineMarkers.png)
   - `No Change` leave as is
   - `Compact` for nested block quotes eliminate space after `>` where possible: e.g. `>>>block
@@ -156,7 +156,7 @@ Sorted`.
   - `Spaced` always place a space after every `>`. e.g. `> > > block quoted text`
 
 - `Continuation Line Markers` selects the format to use for continuation lines of the block
-  quoted text  
+  quoted text
   ![Screen Shot Style BQ Cont Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BQContMarkers.png)
   - `Add As First` use same option as the first line markers
   - `Compact` for nested block quotes eliminate space after `>` where possible: e.g. `>>>block
@@ -171,7 +171,7 @@ Sorted`.
 ![Screen Shot Style Definitions](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Definitions.png)
 
 Markdown Navigator recognizes both `:` and `~` as a definition prefix. You can change the format
-in the document by selecting the desired prefix  
+in the document by selecting the desired prefix
 ![master assets faq codestyle screen shot style definition markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DefinitionMarkers.png)
 
 - `Any` leave as is
@@ -181,6 +181,10 @@ in the document by selecting the desired prefix
 ## List Item Options
 
 ![Screen Shot Style List Items](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListItems.png)
+
+- `Add blank line before if not preceded by list item` when selected formatting the document
+  will insert a blank line before the first list item of a list. This is recommended if you want
+  to have maximum compatibility with diverse markdown parsers.
 
 - `Align first line text` when selected the item text block will have its left edge of text
   aligned with the starting position of the text for the item, regardless of the `Continuation
@@ -196,7 +200,7 @@ in the document by selecting the desired prefix
 - `Right align numeric items` when selected ordered list items will be right aligned withing the
   parent list. :warning: GitHub will not interpret lists correctly when this option is selected.
 
-- `List spacing` how to format lists  
+- `List spacing` how to format lists
   ![Screen Shot Style List Spacing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListSpacing.png)
   - `No Change` controlled by blank lines between items
   - `Loose if has loose item` make all items loose if a list has one loosely spaced item
@@ -204,7 +208,7 @@ in the document by selecting the desired prefix
   - `Loose` always loose
   - `Tight` always tight
 
-- `Bullet list marker` marker to use for the bullet lists  
+- `Bullet list marker` marker to use for the bullet lists
   ![Screen Shot Style List Bullet](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListBullet.png)
   - `No Change` leave markers unchanged
   - `-` change all to dashes
@@ -213,10 +217,10 @@ in the document by selecting the desired prefix
 
 - `New bullet item marker` item marker used by actions to create list items.
 
-- `Task List Item Case` specifies the case to use for the closed task items:  
+- `Task List Item Case` specifies the case to use for the closed task items:
   ![Screen Shot Style Task Item Case](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TaskItemCase.png)
 
-- `Task List Item Placement` specifies how task items are to be ordered on document format:  
+- `Task List Item Placement` specifies how task items are to be ordered on document format:
   ![Screen Shot Style List Task Item Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListTaskItemPlacement.png)
   - `No Change`: leave all list item ordering as is
   - `Incomplete first`: put incomplete task items first in the list, followed by the rest
@@ -244,7 +248,7 @@ in the document by selecting the desired prefix
 ![Screen Shot Style Verbatim](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Verbatim.png)
 
 - Code Fence Marker options allow you to select what characters to use for the markers and the
-  minimum number of these characters.  
+  minimum number of these characters.
   ![Codestyle Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png)
 
 - Code Fence `Space before language info` when selected will add a space between the opening
@@ -281,7 +285,7 @@ in the document by selecting the desired prefix
 
 - `List Type` link type for the table of contents: **bullet** or numbered
 
-- `List Structure` how to display the structure of the headings  
+- `List Structure` how to display the structure of the headings
   ![Screen Shot Style TOC List Structure](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TOC_ListStructure.png)
   - `Hierarchy`: hierarchy of headings
   - `Flat`: flat list in order of appearance in the document
@@ -317,7 +321,7 @@ all markdown parsers.
 
 - `Space around |` when selected will put spaces around column separator and lead/trailing `|`
 
-- `Left Align Marker`, option on how to treat the optional left alignment marker  
+- `Left Align Marker`, option on how to treat the optional left alignment marker
   ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
   - `No Change` leave as is
   - `Add` add if it is missing and the column is left aligned
