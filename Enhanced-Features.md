@@ -77,6 +77,7 @@ Actions available but not in the toolbar. Can be mapped to shortcuts.
 | ![Editor Actions Copy You Track]        | Copy YouTrack formatted text   | Copy current selection or document as YouTrack formatted text                                                                                              |
 | ![Editor Actions Copy HTML mime]        | Copy HTML formatted text       | Copy current selection or document as HTML formatted text that can be pasted into applications that support the format. i.e. e-mail, word processing, etc. |
 | ![Editor Actions Export Html]           | Export Rendered Html           | Export rendered HTML as per rendering profile                                                                                                              |
+| ![Editor Actions Export PDF]            | Export Markdown as PDF         | Export Markdown as PDF rendered HTML formatted text                                                                                                        |
 
 ## Live Templates
 
@@ -336,6 +337,7 @@ After an update the table of contents element will look like the following:
 [Editor Actions Copy Jira]: ../raw/master/resources/icons/editor_actions/Copy_jira.png
 [Editor Actions Copy You Track]: ../raw/master/resources/icons/editor_actions/Copy_you_track.png
 [Editor Actions Export Html]: ../raw/master/resources/icons/editor_actions/Export_html.png
+[Editor Actions Export PDF]: ../raw/master/resources/icons/editor_actions/Export_pdf.png
 [Editor Actions Header Level Down]: ../raw/master/resources/icons/editor_actions/Header_level_down.png
 [Editor Actions Header Level Up]: ../raw/master/resources/icons/editor_actions/Header_level_up.png
 [Editor Actions Header Toggle Type]: ../raw/master/resources/icons/editor_actions/Header_toggle_type.png
