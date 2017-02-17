@@ -12,6 +12,7 @@
     - [Auto-format table](#auto-format-table)
     - [Copy/Paste](#copypaste)
     - [Copy Markdown to HTML formatted text](#copy-markdown-to-html-formatted-text)
+    - [Export Markdown to PDF](#export-markdown-to-pdf)
     - [Table Of Contents](#table-of-contents)
 
 
@@ -236,6 +237,25 @@ The "parent" selector is based on Markdown AST hierarchy and not actual HTML, so
 surrounding Markdown elements will have no effect. The classes are hardcoded into the attribute
 provider such as: `tr.odd`, `tr.even` and `li.loose` based on Markdown AST.
 
+### Export Markdown to PDF
+
+`Export Rendered Markdown to PDF` will export the current document to PDF using the configured
+rendering profile.
+
+This action is available in the toolbar and in the main menu under `Tools` > `Markdown
+Navigator` > `Export Markdown`
+
+By default this action will use `COPY_HTML_MIME` rendering profile, if available. The rendering
+profile for this action can be customized by creating a Profile named `COPY_HTML_MIME`,
+`Preview` settings are not used. `Parser`, `Stylesheet` and `HTML Generation` will allow
+customization of what HTML is used for exporting to PDF. For details see:
+[[Copy Markdown to HTML formatted text|#copy-markdown-to-html-formatted-text]]
+
+Alternately, you can create a rendering profile and select it as the default for PDF Export in
+Languages & Frameworks > Markdown > Rendering. If customizing the PDF rendering profile you will
+need to take into consideration [Open HTML To PDF] limitations in parsing the resulting CSS
+attributes. [[Custom Rendering Profiles]]
+
 ### Table Of Contents
 
 Table of contents for your document can be generated for standard markdown parsers that do not
@@ -370,3 +390,6 @@ After an update the table of contents element will look like the following:
 [Toggle Editor Preview]: ../raw/master/resources/icons/layout/Toggle_editor_preview.png
 [html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 
+
+
+[Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf

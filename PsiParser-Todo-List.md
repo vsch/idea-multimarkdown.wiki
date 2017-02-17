@@ -90,10 +90,10 @@
 - [x] code completion of tables (insert table of x columns by y rows with blank header and body
       columns)
 - [x] code formatting
-      - [ ] format fix indentations (to multiples of 4 or align with parent where possible)
+      - [x] format fix indentations (to multiples of 4 or align with parent where possible)
       - [x] format tables to expand/contract all columns to reflect the column sizes and
             alignment
       - [x] renumber ordered list items to reflect position
       - [x] group/move references to top/bottom of file
-- [ ] code refactoring
-      - [ ] convert HTML table to/from Markdown table
+- [x] code refactoring
+      - [x] convert HTML table to/from Markdown table

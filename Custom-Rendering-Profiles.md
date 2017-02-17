@@ -1,0 +1,48 @@
+Custom Rendering profiles allow you to assign rendering options to IDE scopes to control
+rendering parameters and options on a per file basis.
+
+You can also select a custom profile to be used as the default profile for the project and for
+rendering markdown for PDF export.
+
+![Screenshot Rendering Profiles](../raw/master/assets/images/faq/Screenshot_Rendering.png)
+
+![Screenshot Rendering Profiles](../raw/master/assets/images/faq/Screenshot_RenderingProfiles.png)
+
+Each panel of the custom profile has a "Override Project Settings" check box, if not selected
+will ignore the custom profile's configuration for this page and use the project's default
+profile configuration.
+
+### Copy Markdown to HTML formatted Text Profile
+
+A custom profile named `COPY_HTML_MIME`, if present, will be used for rendering HTML for `Copy
+Markdown to HTML formatted text` action. If none is defined then internal defaults will be used.
+
+The following constraints apply to this special profile:
+* `Preview` settings are not used.
+* `Parser`, `Stylesheet` and `HTML Generation` will allow customization of what HTML formatted
+  text is copied.
+* Note that the HTML stylesheet is not a standard CSS format file since the HTML element styles
+  are set via the `style` attribute for each element. The style sheet is a simplified format
+  with each line containing the selector and all the styles for the element. When rendering
+  markdown to HTML, this stylesheet is parsed and the styles contained for each selector are
+  applied to the matching elements.
+
+  Use [html_mime_default.css] as a starting template. All style settings must be contained in a
+  single matching one line entry since they are set in each element and there is no stylesheet.
+  The "css" text is parsed with a simple parser, one line comments stripped out and each line's
+  style attributed to element selector, with style to be added to the element's style attribute.
+  The "parent" selector is based on Markdown AST hierarchy and not actual HTML, so any HTML tags
+  surrounding Markdown elements will have no effect. The classes are hardcoded into the
+  attribute provider such as: `tr.odd`, `tr.even` and `li.loose` based on Markdown AST.
+
+### Export Rendered Markdown to PDF Profile
+
+By default `Export to PDF` action will use the `COPY_HTML_MIME` profile unless a "PDF export
+profile" is defined.
+
+If using a custom rendering profile for PDF export you will need to take into consideration
+[Open HTML To PDF] limitations in parsing the resulting CSS attributes.
+
+[html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
+[Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf
+
