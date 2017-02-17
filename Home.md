@@ -61,6 +61,13 @@ destination.
 
 ![Screenshot Html](raw/master/assets/images/faq/Screenshot_Html.png)
 
+![Screenshot Html Export](raw/master/assets/images/faq/Screenshot_HtmlExport.png)
+
+![Screenshot Link Map Settings](raw/master/assets/images/faq/Screenshot_LinkMap_Settings.png)
+
+![Screenshot Rendering](raw/master/assets/images/faq/Screenshot_Rendering.png)
+
+![Screenshot Rendering Profiles](raw/master/assets/images/faq/Screenshot_RenderingProfiles.png)
 
 [Android Studio]: http://developer.android.com/sdk/installing/studio.html
 [AppCode]: http://www.jetbrains.com/objc
