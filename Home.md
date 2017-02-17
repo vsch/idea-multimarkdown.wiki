@@ -29,6 +29,7 @@ destination.
 [[Adding a Table of Contents]]  
 [[Adding GitHub Wiki to IntelliJ Project]]  
 [[Customizing HTML Preview]]  
+[[Custom Rendering Profiles]]  
 [[HTML Export]]  
 [[Modifying Link Processing]]  
 [[Changing Boot JDK]]  

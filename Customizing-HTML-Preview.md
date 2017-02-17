@@ -4,6 +4,9 @@ where. No validation is done on the custom CSS or HTML you add so you will have 
 customizations. That can be made easier by including the FireBug Lite script in JavaFx preview.
 The latter is only compatible with JavaFx WebView.
 
+You can also create different rendering profiles and assign them based on scopes, allowing you
+to control rendering profiles on a per file basis. [[Custom Rendering Profiles]] 
+
 Stylesheet customization settings are found in Preferences on OS X and File/Settings on Windows
 and Linux, <kbd>Languages & Frameworks > Markdown > Stylesheet</kbd>
 
