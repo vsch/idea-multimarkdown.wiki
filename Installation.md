@@ -50,7 +50,7 @@ product numbers featuring year 2016 do not need additional steps to enable JavaF
 :exclamation: If you installed the plugin but are experiencing problems getting the JavaFX
 preview working please see the [JavaFX WebView HTML Preview Not Working] guide.
 
-### Configuring the Plugins
+### Configuring the Plugin
 
 Being a feature rich plugin, Markdown Navigator has many configuration options to customize its
 behavior for your use. You can find the various configuration options by category and related
