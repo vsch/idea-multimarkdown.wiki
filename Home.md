@@ -84,4 +84,3 @@ destination.
 [flexmark-java]: https://github.com/vsch/flexmark-java
 [pegdown]: http://pegdown.org
 [sirthias]: https://github.com/sirthias
-
