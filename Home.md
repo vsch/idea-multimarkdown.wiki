@@ -34,7 +34,6 @@ destination.
 [[Modifying Link Processing]]  
 [[Changing Boot JDK]]  
 [[Frequently Asked Questions]]  
-[[Settings Affected by Plugin Name Change]]
 
 #### Troubleshooting Common Problems
 
