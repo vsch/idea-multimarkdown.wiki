@@ -1,7 +1,7 @@
 ### Requirements
 
-The plugin will work on a JetBrains product with minimum build of 141.1532, which is IDEA
-14.1.4.
+The plugin will work on a JetBrains product with minimum build of 143.2370, which is IDEA
+15.0.6.
 
 :warning: **Markdown plugins conflict with each other**. If you have more than one markdown
 plugin installed then you need to make sure that **only one is enabled at a time**. The only
