@@ -211,6 +211,10 @@ Links and link references will also be adjusted to reflect the change in the sou
 file. The destination link address format will be changed to absolute URL format if the
 destination file link cannot be resolved in the original link format.
 
+Optionally, pasting an image or file into a markdown document will automatically convert it to a
+link. For images the link format can be `Base64 Encoded` that will insert a base64 encoded
+embedded image.
+
 ### Copy Markdown to HTML formatted text
 
 `Copy Markdown to HTML formatted text` will copy the current selection or document if there is
