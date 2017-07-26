@@ -17,6 +17,11 @@ profile configuration.
 A custom profile named `COPY_HTML_MIME`, if present, will be used for rendering HTML for `Copy
 Markdown to HTML formatted text` action. If none is defined then internal defaults will be used.
 
+Setting the `Embed Images` option in `HTML Generation` settings will embed images into the
+copied HTML text. The `Embed Remote Images` option can be left unselected so that only local
+files which will most likely not be resolved when the HTML is pasted, will be embedded into the
+HTML.
+
 The following constraints apply to this special profile:
 * `Preview` settings are not used.
 * `Parser`, `Stylesheet` and `HTML Generation` will allow customization of what HTML formatted
@@ -37,8 +42,13 @@ The following constraints apply to this special profile:
 
 ### Export Rendered Markdown to PDF Profile
 
-By default `Export to PDF` action will use the `COPY_HTML_MIME` profile unless a "PDF export
-profile" is defined.
+By default `Export to PDF` action will use the `COPY_HTML_MIME` profile unless a `PDF export
+profile` is defined.
+
+Setting the `Embed Images` option in `HTML Generation` settings will embed images into the HTML
+text used for exporting the PDF. The `Embed Remote Images` option can be left unselected so that
+only local files which will most likely not be resolved when the HTML is converted, will be
+embedded into the HTML.
 
 If using a custom rendering profile for PDF export you will need to take into consideration
 [Open HTML To PDF] limitations in parsing the resulting CSS attributes.
