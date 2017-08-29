@@ -26,6 +26,10 @@ The following constraints apply to this special profile:
 * `Preview` settings are not used.
 * `Parser`, `Stylesheet` and `HTML Generation` will allow customization of what HTML formatted
   text is copied.
+* Setting the `Embed Images` option in `HTML Generation` tab will convert all image links to
+  embedded data. This will make the HTML self-contained. You can exclude image links with URLs
+  starting with `http://` and `https://` from being embedded by leaving the `Embed Remote
+  Images` option not selected.
 * Note that the HTML stylesheet is not a standard CSS format file since the HTML element styles
   are set via the `style` attribute for each element. The style sheet is a simplified format
   with each line containing the selector and all the styles for the element. When rendering
