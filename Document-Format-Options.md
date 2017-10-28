@@ -48,6 +48,10 @@
   * `No Wrap` do not wrap on typing
   * `Wrap` wrap on typing and BACKSPACE
   * `Disabled if soft wrapped` checked
+                                        
+* `Indents and Spaces`  
+  * `Indent size` sets the number of columns between tab stops. Effectively, number of spaces
+    inserted when the tab key is pressed.
 
 * `Trailing Spaces`:  
   ![Screen Shot Style Trailing Spaces](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TrailingSpaces.png)
