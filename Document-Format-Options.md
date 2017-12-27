@@ -42,14 +42,14 @@
 
 * `Keep blank lines` maximum blank lines to keep in the document
 
-* `Wrap on typing`   
+* `Wrap on typing`  
   ![Screen Shot Code Style Wrap On Typing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_WrapOptions.png)
   * `Default` use the IDE setting for wrap on typing
   * `No Wrap` do not wrap on typing
   * `Wrap` wrap on typing and BACKSPACE
   * `Disabled if soft wrapped` checked
-                                        
-* `Indents and Spaces`  
+
+* `Indents and Spaces`
   * `Indent size` sets the number of columns between tab stops. Effectively, number of spaces
     inserted when the tab key is pressed.
 
@@ -347,5 +347,5 @@ all markdown parsers.
     BACKSPACE operation will delete the column
 
   :exclamation: Deleting a row has priority over deleting a column. If in a single BACKSPACE
-  operation both the row and column are empty or become empty then the Row will be deleted.
+  operation both the row and column are empty or become empty then the **row** will be deleted.
 

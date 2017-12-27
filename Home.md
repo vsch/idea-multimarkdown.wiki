@@ -26,6 +26,7 @@ destination.
 
 [[Installation]]  
 [[Document Format Options]]  
+[[Parser Extensions]]  
 [[Adding a Table of Contents]]  
 [[Adding GitHub Wiki to IntelliJ Project]]  
 [[Customizing HTML Preview]]  
@@ -33,7 +34,7 @@ destination.
 [[HTML Export]]  
 [[Modifying Link Processing]]  
 [[Changing Boot JDK]]  
-[[Frequently Asked Questions]]  
+[[Frequently Asked Questions]]
 
 #### Troubleshooting Common Problems
 
