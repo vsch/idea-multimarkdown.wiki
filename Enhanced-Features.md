@@ -299,12 +299,12 @@ After an update the table of contents element will look like the following:
 
 #### Contents
 
-- [Heading **some bold** 1](#heading-some-bold-1)
-  - [Heading 1.1 _some italic_](#heading-11-some-italic)
-    - [Heading 1.1.1](#heading-111)
-    - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
-- [Heading 2](#heading-2)
-  - [Heading 2.0.1](#heading-201)
+* [Heading **some bold** 1](#heading-some-bold-1)
+  * [Heading 1.1 _some italic_](#heading-11-some-italic)
+    * [Heading 1.1.1](#heading-111)
+    * [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
+* [Heading 2](#heading-2)
+  * [Heading 2.0.1](#heading-201)
 
 * * *
 
@@ -354,9 +354,6 @@ After an update the table of contents element will look like the following:
 [Delete Table Column]: ../raw/master/resources/icons/editor_actions/Delete_table_column.png
 [Delete Table Row]: ../raw/master/resources/icons/editor_actions/Delete_table_row.png
 [Editor Actions Bold]: ../raw/master/resources/icons/editor_actions/Bold.png
-[Editor Actions Underline]: ../raw/master/resources/icons/editor_actions/Underline.png
-[Editor Actions Subscript]: ../raw/master/resources/icons/editor_actions/Subscript.png
-[Editor Actions Superscript]: ../raw/master/resources/icons/editor_actions/Superscript.png
 [Editor Actions Code Span]: ../raw/master/resources/icons/editor_actions/Code_span.png
 [Editor Actions Copy HTML mime]: ../raw/master/resources/icons/editor_actions/Copy_html_mime.png
 [Editor Actions Copy Jira]: ../raw/master/resources/icons/editor_actions/Copy_jira.png
@@ -384,18 +381,19 @@ After an update the table of contents element will look like the following:
 [Editor Actions Reformat Document]: ../raw/master/resources/icons/editor_actions/Reformat_document.png
 [Editor Actions Reformat Element]: ../raw/master/resources/icons/editor_actions/Reformat_element.png
 [Editor Actions Strikethrough]: ../raw/master/resources/icons/editor_actions/Strike_through.png
+[Editor Actions Subscript]: ../raw/master/resources/icons/editor_actions/Subscript.png
+[Editor Actions Superscript]: ../raw/master/resources/icons/editor_actions/Superscript.png
+[Editor Actions Underline]: ../raw/master/resources/icons/editor_actions/Underline.png
 [Editor Actions Wrap On Typing]: ../raw/master/resources/icons/editor_actions/Wrap_on_typing.png
-[Editor Preview]: ../raw/master/resources/icons/layout/Editor_preview.png
 [Editor only]: ../raw/master/resources/icons/layout/Editor_only.png
+[Editor Preview]: ../raw/master/resources/icons/layout/Editor_preview.png
 [Html Modified]: ../raw/master/resources/icons/layout/Html_modified.png
 [Html Preview]: ../raw/master/resources/icons/layout/Html_preview.png
 [Html Unmodified]: ../raw/master/resources/icons/layout/Html_unmodified.png
+[html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 [Icons Editor Actions Link]: ../raw/master/resources/icons/editor_actions/Link.png
+[Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf
 [Preview Only]: ../raw/master/resources/icons/layout/Preview_only.png
 [Print preview]: ../raw/master/resources/icons/layout/Print_preview.png
 [Toggle Editor Preview]: ../raw/master/resources/icons/layout/Toggle_editor_preview.png
-[html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 
-
-
-[Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf

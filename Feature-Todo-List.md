@@ -35,7 +35,7 @@
     - [ ] Paragraph wrapping of elements which allow lazy continuation to margin settings, if
           `Hard Wraps` or `Simulated Hard Wraps` options are not set
     - [x] `Setext` headers to automatically match the second line length to title:
-    
+
         ```
         Header 1 Text
         ====
@@ -45,7 +45,7 @@
         ```
 
         changed to:
-    
+
         ```
         Header 1 Text
         =============
@@ -54,9 +54,9 @@
         -------------
         ```
 
-    - [x] Ordered list renumbering 
-    - [x] List item indentation to match item, sub-item and lazy continuation indentations ie: 
-    
+    - [x] Ordered list renumbering
+    - [x] List item indentation to match item, sub-item and lazy continuation indentations ie:
+
         ```
         1. List Item
         Lazy continuation line
@@ -66,7 +66,7 @@
         ```
 
         changed to:
-        
+
         ```
         1.  List Item
             Lazy continuation line
@@ -77,7 +77,7 @@
 
     - [x] table formatting to align column pipe markers `|` and to align text within columns to
           column alignment options:
-    
+
     ```
     |Column 1|Column 2|Column 3|
     |:---|:---:|------:|
@@ -86,7 +86,7 @@
     ```
 
     changed (with options for column padding and lead/trail pipes in settings) to:
-    
+
     ```
     | Column 1         |          Column 2          | Column 3 |
     |:-----------------|:--------------------------:|---------:|
@@ -100,7 +100,7 @@ These will add ability to modify source on save to generate files with markdown 
 the target parser cannot handle. The plugin will modify the source on save/reformat so that the
 file will contain source that will render equivalent results to the extension.
 
-- [ ] Removal of redundant trailing blanks to allow cleanup of trailing blanks where they are
+- [x] Removal of redundant trailing blanks to allow cleanup of trailing blanks where they are
       not significant to markdown syntax.
 
 - [x] Automatic `[TOC]` expansion for parsers that don't support the tag. This is automatically
