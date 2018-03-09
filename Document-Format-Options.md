@@ -75,7 +75,7 @@
 * `Keep Hard Breaks` when selected Markdown hard breaks, which are two or more spaces before an
   end of line will be preserved. Otherwise, they will be ignored and removed from the document.
 
-* `When soft wrap is enabled`  
+* `With soft wraps:`  
   ![Screen Shot Style Softwrap Margin](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_SoftwrapMargin.png)
   * `Disable`: wrapping is disabled when soft wrap mode is on
   * `Keep enabled`: wrapping is enabled when soft wrap mode is on
