@@ -40,7 +40,7 @@ destination.
 
 - [[Frequent Source of Problems: More than one Markdown plugin is enabled|Troubleshooting Common Problems#frequent-source-of-problems]]
 - [[Markdown Documents Have Light Background Patches|Troubleshooting Common Problems#markdown-documents-have-light-background-patches]]
-- [[JavaFX WebView HTML Preview Now Working|Troubleshooting Common Problems#javafx-webview-html-preview-not-working]]
+- [[JavaFX WebView HTML Preview Not Working|Troubleshooting Common Problems#javafx-webview-html-preview-not-working]]
 - [[GitHub Links Do Not Work|Troubleshooting Common Problems#github-links-do-not-work]]
 - [[IDE Crashes or Hangs After New Version of the Plugin Is Installed|Troubleshooting Common Problems#ide-crashes-or-hangs-after-new-version-of-the-plugin-is-installed]]
 
@@ -48,7 +48,7 @@ destination.
 
 ![Screen Shot Source Preview Large](../raw/master/assets/images/faq/ScreenShot_preview.png)
 
-![Screen Shot Jfx Webview](../raw/master/assets/images/faq/ScreenShot_jfx_webview.png)
+![Screen Shot Jfx WebView](../raw/master/assets/images/faq/ScreenShot_jfx_webview.png)
 
 ![Screen Shot Preview Html](../raw/master/assets/images/faq/ScreenShot_preview_html.png)
 
