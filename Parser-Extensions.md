@@ -57,10 +57,13 @@ Configures options for parser to modify GitHub extensions.
 Extensions facilitating use of markdown for publishing.
 
 * Abbreviations: adds abbreviation definitions of the form `[*Abbr]: Abbreviation Title Text`
+* Admonition: [Admonition Extension, Material for MkDocs] used to created block styled side
+  content in documentation. see: [[Admonition Extension]]
 * Aside: adds an aside extension which has the same syntax as block quotes except `|` is used as
-  the lead-in character.
+  the lead-in character. Admonition extension offers more options and more flexibility for side
+  content with slightly more markup text.
 * Attributes: parses HTML attributes of the form `{attr=value}`, `{attr='value'}`,
-  `{attr="value"}`, `{.class-name}` or `{#element-id}`
+  `{attr="value"}`, `{.class-name}` or `{#element-id}`. see: [[Attributes Extension]]
 * Definitions: adds definitions extension. Syntax is:
 
   ```markdown
@@ -68,60 +71,8 @@ Extensions facilitating use of markdown for publishing.
   : Definition item
   ```
 
-* Break list on two blank lines: when set a new definition list is started on two blank lines
-* Enumerated Reference: allows enumerated reference links and text. For example:
-
-  ```
-  ![Fig](http://example.com/test.png){#fig:test}  
-  [#fig:test]
-
-  ![Fig](http://example.com/test.png){#fig:test2}  
-  [#fig:test2]
-
-  | table |
-  |-------|
-  | data  |
-  [[#tbl:test] caption]
-  {#tbl:test}
-
-  See [@fig:test2]
-
-  See [@fig:test]
-
-  See [@tbl:test]
-
-
-  [@fig]: Figure [#].
-
-  [@tbl]: Table [#].
-  ```
-
-  is equivalent to the following without having to manually keep track of numbering of
-  individual elements:
-
-  ```
-  ![Fig](http://example.com/test.png){#fig:test}  
-  Figure 1.
-
-  ![Fig](http://example.com/test.png){#fig:test2}  
-  Figure 2.
-
-  | table |
-  |-------|
-  | data  |
-  [Table 1. caption]
-  {#tbl:test}
-
-  See [Figure 2.](#fig:test2)
-
-  See [Figure 1.](#fig:test)
-
-  See [Table 1.](#tbl:test)
-
-  ```
-
-  :exclamation: Note that attributes extension is needed in order for the references to be
-  properly resolved for rendering.
+  * Break list on two blank lines: when set a new definition list is started on two blank lines
+* Enumerated Reference: allows enumerated reference links and text. see: [[Enumerated References Extension]] 
 * Footnotes: footnote extension uses `[^footnote]: footnote text` to define the footnote content
   and `[^footnote]` to add a footnote reference in the text.
 * Underline: underlines or inserted text extension of the form `++underlined text++`
@@ -164,3 +115,4 @@ Additional extensions
 
 [flexmark-java]: https://github.com/vsch/flexmark-java
 
+[Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
