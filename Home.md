@@ -46,29 +46,29 @@ destination.
 
 #### Screen Shots
 
-![Screen Shot Source Preview Large](raw/master/assets/images/faq/ScreenShot_preview.png)
+![Screen Shot Source Preview Large](../raw/master/assets/images/faq/ScreenShot_preview.png)
 
-![Screen Shot Jfx Webview](raw/master/assets/images/faq/ScreenShot_jfx_webview.png)
+![Screen Shot Jfx Webview](../raw/master/assets/images/faq/ScreenShot_jfx_webview.png)
 
-![Screen Shot Preview Html](raw/master/assets/images/faq/ScreenShot_preview_html.png)
+![Screen Shot Preview Html](../raw/master/assets/images/faq/ScreenShot_preview_html.png)
 
-![Screenshot Colors and Fonts](raw/master/assets/images/faq/Screenshot_Colors_and_Fonts.png)
+![Screenshot Colors and Fonts](../raw/master/assets/images/faq/Screenshot_Colors_and_Fonts.png)
 
-![Screenshot Main Licensed](raw/master/assets/images/faq/Screenshot_Main_licensed.png)
+![Screenshot Main Licensed](../raw/master/assets/images/faq/Screenshot_Main_licensed.png)
 
-![Screenshot Parser](raw/master/assets/images/faq/Screenshot_Parser_Settings.png)
+![Screenshot Parser](../raw/master/assets/images/faq/Screenshot_Parser_Settings.png)
 
-![Screenshot Stylesheet](raw/master/assets/images/faq/Screenshot_Stylesheet.png)
+![Screenshot Stylesheet](../raw/master/assets/images/faq/Screenshot_Stylesheet.png)
 
-![Screenshot Html](raw/master/assets/images/faq/Screenshot_Html.png)
+![Screenshot Html](../raw/master/assets/images/faq/Screenshot_Html.png)
 
-![Screenshot Html Export](raw/master/assets/images/faq/Screenshot_HtmlExport.png)
+![Screenshot Html Export](../raw/master/assets/images/faq/Screenshot_HtmlExport.png)
 
-![Screenshot Link Map Settings](raw/master/assets/images/faq/Screenshot_LinkMap_Settings.png)
+![Screenshot Link Map Settings](../raw/master/assets/images/faq/Screenshot_LinkMap_Settings.png)
 
-![Screenshot Rendering](raw/master/assets/images/faq/Screenshot_Rendering.png)
+![Screenshot Rendering](../raw/master/assets/images/faq/Screenshot_Rendering.png)
 
-![Screenshot Rendering Profiles](raw/master/assets/images/faq/Screenshot_RenderingProfiles.png)
+![Screenshot Rendering Profiles](../raw/master/assets/images/faq/Screenshot_RenderingProfiles.png)
 
 [Android Studio]: http://developer.android.com/sdk/installing/studio.html
 [AppCode]: http://www.jetbrains.com/objc
