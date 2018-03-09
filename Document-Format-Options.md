@@ -95,9 +95,9 @@
 ![Screen Shot Style Arrange](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Arrange.png)
 
 Select how you want to arrange elements whose placement in the document does not affect the
-final rendering of HTML: abbreviations, footnotes and references. In all cases the ordering of
-the elements of the same type, relative to each other is preserved if sort option is `Not
-Sorted`.  
+final rendering of HTML: abbreviations, footnotes, link references and enumerated references. In
+all cases the ordering of the elements of the same type, relative to each other is preserved if
+sort option is `Not Sorted`.  
 ![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Placement.png)
 
 * `No Change` leave the elements where they are
