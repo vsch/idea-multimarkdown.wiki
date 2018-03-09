@@ -1,10 +1,11 @@
 [TOC]: #
 
 ### Table of Contents
-- [Editor > Code Style > Markdown](#editor--code-style--markdown)
+- [Editor > Code Style > Markdown](#editor-code-style-markdown)
 - [General Options](#general-options)
 - [Text Formatting](#text-formatting)
 - [Arrange Elements](#arrange-elements)
+- [Attributes](#attributes)
 - [Header Options](#header-options)
     - [Atx Headers](#atx-headers)
     - [Setext Headers](#setext-headers)
@@ -112,18 +113,41 @@ Sorted`.
 * `Sorted, unused last` used and unused elements are grouped then sorted by their id within the
   group.
 
+## Attributes
+
+![Screen Shot Style Headers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Attributes.png)
+
+* `Space inside braces`  
+  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
+  * `No Change` leave as is
+  * `Add` add spaces after `{` and before `}`
+  * `Remove` remove space after `{` and before `}`.
+
+* `Equal sign spaces`  
+  ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
+  * `No Change` leave as is
+  * `Add` add spaces around `=`
+  * `Remove`, remove spaces from around `=`
+
+* `Value quotes`  
+  ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AttributeValueQuotes.png)
+  * `No Change` leave as is
+  * `None, single, double` no quotes if value has no spaces or quotes, single quoted if has no
+    single quotes or has double quotes in it, use double quotes as last resort.
+  * `None, double, single` no quotes if value has no spaces or quotes, double quoted if has no
+    double quotes or has single quotes in it, use single quotes as last resort.
+  * `Single, double` single quoted if has no single quotes or has double quotes in it, use
+    double quotes as last resort.
+  * `Double, single` double quoted if has no double quotes or has single quotes in it, use
+    single quotes as last resort.
+  * `Single` single quoted.
+  * `Double, single` double quoted.
+
 ## Header Options
 
 ![Screen Shot Style Headers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Headers.png)
 
 ### Atx Headers
-
-* `Space after marker`  
-  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
-  * `No Change` leave as is
-  * `Add` add space after `#`
-  * `Remove` remove space after `#`. To allow headers without the space after the `#` you need
-    to have the `Atx Header Space` parser option disabled
 
 * `Trailing Markers`  
   ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AtxTrailingMarkers.png)
@@ -132,6 +156,13 @@ Sorted`.
   * `Equalize`, if trailing `#` are present then equalize their number to the header's leading
     `#`'s
   * `Remove`, always remove trailing `#`
+
+* `Space after marker`  
+  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
+  * `No Change` leave as is
+  * `Add` add space after `#`
+  * `Remove` remove space after `#`. To allow headers without the space after the `#` you need
+    to have the `Atx Header Space` parser option disabled
 
 * `on edit` if selected the `Trailing Markers` option will be applied when the header text is
   modified by typing or BACKSPACE
@@ -150,7 +181,7 @@ Sorted`.
 
 ![Screen Shot Style Block Quotes](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BlockQuotes.png)
 
-* `First Line Markers` selects the format to use for first line markers  
+* `First line:` selects the format to use for first line markers   
   ![Screen Shot Style Bq First Line Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BQFirstLineMarkers.png)
   * `No Change` leave as is
   * `Compact` for nested block quotes eliminate space after `>` where possible: e.g. `>>>block
@@ -159,7 +190,7 @@ Sorted`.
     after the last `>`: e.g. `>>> block quoted text`
   * `Spaced` always place a space after every `>`. e.g. `> > > block quoted text`
 
-* `Continuation Line Markers` selects the format to use for continuation lines of the block
+* `Continuation:` selects the format to use for continuation lines of the block
   quoted text  
   ![Screen Shot Style BQ Cont Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BQContMarkers.png)
   * `Add As First` use same option as the first line markers
@@ -174,19 +205,21 @@ Sorted`.
 
 ![Screen Shot Style Definitions](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Definitions.png)
 
-Markdown Navigator recognizes both `:` and `~` as a definition prefix. You can change the format
-in the document by selecting the desired prefix  
-![master assets faq codestyle screen shot style definition markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DefinitionMarkers.png)
+Markdown Navigator recognizes both `:` and `~` as a definition prefix. 
+
+* `Marker:` on formatting   
+  ![master assets faq codestyle screen shot style definition markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DefinitionMarkers.png)
 
 * `Any` leave as is
 * `:` change all definition prefixes to `:`
 * `~` change all definition prefixes to `~`
+* 
 
 ## List Item Options
 
 ![Screen Shot Style List Items](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListItems.png)
 
-* `Add blank line before if not preceded by list item` when selected formatting the document
+* `Add blank line before list` when selected formatting the document
   will insert a blank line before the first list item of a list. This is recommended if you want
   to have maximum compatibility with diverse markdown parsers.
 
@@ -251,7 +284,7 @@ in the document by selecting the desired prefix
 
 ![Screen Shot Style Verbatim](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Verbatim.png)
 
-* Code Fence Marker options allow you to select what characters to use for the markers and the
+* Code Fence `Marker` options allow you to select what characters to use for the markers and the
   minimum number of these characters.  
   ![Codestyle Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png)
 
@@ -271,10 +304,18 @@ in the document by selecting the desired prefix
 
 ![Screen Shot Style Tables](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TOC.png)
 
-* `On Format` on document or element re-format action behavior for TOC elements. Generated
-  content will be unchanged, **updated** or removed.
+* `On Format` on document or element re-format action behavior for TOC elements.  
+  ![ScreenShot_Style_TocOnFormat.png](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TocOnFormat.png)
 
-* `On Save` on document save: **format** or no action.
+  * `No Change`, do nothing
+  * `Update`, update generated text on format
+  * `Remove`, remove generated text on format
+
+* `On Save` action to take on document save:  
+  ![ScreenShot_Style_TocOnFormat.png](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TocOnSave.png)
+
+  * `No Action`, do nothing
+  * `Format`, apply format action
 
 * `Default Title Level` the default heading level for the table of contents title when the TOC
   title does have leading `#`'s to specify the heading level. Default **3**.
