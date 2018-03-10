@@ -3,7 +3,7 @@ To create block-styled side content. For complete documentation please see the
 MkDocs is eye-candy. If you have not taken a look at it, you are missing out on an visual
 treat.*)
 
-#### Block-Styled Side Content 
+#### Block-Styled Side Content
 
     !!! qualifier "Optional Title"
         block content 
@@ -13,7 +13,7 @@ treat.*)
     !!! qualifier ""
         block content 
 
-#### Collapsible Block-Styled Side Content: 
+#### Collapsible Block-Styled Side Content:
 
 ##### Collapsed by default
 
@@ -75,12 +75,10 @@ Qualifiers are used to select the icon and the color of the block.
 </td><td>
 
 <img src="https://github.com/vsch/idea-multimarkdown/wiki/img/AdmonitionExample.png"
-alt="AdmonitionExample.png" class="local-only" title=" **Link will only resolve locally.**"
-height="800" />
+alt="AdmonitionExample.png" class="local-only" height="1000" />
 
 </td></tr>
 </table>
-
 
 [Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
 
