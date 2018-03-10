@@ -26,8 +26,8 @@ destination.
 
 [[Installation]]  
 [[Document Format Options]]  
-[[Parser Extensions]]  
-[[Adding a Table of Contents]]  
+[[Parser Options]]  
+[[Adding Table of Contents]]  
 [[Adding GitHub Wiki to IntelliJ Project]]  
 [[Customizing HTML Preview]]  
 [[Custom Rendering Profiles]]  

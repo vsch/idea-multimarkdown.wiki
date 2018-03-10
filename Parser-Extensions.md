@@ -44,7 +44,9 @@ Configures options for parser to modify GitHub extensions.
   * `Fixed 4`: parsed using fixed 4 spaces indentation. This is an option used by pegdown,
     PhpExtras, MultiMarkdown and other fixed indentation parsers.
 * `Old GitHub loose item rules`: when set, pre-commonmark GitHub rules will be used for parsing
-  and rendering loose list items.
+  and rendering loose list items. This setting turns off automatically forcing all list items to
+  loose if a single list item is loose, or if a list items contains non-list item children. Use
+  this to override CommonMark's dogmatic rules for setting list item loose status.
 * `GitHub Table rendering`: table parsing will be done by GitHub rules. This means only one
   heading row is allowed, no column spans and number of columns in body must match number of
   columns in the heading.
@@ -84,7 +86,7 @@ Extensions facilitating use of markdown for publishing.
 * `Subscript`: sub-scripted text extension of the form `~subscript~`
 * `Superscript`: super-scripted text extension of the form `^superscript^`
 * `Table of Contents`: parse table of contents syntax of the form `[TOC]: #`. See
-  [[Adding a Table of Contents]]
+  [[Adding Table of Contents]]
   * `Generate blank line spacer`: when enabled adds a blank line after the `[TOC]: #` tag and
     the automatically generated table of contents for best markdown processor compatibility.
 

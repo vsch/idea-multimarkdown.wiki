@@ -268,7 +268,7 @@ support a table of contents element.
 
 The lines after the `[TOC]: #` tag are updated to reflect the content of the document when you
 reformat document ![Editor Actions Reformat Document] or reformat element
-![editor actions reformat element]. More details in [[Adding a Table of Contents]]
+![editor actions reformat element]. More details in [[Adding Table of Contents]]
 
 For a toc element `[TOC levels=3]: #### "Table of Contents"` and these headers in the document:
 
