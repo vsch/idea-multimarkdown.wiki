@@ -37,11 +37,8 @@ adding images to GitHub issues where you can just drag and drop them from your c
 
     ![vcs-settings-add-submodule.png](img/vcs-settings-add-submodule.png)
 
-5. Currently `GitHub syntax` check box is selected and disabled in Preferences on OS X and
-   File/Settings on Windows and Linux, <kbd>Languages & Frameworks > Markdown > Parser</kbd>.
-   GitHub's wiki links, with optional link text, have link text come before the link address in
-   wiki links, which is reversed from Creole wiki link syntax. GitHub syntax is either `[[Link
-   Text and Address]]` or `[[Link Text|Link Address]]`.
+5. `GitHub Wiki Links` check box is selected by default to match wiki link syntax of GitHub
+   Wiki.
 
 ## Maintaining wiki in the IDE
 
@@ -102,11 +99,6 @@ resolves to the `test.java` file. The link will always resolve to `test.java.md`
 Another example is relative image links from wiki pages to the main repository. These must
 always reference the raw/... not the blob/... address prefix or they will not resolve. Absolute
 addresses are not affected, neither are explicit links.
-
-From the home page relative image links resolve as if the `Home.md` file was located in the main
-repository, instead of under the wiki/ sub-directory. This means from the home page, relative
-image links must begin with wiki/. The same for explicit links, except in the case of explicit
-links they will resolve both ways, with or without the wiki/ prefix.
 
 Keep this in mind when copying text between files. Refactoring on copy/paste is not yet
 implemented. Refactoring links within a file on file move is implemented in the Enhanced
