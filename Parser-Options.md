@@ -87,8 +87,8 @@ Extensions facilitating use of markdown for publishing.
 * `Superscript`: super-scripted text extension of the form `^superscript^`
 * `Table of Contents`: parse table of contents syntax of the form `[TOC]: #`. See
   [[Adding Table of Contents]]
-  * `Generate blank line spacer`: when enabled adds a blank line after the `[TOC]: #` tag and
-    the automatically generated table of contents for best markdown processor compatibility.
+  * `Generate blank line spacer`: when enabled adds a blank line between the `[TOC]: #` tag and the
+    automatically generated table of contents for best markdown processor compatibility.
 
 ## Typographic
 
