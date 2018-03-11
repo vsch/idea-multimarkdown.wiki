@@ -33,7 +33,7 @@ To refer to the element in the document use the enumerated reference elements:
 
 For example:
 
-```
+```markdown
 ![Fig](http://example.com/test.png){#fig:test}  
 [#fig:test]
 
@@ -61,7 +61,7 @@ See [@tbl:test]
 is equivalent to the following without having to manually keep track of numbering of individual
 elements:
 
-```
+```markdown
 ![Fig](http://example.com/test.png){#fig:test}  
 Figure 1.
 
