@@ -25,7 +25,7 @@ destination.
 #### Table of Contents
 
 [[Installation]]  
-[[Document Format Options]]  
+[[Document Format Settings]]  
 [[Parser Settings]]  
 [[Adding Table of Contents|Table of Contents Extension]]  
 [[Adding GitHub Wiki to IntelliJ Project]]  
