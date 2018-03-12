@@ -11,12 +11,12 @@ the HTML export configuration the files are not automatically exported until the
 and saved.
 
 You can always invoke `Export Markdown as HTML` action on the Tools menu, which will export all
-automatically exportable markdown files in the project. Changing the plugin settings will 
+automatically exportable markdown files in the project. Changing the plugin settings will
 re-export all files and remove any that were previously exported but are no longer exported.
 Subsequent modifications to markdown files will update the generated HTML when the files are
 saved.
 
-![Menu Screenshot Tools Menu](../raw/master/assets/images/faq/menu/Screenshot_ToolsMenu.png) 
+![Menu Screenshot Tools Menu](../raw/master/assets/images/faq/menu/Screenshot_ToolsMenu.png)
 
 * `Parent Dir` - contains the path prefix to be removed from the Markdown file. The remaining
 part of the path will be appended to the `Target Dir` text to result in the final exported HTML

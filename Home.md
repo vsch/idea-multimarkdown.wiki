@@ -26,13 +26,13 @@ destination.
 
 [[Installation]]  
 [[Document Format Options]]  
-[[Parser Options]]  
-[[Adding Table of Contents]]  
+[[Parser Settings]]  
+[[Adding Table of Contents|Table of Contents Extension]]  
 [[Adding GitHub Wiki to IntelliJ Project]]  
 [[Customizing HTML Preview]]  
-[[Custom Rendering Profiles]]  
-[[HTML Export]]  
-[[Modifying Link Processing]]  
+[[Custom Rendering Profiles|Rendering Profiles Settings]]  
+[[Html Export Settings]]  
+[[Modifying Link Processing|Link Map Settings]]  
 [[Changing Boot JDK]]  
 [[Frequently Asked Questions]]
 
