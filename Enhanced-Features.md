@@ -139,7 +139,7 @@ your shortcuts to your most frequently used actions.
 
 ### Style Toggle Actions
 
-The style toggle actions for: bold, italic, strikethrough, underline, superscript, subscript,
+The style toggle actions for: bold, italic, strike-through, underline, superscript, subscript,
 and inline code will toggle their corresponding style on/off for word or selection. When used
 without a selection with the caret at beginning or end of word they will apply the style to the
 word, delimited by spaces and with any punctuations at the end of the word ignored. Default
@@ -221,26 +221,8 @@ embedded image.
 no selection, to the clipboard as HTML formatted mime content which can be pasted into any
 application that supports HTML formatted content such as e-mail or word processing application.
 
-This action is available in the toolbar and in the main menu under `Tools` > `Markdown
-Navigator` > `Copy Markdown`
+For details see [[Rendering Profiles Settings#copy-markdown-to-html-formatted-text-profile]]
 
-Rendering profile for this action can be customized by creating a Profile named
-`COPY_HTML_MIME`, `Preview` settings are not used. `Parser`, `Stylesheet` and `HTML Generation`
-will allow customization of what HTML formatted text is copied.
-
-Note that the HTML stylesheet is not a standard CSS format file since the HTML element styles
-are set via the `style` attribute for each element. The style sheet is a simplified format with
-each line containing the selector and all the styles for the element. When rendering markdown to
-HTML, this stylesheet is parsed and the styles contained for each selector are applied to the
-matching elements.
-
-Use [html_mime_default.css] as a starting template. All style settings must be contained in a
-single matching one line entry since they are set in each element and there is no stylesheet.
-The "css" text is parsed with a simple parser, one line comments stripped out and each line's
-style attributed to element selector, with style to be added to the element's style attribute.
-The "parent" selector is based on Markdown AST hierarchy and not actual HTML, so any HTML tags
-surrounding Markdown elements will have no effect. The classes are hardcoded into the attribute
-provider such as: `tr.odd`, `tr.even` and `li.loose` based on Markdown AST.
 
 ### Export Markdown to PDF
 
@@ -253,13 +235,12 @@ Navigator` > `Export Markdown`
 By default this action will use `COPY_HTML_MIME` rendering profile, if available. The rendering
 profile for this action can be customized by creating a Profile named `COPY_HTML_MIME`,
 `Preview` settings are not used. `Parser`, `Stylesheet` and `HTML Generation` will allow
-customization of what HTML is used for exporting to PDF. For details see:
-[[Copy Markdown to HTML formatted text|#copy-markdown-to-html-formatted-text]]
+customization of what HTML is used for exporting to PDF.
 
 Alternately, you can create a rendering profile and select it as the default for PDF Export in
 Languages & Frameworks > Markdown > Rendering. If customizing the PDF rendering profile you will
 need to take into consideration [Open HTML To PDF] limitations in parsing the resulting CSS
-attributes. [[Custom Rendering Profiles]]
+attributes. [[Rendering Profiles Settings]]
 
 ### Table Of Contents
 
@@ -268,7 +249,7 @@ support a table of contents element.
 
 The lines after the `[TOC]: #` tag are updated to reflect the content of the document when you
 reformat document ![Editor Actions Reformat Document] or reformat element
-![editor actions reformat element]. More details in [[Adding Table of Contents]]
+![editor actions reformat element]. More details in [[Table of Contents Extension]]
 
 For a toc element `[TOC levels=3]: #### "Table of Contents"` and these headers in the document:
 

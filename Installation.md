@@ -109,7 +109,7 @@ for brevity:
    intentions can be disabled here.
 7. Languages & Frameworks \> Markdown - contains the main settings for the update channel
    selection, preview, application settings and licensing divided into subsections:
-   1. Parser - Markdown parser extensions and options. See [[Parser Options]].
+   1. Parser - Markdown parser extensions and options. See [[Parser Settings]].
    2. Stylesheet - Preview stylesheet options and customizations
    3. HTML Generation - Preview HTML generation customizations
    4. HTML Export - Optional exporting of generated HTML

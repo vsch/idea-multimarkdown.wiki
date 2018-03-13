@@ -82,10 +82,10 @@ For file path conversion:
 
 #### Creating new Mapping Groups
 
-![Screen Shot Link Map New Group](../raw/master/assets/images/faq/ScreenShot_LinkMap_NewGroup.png)
+![Screen Shot Link Map New Group](../raw/master/assets/images/faq/Screenshot_LinkMap_NewGroup.png)
 
 `Type` determines which markdown elements the replacements in this group are applied:  
-![Screen Shot Link Map New Group Type](../raw/master/assets/images/faq/ScreenShot_LinkMap_NewGroup_Type.png)
+![Screen Shot Link Map New Group Type](../raw/master/assets/images/faq/Screenshot_LinkMap_NewGroup_Type.png)
 
 * `Link Ref Element` applies to all types of elements that contain a link address: image links,
   explicit links and references.
@@ -95,16 +95,16 @@ For file path conversion:
 
 Initial content is provided for convenience. Available initial content depends on the element
 type. These "templates" for link mapping groups can be used as is or modified for your
-application.  
+application.
 
 * For Type `Link Ref`  
-  ![Screen Shot Link Map New Group Content](../raw/master/assets/images/faq/ScreenShot_LinkMap_NewGroup_LinkRefContent.png)
+  ![Screen Shot Link Map New Group Content](../raw/master/assets/images/faq/Screenshot_LinkMap_NewGroup_LinkRefContent.png)
     * `Jekyll Link Macro`: contains the patterns for converting a link starting with a jekyll
       macro expansion of the form `{{ variable }}` to a file reference where the macro is
       changed to a fixed path prefix.
     * `Jekyll .md to .html`: contains the patterns for converting `.md` extension to `.html`
       used by Jekyll.
-    
+
 * For Type `Jekyll Front Matter`:  
-   ![Screen Shot Link Map New Group Content](../raw/master/assets/images/faq/ScreenShot_LinkMap_NewGroup_JekyllContent.png)
+  ![Screen Shot Link Map New Group Content](../raw/master/assets/images/faq/Screenshot_LinkMap_NewGroup_JekyllContent.png)
 

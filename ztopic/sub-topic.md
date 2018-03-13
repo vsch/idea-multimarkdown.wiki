@@ -1,1 +1,0 @@
-ztopic/sub-topic.md
