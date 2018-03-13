@@ -371,7 +371,7 @@ After an update the table of contents element will look like the following:
 [Html Modified]: ../raw/master/resources/icons/layout/Html_modified.png
 [Html Preview]: ../raw/master/resources/icons/layout/Html_preview.png
 [Html Unmodified]: ../raw/master/resources/icons/layout/Html_unmodified.png
-[html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
+[html_mime_default.css]: ../blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 [Icons Editor Actions Link]: ../raw/master/resources/icons/editor_actions/Link.png
 [Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf
 [Preview Only]: ../raw/master/resources/icons/layout/Preview_only.png
