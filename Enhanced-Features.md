@@ -17,7 +17,7 @@
 - [Markdown Export and Conversion](#markdown-export-and-conversion)
     - [Copy Markdown to HTML formatted text](#copy-markdown-to-html-formatted-text)
     - [Export Markdown to PDF](#export-markdown-to-pdf)
-- [Markdown Extension](#markdown-extension)
+- [Markdown Extensions](#markdown-extensions)
     - [Admonition Extension](#admonition-extension)
     - [Attributes Extension](#attributes-extension)
     - [Emoji Extension](#emoji-extension)
@@ -237,7 +237,7 @@ embedded image.
 no selection, to the clipboard as HTML formatted mime content which can be pasted into any
 application that supports HTML formatted content such as e-mail or word processing application.
 
-For details see [[Rendering Profiles Settings#copy-markdown-to-html-formatted-text-profile]]
+For details see [[Copy Markdown to HTML formatted Text|Rendering Profiles Settings#copy-markdown-to-html-formatted-text-profile]]
 
 ### Export Markdown to PDF
 
@@ -257,11 +257,12 @@ Languages & Frameworks > Markdown > Rendering. If customizing the PDF rendering 
 need to take into consideration [Open HTML To PDF] limitations in parsing the resulting CSS
 attributes. [[Rendering Profiles Settings]]
 
-## Markdown Extension
+## Markdown Extensions
 
-Additional markdown extensions may be used, depending on whether the target markdown processor
-supports the syntax or whether you will be using exported HTML for final documentation. In the
-latter case, all extensions can be used since no other markdown processing will take place.
+Additional markdown parser extensions are available and can be used, depending on whether the
+target markdown processor supports the syntax or whether you will be using exported HTML for
+final documentation. In the latter case, all extensions can be used since no other markdown
+processing will take place.
 
 ![Screenshot_Parser_Settings.png](../raw/master/assets/images/faq/Screenshot_Parser_Settings.png)
 
@@ -272,7 +273,7 @@ Some of the parser extensions are described below.
 ### Admonition Extension
 
 Based on [Admonition Extension, Material for MkDocs] adds syntax to create block-styled side
-content.
+content with minimal additional markup.
 
 Syntax and details described in [[Admonition Extension]]
 
@@ -310,6 +311,7 @@ reformat document ![Editor Actions Reformat Document] or reformat element
 ![editor actions reformat element]. More details in [[Table of Contents Extension]]
 
 Options for the table of contents element can be edited using the `` intention:
+
 ![TOC_intention](img/TOC_intention.png)
 
 which will bring up the TOC formatting options dialog with preview of text and rendering to
@@ -357,7 +359,7 @@ Which will render as:
 
 * * *
 
-If the type is set to HTML then the TOC will be updated to:
+**HTML version:**
 
 ```markdown
 [TOC levels=1-3]: #### "Contents"
