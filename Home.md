@@ -43,6 +43,7 @@ destination.
 - [[JavaFX WebView HTML Preview Not Working|Troubleshooting Common Problems#javafx-webview-html-preview-not-working]]
 - [[GitHub Links Do Not Work|Troubleshooting Common Problems#github-links-do-not-work]]
 - [[IDE Crashes or Hangs After New Version of the Plugin Is Installed|Troubleshooting Common Problems#ide-crashes-or-hangs-after-new-version-of-the-plugin-is-installed]]
+- [[Links do not work and Images do not show on GitHub|Troubleshooting Common Problems#links-do-not-work-and-images-do-not-show-on-github]]
 
 #### Screen Shots
 
