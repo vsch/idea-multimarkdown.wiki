@@ -276,7 +276,9 @@ content.
 
 Syntax and details described in [[Admonition Extension]]
 
-![AdmonitionExample.png](img/AdmonitionExample.png)
+<img
+src="file:///Users/vlad/src/idea-multimarkdown2/idea-multimarkdown2.wiki/img/AdmonitionExample.png"
+alt="AdmonitionExample.png" height="800" />
 
 ### Attributes Extension
 
