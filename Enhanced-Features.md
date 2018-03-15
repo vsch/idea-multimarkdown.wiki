@@ -12,13 +12,17 @@
 - [As You Type Enhancements](#as-you-type-enhancements)
     - [Wrap on Typing](#wrap-on-typing)
     - [Auto-format table](#auto-format-table)
-    - [Copy/Paste](#copypaste)
+- [Copy/Paste](#copypaste)
+    - [Paste Image](#paste-image)
+- [Markdown Export and Conversion](#markdown-export-and-conversion)
     - [Copy Markdown to HTML formatted text](#copy-markdown-to-html-formatted-text)
     - [Export Markdown to PDF](#export-markdown-to-pdf)
 - [Markdown Extension](#markdown-extension)
     - [Admonition Extension](#admonition-extension)
     - [Attributes Extension](#attributes-extension)
-    - [Table Of Contents](#table-of-contents)
+    - [Emoji Extension](#emoji-extension)
+    - [Enumerated References Extension](#enumerated-references-extension)
+    - [Table Of Contents Extension](#table-of-contents-extension)
 
 
 * * *
@@ -29,7 +33,7 @@
 
 ![Screen Shot Toolbar](img/ScreenShot_toolbar_layout.png)
 
-| Button             | Action                                 | Notes                                               |
+|       Button       |                 Action                 |                        Notes                        |
 |--------------------|----------------------------------------|-----------------------------------------------------|
 | ![Editor Preview]  | Show editor and preview                |                                                     |
 | ![Preview Only]    | Show preview only                      |                                                     |
@@ -41,7 +45,7 @@
 
 > Actions available but not in the toolbar. Can be mapped to shortcuts.
 
-| Non Toolbar Actions      | Action                | Notes                                                             |
+|   Non Toolbar Actions    |        Action         |                               Notes                               |
 |--------------------------|-----------------------|-------------------------------------------------------------------|
 | ![Cycle Editor Preview]  | Cycle split layout    |                                                                   |
 | ![Toggle Editor Preview] | Toggle Editor Layout  | toggles preview on/off                                            |
@@ -51,7 +55,7 @@
 
 ![Screen Shot Toolbar](img/ScreenShot_toolbar.png)
 
-| Button                                      | Action                         | Notes                                                                                                                                                      |
+|                   Button                    |             Action             |                                                                           Notes                                                                            |
 |---------------------------------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
 | ![Editor Actions Wrap On Typing]            | Toggle wrap on typing          |                                                                                                                                                            |
 | ![Editor Actions Bold]                      | Toggle bold text               |                                                                                                                                                            |
@@ -92,7 +96,7 @@
 
 ## Live Templates
 
-| Element            | Abbreviation    | Expansion                                                      |
+|      Element       |  Abbreviation   |                           Expansion                            |
 |--------------------|-----------------|----------------------------------------------------------------|
 | Abbreviation       | `.abbreviation` | `*[]: `                                                        |
 | Fenced Code        | `.codefence`    | \`\`\` ... \`\`\`                                              |
@@ -110,22 +114,21 @@
 | Table of Contents  | `.toc`          | `[TOC]: #`                                                     |
 | Wiki link          | `.wikilink`     | `[[]]`                                                         |
 
-&nbsp;<details><summary>**Collapsed Markdown** live template must be enabled in _Live
-Templates \> Markdown_</summary>  
-Collapsed Markdown creates a collapsible markdown snippet that
-will be correctly rendered on GitHub. This Live Template comes disabled by default and must be
-enabled before it will be available for completions.<br/>  
+&nbsp;<details><summary>**Collapsed Markdown** live template must be enabled in _Live Templates
+\> Markdown_</summary>
+Collapsed Markdown creates a collapsible markdown snippet that will be correctly rendered on
+GitHub. This Live Template comes disabled by default and must be enabled before it will be
+available for completions.<br/>
 Since the preview is updated as changes to the markdown document is made the `<details>` tags
 will be refreshed in the closed form after every update. To make it easier to work on a document
 with `<detail>` tags you should enable the `Details tag opener` scrip in Stylesheet settings so
-that these tags will be opened after every update.<br/>  
+that these tags will be opened after every update.<br/>
 :warning: Swing browser does not support this tag and will simply render the text contained in
-this section.
-&nbsp;</details>
+this section. &nbsp;</details>
 
 ## Surround Live Templates
 
-| Element                   | Abbreviation | Expansion                                                   |
+|          Element          | Abbreviation |                          Expansion                          |
 |---------------------------|--------------|-------------------------------------------------------------|
 | Fenced Code               | `MM`         | Surround selection with Markdown Fenced Code                |
 | Collapsed Markdown        | `CM`         | Surround selection with Markdown Collapsible section        |
@@ -208,7 +211,7 @@ Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contai
 
 ![Table Add Missing](../raw/master/assets/images/TableAddMissing.gif)
 
-### Copy/Paste
+## Copy/Paste
 
 When pasting markdown text copied from a markdown file link and footnote references will
 automatically paste the references at the end of the file so that these references resolve in
@@ -218,11 +221,15 @@ Links and link references will also be adjusted to reflect the change in the sou
 file. The destination link address format will be changed to absolute URL format if the
 destination file link cannot be resolved in the original link format.
 
+### Paste Image
+
 Optionally, pasting an image or file into a markdown document will automatically convert it to a
-link. For images the link format can be `Base64 Encoded` that will insert a base64 encoded
+link. For images the link format can be `Base64 Encoded` which will insert a base64 encoded
 embedded image.
 
 ![ScreenShot_PasteImage_sm.png](../raw/master/assets/images/faq/ScreenShot_PasteImage_sm.png)
+
+## Markdown Export and Conversion
 
 ### Copy Markdown to HTML formatted text
 
@@ -231,7 +238,6 @@ no selection, to the clipboard as HTML formatted mime content which can be paste
 application that supports HTML formatted content such as e-mail or word processing application.
 
 For details see [[Rendering Profiles Settings#copy-markdown-to-html-formatted-text-profile]]
-
 
 ### Export Markdown to PDF
 
@@ -259,10 +265,11 @@ latter case, all extensions can be used since no other markdown processing will 
 
 ![Screenshot_Parser_Settings.png](../raw/master/assets/images/faq/Screenshot_Parser_Settings.png)
 
-See [[Parser Settings]] for documentation of available extension and options.
+See [[Parser Settings]] for documentation of all available extension and options.
+
+Some of the parser extensions are described below.
 
 ### Admonition Extension
-
 
 Based on [Admonition Extension, Material for MkDocs] adds syntax to create block-styled side
 content.
@@ -278,7 +285,22 @@ set attributes for immediately preceding sibling element during HTML rendering.
 
 Syntax details defined in [[Attributes Extension]]
 
-### Table Of Contents
+### Emoji Extension
+
+Converts Emoji shortcut in the form `:shortcut:` to emoji image with completions and error
+annotation for unknown shortcuts.
+
+Syntax and option details defined in [[Emoji Extension]]
+
+### Enumerated References Extension
+
+Enumerated references extension, in conjunction with the Attributes extension allows easy
+references with text and ordinal number to be created and automatically updated as the
+documentation evolves.
+
+Syntax details defined in [[Enumerated References Extension]]
+
+### Table Of Contents Extension
 
 Table of contents for your document can be generated for standard markdown parsers that do not
 support a table of contents element.
@@ -322,6 +344,8 @@ After an update the table of contents element will look like the following:
     - [Heading 2.0.1](#heading-201)
 ```
 
+Which will render as:
+
 #### Contents
 
 * [Heading **some bold** 1](#heading-some-bold-1)
@@ -333,7 +357,7 @@ After an update the table of contents element will look like the following:
 
 * * *
 
-**HTML version:**
+If the type is set to HTML then the TOC will be updated to:
 
 ```markdown
 [TOC levels=1-3]: #### "Contents"
@@ -356,6 +380,8 @@ After an update the table of contents element will look like the following:
 </div>
 ```
 
+To render as:
+
 <div><h4>Contents</h4>
   <ul>
     <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
@@ -373,6 +399,7 @@ After an update the table of contents element will look like the following:
   </ul>
 </div>
 
+[Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
 [Auto Format Table]: ../raw/master/resources/icons/editor_actions/AutoFormat_table.png
 [Cycle Editor Preview]: ../raw/master/resources/icons/layout/Cycle_editor_preview.png
 [Cycle Html]: ../raw/master/resources/icons/layout/Cycle_html.png
@@ -415,13 +442,10 @@ After an update the table of contents element will look like the following:
 [Html Modified]: ../raw/master/resources/icons/layout/Html_modified.png
 [Html Preview]: ../raw/master/resources/icons/layout/Html_preview.png
 [Html Unmodified]: ../raw/master/resources/icons/layout/Html_unmodified.png
-[html_mime_default.css]: ../blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 [Icons Editor Actions Link]: ../raw/master/resources/icons/editor_actions/Link.png
 [Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf
 [Preview Only]: ../raw/master/resources/icons/layout/Preview_only.png
 [Print preview]: ../raw/master/resources/icons/layout/Print_preview.png
 [Toggle Editor Preview]: ../raw/master/resources/icons/layout/Toggle_editor_preview.png
+[html_mime_default.css]: ../blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 
-
-
-[Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
