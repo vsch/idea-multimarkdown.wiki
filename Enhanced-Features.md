@@ -111,16 +111,13 @@
 | Wiki link          | `.wikilink`     | `[[]]`                                                         |
 
 &nbsp;<details open><summary>**Collapsed Markdown** live template must be enabled in _Live
-Templates \> Markdown_</summary>
-Collapsed Markdown creates a collapsible markdown snippet that will be correctly rendered on
-GitHub. This Live Template comes disabled by default and must be enabled before it will be
-available for completions.
-
+Templates \> Markdown_</summary> Collapsed Markdown creates a collapsible markdown snippet that
+will be correctly rendered on GitHub. This Live Template comes disabled by default and must be
+enabled before it will be available for completions.<br/>  
 Since the preview is updated as changes to the markdown document is made the `<details>` tags
 will be refreshed in the closed form after every update. To make it easier to work on a document
 with `<detail>` tags you should enable the `Details tag opener` scrip in Stylesheet settings so
-that these tags will be opened after every update.
-
+that these tags will be opened after every update.<br/>  
 :warning: Swing browser does not support this tag and will simply render the text contained in
 this section.
 &nbsp;</details>
