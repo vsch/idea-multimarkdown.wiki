@@ -1,7 +1,9 @@
 [TOC]: #
 
 ### Table of Contents
-- [Split Layout Control](#split-layout-control)
+- [Toolbar](#toolbar)
+    - [Split Layout Control](#split-layout-control)
+    - [Style and Editing](#style-and-editing)
 - [Live Templates](#live-templates)
 - [Surround Live Templates](#surround-live-templates)
 - [Actions and Keymap](#actions-and-keymap)
@@ -13,12 +15,17 @@
     - [Copy/Paste](#copypaste)
     - [Copy Markdown to HTML formatted text](#copy-markdown-to-html-formatted-text)
     - [Export Markdown to PDF](#export-markdown-to-pdf)
+- [Markdown Extension](#markdown-extension)
+    - [Admonition Extension](#admonition-extension)
+    - [Attributes Extension](#attributes-extension)
     - [Table Of Contents](#table-of-contents)
 
 
 * * *
 
-## Split Layout Control
+## Toolbar
+
+### Split Layout Control
 
 ![Screen Shot Toolbar](img/ScreenShot_toolbar_layout.png)
 
@@ -39,6 +46,8 @@
 | ![Cycle Editor Preview]  | Cycle split layout    |                                                                   |
 | ![Toggle Editor Preview] | Toggle Editor Layout  | toggles preview on/off                                            |
 | ![Cycle Html]            | Cycle preview content | cycle through preview, modified and unmodified HTML preview types |
+
+### Style and Editing
 
 ![Screen Shot Toolbar](img/ScreenShot_toolbar.png)
 
@@ -134,6 +143,8 @@ sections of a document while allowing the rest of the document formatting to be 
 All actions defined by the Markdown Navigator plugin can be used to create custom key mapping
 under Keymap > Plug-ins > Markdown Navigator under Preferences (OS X)/settings (Win/UX).
 
+![Screenshot_Keymap.png](../raw/master/assets/images/faq/Screenshot_Keymap.png)
+
 This includes all toolbar button actions and view toggling actions, which lets you customize
 your shortcuts to your most frequently used actions.
 
@@ -215,6 +226,8 @@ Optionally, pasting an image or file into a markdown document will automatically
 link. For images the link format can be `Base64 Encoded` that will insert a base64 encoded
 embedded image.
 
+![ScreenShot_PasteImage_sm.png](../raw/master/assets/images/faq/ScreenShot_PasteImage_sm.png)
+
 ### Copy Markdown to HTML formatted text
 
 `Copy Markdown to HTML formatted text` will copy the current selection or document if there is
@@ -242,6 +255,33 @@ Languages & Frameworks > Markdown > Rendering. If customizing the PDF rendering 
 need to take into consideration [Open HTML To PDF] limitations in parsing the resulting CSS
 attributes. [[Rendering Profiles Settings]]
 
+## Markdown Extension
+
+Additional markdown extensions may be used, depending on whether the target markdown processor
+supports the syntax or whether you will be using exported HTML for final documentation. In the
+latter case, all extensions can be used since no other markdown processing will take place.
+
+![Screenshot_Parser_Settings.png](../raw/master/assets/images/faq/Screenshot_Parser_Settings.png)
+
+See [[Parser Settings]] for documentation of available extension and options.
+
+### Admonition Extension
+
+
+Based on [Admonition Extension, Material for MkDocs] adds syntax to create block-styled side
+content.
+
+Syntax and details described in [[Admonition Extension]]
+
+![AdmonitionExample.png](img/AdmonitionExample.png)
+
+### Attributes Extension
+
+Converts attributes `{...}` syntax into attributes AST nodes and adds an attribute provider to
+set attributes for immediately preceding sibling element during HTML rendering.
+
+Syntax details defined in [[Attributes Extension]]
+
 ### Table Of Contents
 
 Table of contents for your document can be generated for standard markdown parsers that do not
@@ -250,6 +290,14 @@ support a table of contents element.
 The lines after the `[TOC]: #` tag are updated to reflect the content of the document when you
 reformat document ![Editor Actions Reformat Document] or reformat element
 ![editor actions reformat element]. More details in [[Table of Contents Extension]]
+
+Options for the table of contents element can be edited using the `` intention:
+![TOC_intention](img/TOC_intention.png)
+
+which will bring up the TOC formatting options dialog with preview of text and rendering to
+allow easy experimentation with available options:
+
+![ScreenShot_Edit_TOC_Options.png](../raw/master/assets/images/faq/refactoring/ScreenShot_Edit_TOC_Options.png)
 
 For a toc element `[TOC levels=3]: #### "Table of Contents"` and these headers in the document:
 
@@ -378,3 +426,6 @@ After an update the table of contents element will look like the following:
 [Print preview]: ../raw/master/resources/icons/layout/Print_preview.png
 [Toggle Editor Preview]: ../raw/master/resources/icons/layout/Toggle_editor_preview.png
 
+
+
+[Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
