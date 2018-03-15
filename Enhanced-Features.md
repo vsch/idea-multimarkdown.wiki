@@ -280,8 +280,8 @@ Syntax and details described in [[Admonition Extension]]
 
 ### Attributes Extension
 
-Converts attributes `{...}` syntax into attributes AST nodes and adds an attribute provider to
-set attributes for immediately preceding sibling element during HTML rendering.
+Converts attributes `{...}` syntax set HTML attributes for immediately preceding sibling element
+during HTML rendering.
 
 Syntax details defined in [[Attributes Extension]]
 
