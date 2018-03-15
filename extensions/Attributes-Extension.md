@@ -1,5 +1,5 @@
-Converts attributes `{...}` syntax into attributes AST nodes and adds an attribute provider to
-set attributes for immediately preceding sibling element during HTML rendering.
+Converts attributes `{...}` syntax set HTML attributes for immediately preceding sibling element
+during HTML rendering.
 
 * Simplified rules with `No plain text attributes` selected
 
@@ -16,8 +16,8 @@ set attributes for immediately preceding sibling element during HTML rendering.
   If an attribute element is spaced from the previous plain text element `some text
   {attributes}` then attributes are for the parent of the text. If they are attached to the text
   element `some text{attributes}` then they are assigned to the immediately preceding plain text
-  span. 
-  
+  span.
+
   Within an inline element same rules apply: `**bold text {attr}**` are for the strong
   emphasis span, while `**bold text{attr}**` will wrap the text between the strong emphasis
   tags, in a span with given attributes.
