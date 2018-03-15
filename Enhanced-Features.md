@@ -111,7 +111,7 @@
 | Wiki link          | `.wikilink`     | `[[]]`                                                         |
 
 &nbsp;<details open><summary>**Collapsed Markdown** live template must be enabled in _Live
-Templates \> Markdown_</summary><br/>  
+Templates \> Markdown_</summary>  
 Collapsed Markdown creates a collapsible markdown snippet that
 will be correctly rendered on GitHub. This Live Template comes disabled by default and must be
 enabled before it will be available for completions.<br/>  
