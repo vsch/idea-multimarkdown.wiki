@@ -115,14 +115,14 @@
 | Wiki link          | `.wikilink`     | `[[]]`                                                         |
 
 &nbsp;<details><summary>**Collapsed Markdown** live template must be enabled in _Live Templates
-\> Markdown_</summary>
+\> Markdown_</summary>  
 Collapsed Markdown creates a collapsible markdown snippet that will be correctly rendered on
 GitHub. This Live Template comes disabled by default and must be enabled before it will be
-available for completions.<br/>
+available for completions.<br/>  
 Since the preview is updated as changes to the markdown document is made the `<details>` tags
 will be refreshed in the closed form after every update. To make it easier to work on a document
 with `<detail>` tags you should enable the `Details tag opener` scrip in Stylesheet settings so
-that these tags will be opened after every update.<br/>
+that these tags will be opened after every update.<br/>  
 :warning: Swing browser does not support this tag and will simply render the text contained in
 this section. &nbsp;</details>
 
@@ -237,7 +237,8 @@ embedded image.
 no selection, to the clipboard as HTML formatted mime content which can be pasted into any
 application that supports HTML formatted content such as e-mail or word processing application.
 
-For details see [[Copy Markdown to HTML formatted Text|Rendering Profiles Settings#copy-markdown-to-html-formatted-text-profile]]
+For details see
+[[Copy Markdown to HTML formatted Text|Rendering Profiles Settings#copy-markdown-to-html-formatted-text-profile]]
 
 ### Export Markdown to PDF
 
@@ -277,7 +278,8 @@ content with minimal additional markup.
 
 Syntax and details described in [[Admonition Extension]]
 
-<img src="https://github.com/vsch/idea-multimarkdown/wiki/img/AdmonitionExample.png" alt="AdmonitionExample.png" height="800"/>
+<img src="https://github.com/vsch/idea-multimarkdown/wiki/img/AdmonitionExample.png"
+alt="AdmonitionExample.png" height="800"/>
 
 ### Attributes Extension
 
