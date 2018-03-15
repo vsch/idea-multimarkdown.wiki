@@ -5,7 +5,7 @@
     - [Split Layout Control](#split-layout-control)
     - [Style and Editing](#style-and-editing)
 - [Live Templates](#live-templates)
-- [Surround Live Templates](#surround-live-templates)
+    - [Surround Live Templates](#surround-live-templates)
 - [Actions and Keymap](#actions-and-keymap)
     - [Style Toggle Actions](#style-toggle-actions)
     - [Table Navigation](#table-navigation)
@@ -126,7 +126,7 @@ that these tags will be opened after every update.<br/>
 :warning: Swing browser does not support this tag and will simply render the text contained in
 this section. &nbsp;</details>
 
-## Surround Live Templates
+### Surround Live Templates
 
 |          Element          | Abbreviation |                          Expansion                          |
 |---------------------------|--------------|-------------------------------------------------------------|
