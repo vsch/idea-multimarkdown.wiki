@@ -8,8 +8,6 @@ create the conflict between other markdown plugins.
 
 ![Screen Shot Plugin Conflict](../raw/master/assets/images/faq/ScreenShot_PluginConflict.png)
 
-[GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
-
 ### Markdown Documents Have Light Background Patches 
 
 This is caused by an incorrect parent scheme setting in your custom scheme. The custom scheme
@@ -79,4 +77,47 @@ If you are clicking on a link that you expect to have a remote but a local file 
 file does not resolve to a remote as far as the plugin is concerned. It could be because the
 remote origin has no URL that is an http: or https: protocol or it lacks a .git extension. Also
 the file should have been committed at least once so that it looses its `ADDED` status.
+
+### Links do not work and Images do not show on GitHub
+
+There are a few reasons images may show in preview but not on GitHub:
+
+1. Image files were not committed to the repository. In this case the preview images will have a
+   warning frame around them and links will show in warning (dark yellow/light brown) and links
+   and image elements in text will have a warning annotation.
+
+2. Image link is not pointing to the raw file content. Browsers cannot display images which
+   point to the default file page on GitHub. Image links have to point to the raw file content
+   address for the image file.
+
+   In this case the markdown text editor will show a warning annotation that the image link is
+   not correct. Use the appropriate intention to change link to raw content.
+
+3. On case-insensitive file systems: Image file and link file name case are mismatched. This can
+   happen if the original file was added to git with a different upper/lower case letter
+   combination and was subsequently renamed with only case changes and `git mv` command was not
+   used.
+
+   Since the file system is not case-sensitive the new file name will continue to update without
+   issues and git will not be aware of any changes. However, when the repository is pushed to
+   GitHub the file name will be one stored in git and not the file system.
+
+   The plugin uses the file system name. This will result in the links and images referencing
+   files which do not exist on GitHub as far it is concerned since GitHub repositories are case
+   sensitive.
+
+   Resolving name case mismatch is simple with the use of `git mv` command to tell git that the
+   file name has changed.
+
+   I have been bitten by this problem several times and wasted enough time looking for a bug in
+   the plugin, only to realize that it is an issue of file/git case mismatch. The last such time
+   waster was enough and I created a plugin specifically to deal with this issue.
+
+   [Git File Case Fixer Plugin] will check case-insensitive file systems for file mismatches in
+   git and optionally correct the file case in git or the file system. This check can be done
+   manually or as a `Before Commit` check.
+
+[GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
+[Git File Case Fixer Plugin]: https://plugins.jetbrains.com/plugin/10533-git-file-case-fixer
+[Fixer_icon]: https://github.com/vsch/git-file-case-fixer/raw/master/resources/icons/Fixer_icon.png
 
