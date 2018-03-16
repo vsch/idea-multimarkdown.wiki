@@ -3,6 +3,29 @@ and Linux, <kbd>Languages & Frameworks > Markdown > Stylesheet</kbd>
 
 ![Screen Shot Settings Css](https://github.com/vsch/idea-multimarkdown/raw/master/assets/images/faq/Screenshot_Stylesheet.png)
 
+* `Scheme`: color scheme to use for the HTML preview:
+  * `Applicatiohn UI`: use the same scheme default/darcula as the application UI
+  * `Darcula`: use the dark UI scheme
+  * `Default`: use the light UI scheme
+* `Stylesheet`: the built in stylesheet to use
+  * `Default JavaFx Stylesheet`: stylesheet for the JavaFX WebView browser
+  * `Default Swing Stylesheet` : stylesheet for the Swing WebView browser
+  * `No Stylesheet`: no stylesheet
+* `Dynamic Width`: when set dynamic page width will be used, otherwise page width will be set as
+  per GitHub page style.
+* `Apply CSS URI`: when enabled allows injecting a CSS URI into the generated HTML
+  * `URI`: URI to add to generated HTML
+  * `Add query suffix to URI which increments when file changes`: when enabled will add a `?#`
+    to the end of the URI where `#` is an integer which will be incremented when the file
+    represented by the URI changes.
+
+    :warning: File changes are detected only if the URI represents a local file which is part
+    of the current project.
+* `Apply custom CSS text`: when enabled allows adding custom CSS text into the generated HTML.
+
+  The text will be automatically wrapped in `<style></style>` tags and should only contain valid
+  CSS constructs.
+
 #### Scripts
 
 If you have JavaFX browser based preview then these can be enabled to be included in the page
