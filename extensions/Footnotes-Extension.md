@@ -14,7 +14,7 @@ Paragraph with a footnote reference[^1]
 
 Converts to HTML:
 
-```markdown
+```html
 <p><span class="selection-highlight">Paragraph with a footnote reference</span><sup id="fnref-1"><a class="footnote-ref" href="#fn-1">1</a></sup></p>
 <div class="footnotes">
   <hr />
