@@ -17,10 +17,10 @@ You can install the plugin two different ways:
    via Preferences \> Plugins and clicking on <kbd>Install plugin from disk... </kbd>
 
 2. Go to Preferences \> Plugins and clicking on Browse Repositories...
-    1. Select Markdown Navigator from the list of plugins. You can type 'markdown' into the
-       search field to limit the list of plugins.
-    2. In the right hand information panel click the install button
-       ![Plugin Install Button](img/plugin-install-button.png).
+   1. Select Markdown Navigator from the list of plugins. You can type 'markdown' into the
+      search field to limit the list of plugins.
+   2. In the right hand information panel click the install button
+      ![Plugin Install Button](img/plugin-install-button.png).
 
 3. Starting with versions 2018 of the IDE, JetBrains provided "Markdown Support" plugin is part
    of the IDE and cannot be uninstalled. It needs to be disabled, otherwise they will interfere
@@ -52,7 +52,7 @@ JavaFX preview. Please refer to the [[Changing Boot JDK]] instructions. The late
 product numbers featuring year 2016 do not need additional steps to enable JavaFX preview.
 
 :exclamation: If you installed the plugin but are experiencing problems getting the JavaFX
-preview working please see the [JavaFX WebView HTML Preview Not Working] guide.
+preview working please see the [JavaFX WebView HTML Preview Not Working] troubleshooting guide.
 
 ### Configuring the Plugin
 
@@ -80,7 +80,7 @@ empty.
 
 Default settings will use the official, stable plugin release channel. If you want to get
 updates before they are officially releases you can select the _Patch Release_ option in the
-<kbd>Check updates for:</kbd> drop down list box. Latest bug fix and development releases can be
+`Check updates for:` drop down list box. Latest bug fix and development releases can be
 accessed via _Early Access Program_ option.
 
 #### Selecting Rendering Browser
@@ -101,22 +101,28 @@ for brevity:
 1. Keymap - Assign shortcuts to plugin actions
 2. Code Folding - Fold by default settings
 3. Colors & Fonts \> Markdown - syntax highlighting color settings
-4. Code Style \> Markdown - wrap on typing, right margin, smart edit settings and element
-   formatting styles.
+4. [[Code Style \> Markdown|Document Format Settings]] - wrap on typing, right margin, smart
+   edit settings and element formatting styles.
 5. Live Templates - Markdown template group contains the default live templates included in the
    plugin
 6. Intentions - Markdown group contains the intention actions provided by the plugin. Individual
    intentions can be disabled here.
 7. Languages & Frameworks \> Markdown - contains the main settings for the update channel
-   selection, preview, application settings and licensing divided into subsections:
-   1. Parser - Markdown parser extensions and options. See [[Parser Settings]].
-   2. Stylesheet - Preview stylesheet options and customizations
-   3. HTML Generation - Preview HTML generation customizations
-   4. HTML Export - Optional exporting of generated HTML
-   5. Rendering - Scope based rendering configuration
-   6. Profiles - Rendering profiles for use in scope based rendering
-   7. Debug - JavaFx Debug settings and other debugging and development options
-   8. Notice - Copyright notices for libraries and code used by the plugin
+   selection, preview, [[application-settings|Application Settings]] and licensing divided into
+   subsections:
+   1. [[Preview|Preview Settings]] - Preview browser and options.
+   2. [[Parser|Parser Settings]] - Markdown parser extensions and option
+   3. [[Stylesheet|Stylesheet Settings]] - Preview stylesheet options and customizations.
+   4. [[HTML Generation|Html Generation Settings]] - Preview HTML generation customizations.
+   5. [[HTML Export|Html Export Settings]] - Optional exporting of generated HTML.
+   6. [[Link Map|Link Map Settings]] - Link modification for non-GitHub link resolution.
+   7. [[Rendering|Rendering Profiles Settings]] - Scope based rendering configuration.
+   8. [[Profiles|Rendering Profiles Settings]] - Rendering profiles for use in scope based
+      rendering.
+   9. [[Debug|Debug Settings]] - JavaFx Debug settings and other debugging and development
+      options.
+   10. [[Notice|Notices Settings]] - Copyright notices for libraries and code used by the
+       plugin.
 
 [GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
 [IntelliJ Markdown Navigator plugin]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
