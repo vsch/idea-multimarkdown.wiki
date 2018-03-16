@@ -34,15 +34,16 @@ for the following effects:
 
 ### HTML Generation
 
-HTML customization settings are found in Markdown Navigator preferences in HTML Generator
-section. Text editor boxes let you insert custom HTML code in a particular point in the
-generated HTML. The location of the insertion is shown in the form to make it easier to see
-where the text will be inserted in the HTML document.
+HTML customization settings are found in Markdown Navigator preferences in
+[[Html Generation Settings]] section. Text editor boxes let you insert custom HTML code in a
+particular point in the generated HTML. The location of the insertion is shown in the form to
+make it easier to see where the text will be inserted in the HTML document.
 
 ![Screen Shot Settings Html](../raw/master/assets/images/faq/Screenshot_Html.png)
 
 The customization process and effort will depend on whether you are customizing
-[Swing HTMLEditorKit Preview tab] or the new [JavaFX WebView Preview tab].
+[Swing HTMLEditorKit Preview](#swing-htmleditorkit-preview) or the new
+[JavaFX WebView Preview](#javafx-webview-preview).
 
 ### JavaFX WebView Preview
 
@@ -67,8 +68,6 @@ Tools integrated into the preview window for comfortable JavaFX WebView debuggin
 HTML and CSS. For configuration details see
 [[Debug Settings#javafx-webview-debugging-with-google-chrome-dev-tools]]
 
-[JavaFx WebView Debugger]: https://github.com/vsch/Javafx-WebView-Debugger
-
 ### Swing HTMLEditorKit Preview
 
 Customizing Swing HTMLEditorKit preview is more difficult. Many common and expected attributes
@@ -80,18 +79,18 @@ without much effort and usually identical results. The reverse will not hold and
 preview accurate results is to apply your changes and see what they look like in the preview.
 
 The easiest way to customize the style sheet for Swing browser is to export HTML of a sample
-markdown file and enable `Split Preview for HTML Documents` in Markdown settings and use Swing
-as the preview browser you will be able to see a preview of the current HTML and styles
-contained in the document. You can tweak the style and see if you get the desired results in the
-preview.
+markdown file and enable `Split Preview for HTML Documents` in
+[[Markdown settings|Application Settings]] and select Swing as the preview browser for the
+preview [[Preview Settings]]. This way you will be able to see a preview of the current HTML and
+styles contained in the document. You can tweak the style and see if you get the desired results
+in the preview.
 
 :warning: Swing preview parses the document for `<link href="">` that include `.css` files and
-loads them into the EditorKit as stylesheets. If none are found in then it is assumed that
+loads them into the `EditorKit` as stylesheets. If none are found then it is assumed that
 default stylesheets provided by the plugin should be used. If you do not want this you should
 include a link to an empty css file.
 
 [Adobe Brackets]: http://brackets.io/
-[JavaFX WebView Preview tab]: #javafx-webview-preview
-[Swing HTMLEditorKit Preview tab]: #swing-htmleditorkit-preview
-[html modified icon]: ../raw/master/resources/icons/layout/Html_modified%402x.png
+[html modified icon]: ../raw/master/resources/icons/layout/Html_modified.png
+[JavaFx WebView Debugger]: https://github.com/vsch/Javafx-WebView-Debugger
 

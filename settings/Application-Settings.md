@@ -26,7 +26,7 @@ Markdown plugin IDE wide settings across projects.
   :warning: Latest IDE versions can cause exceptions in the IDE paste handler. Markdown
   Navigator plugin adds its custom handler to customize markdown specific paste actions. Any
   actions not specific to markdown or occurring in non-markdown documents are passed through to
-  the IDE paste handler. If the IDE paste handler causes an exception, the IDE would assume it
+  the IDE paste handler. If the IDE paste handler causes an exception, the IDE assumes it
   is a plugin issue. This setting was added to allow disabling the plugin custom paste handler
   to allow IDE caused exceptions to be properly recognized as an IDE problem, not the plugin.
 
@@ -98,6 +98,8 @@ Show/Set License information for the plugin:
 
 #### Unlicensed Plugin Options
 
+![Screenshot_Unlicensed.png](../raw/master/assets/images/faq/Screenshot_Unlicensed.png)
+
 * `Get Trial License`: navigates browser to trial license page.
 * `Load License from vladsch.com`: opens dialog to allow you to enter your license information
   so it can be fetched from the `vladsch.com` license server.
@@ -107,6 +109,8 @@ Show/Set License information for the plugin:
   external addresses.
 
 #### Licensed Plugin Options
+
+![Screenshot_Licensed.png](../raw/master/assets/images/faq/Screenshot_Licensed.png)
 
 * `Remove license`: removes the current license configuration.
 * `Use secure connection`: enables using secure protocol for license activation. Disable if
