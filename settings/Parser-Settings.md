@@ -81,7 +81,7 @@ Extensions facilitating use of markdown for publishing.
 * `Enumerated Reference`: allows enumerated reference links and text. see:
   [[Enumerated References Extension]]
 * `Footnotes`: footnote extension uses `[^footnote]: footnote text` to define the footnote
-  content and `[^footnote]` to add a footnote reference in the text.
+  content and `[^footnote]` to add a footnote reference in the text. see [[Footnotes Extension]]
 * `Underline`: underlines or inserted text extension of the form `++underlined text++`
 * `Subscript`: sub-scripted text extension of the form `~subscript~`
 * `Superscript`: super-scripted text extension of the form `^superscript^`
