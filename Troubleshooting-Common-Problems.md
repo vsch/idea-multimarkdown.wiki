@@ -8,7 +8,7 @@ create the conflict between other markdown plugins.
 
 ![Screen Shot Plugin Conflict](../raw/master/assets/images/faq/ScreenShot_PluginConflict.png)
 
-### Markdown Documents Have Light Background Patches 
+### Markdown Documents Have Light Background Patches
 
 This is caused by an incorrect parent scheme setting in your custom scheme. The custom scheme
 file can be found in the `color` subdirectory of the JetBrains product you are using and the
@@ -94,28 +94,27 @@ There are a few reasons images may show in preview but not on GitHub:
    not correct. Use the appropriate intention to change link to raw content.
 
 3. On case-insensitive file systems: Image file and link file name case are mismatched. This can
-   happen if the original file was added to git with a different upper/lower case letter
-   combination and was subsequently renamed with only case changes and `git mv` command was not
-   used.
+   happen if the original file was added to git and was subsequently renamed with only case
+   changes without using the `git mv` command to rename the file in the git index.
 
    Since the file system is not case-sensitive the new file name will continue to update without
-   issues and git will not be aware of any changes. However, when the repository is pushed to
-   GitHub the file name will be one stored in git and not the file system.
+   issues and git will not be aware of the name change. However, when the repository is pushed
+   to GitHub the file name stored in git and not the file system will be used.
 
-   The plugin uses the file system name. This will result in the links and images referencing
-   files which do not exist on GitHub as far it is concerned since GitHub repositories are case
-   sensitive.
+   The plugin uses the file system name to resolve links. This will result in links and images
+   referencing files which do not exist on GitHub since GitHub repositories are case sensitive.
 
    Resolving name case mismatch is simple with the use of `git mv` command to tell git that the
    file name has changed.
 
    I have been bitten by this problem several times and wasted enough time looking for a bug in
    the plugin, only to realize that it is an issue of file/git case mismatch. The last such time
-   waster was enough and I created a plugin specifically to deal with this issue.
+   waster was enough to prompt me to create a plugin specifically to deal with this issue.
 
    [Git File Case Fixer Plugin] will check case-insensitive file systems for file mismatches in
    git and optionally correct the file case in git or the file system. This check can be done
-   manually or as a `Before Commit` check.
+   manually or as a `Before Commit` check for painless detection and correction of git/file
+   system case mismatches.
 
 [GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
 [Git File Case Fixer Plugin]: https://plugins.jetbrains.com/plugin/10533-git-file-case-fixer
