@@ -44,6 +44,11 @@ displaying certain image files.
 
 ### JavaFX WebView HTML Preview Not Working
 
+Some users are not able to use the JetBrains bundled JRE in IDE versions 2018 with OS X High
+Sierra (10.13.x). A possible solution may be
+[[creating JDK from the Bundled JRE|Using JetBrains Bundled Open JDK On High Sierra]] and using
+it as the boot JDK for the IDE.
+
 JavaFx WebView preview requires JDK 1.8.0u40 or later that includes `jfxrt.jar` in the JDK's
 `lib/ext` directory, which is its standard location.
 
