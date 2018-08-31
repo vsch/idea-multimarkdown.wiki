@@ -17,7 +17,8 @@ Settings are found in Languages & Frameworks > Markdown > Debug:
 * `Throw parser exceptions`: passes parser exceptions through to the IDE. Only needed for parser
   debugging.
 * `Enable JavaFX Preview Script Debugging`: enables Google Chrome Dev Tools debugging for JavaFX
-  WebView. See [JavaFX WebView debugging with Google Chrome Dev Tools](#javafx-webview-debugging-with-google-chrome-dev-tools)
+  WebView. See
+  [JavaFX WebView debugging with Google Chrome Dev Tools](#javafx-webview-debugging-with-google-chrome-dev-tools)
 * `Test File Directory`: debugging option to allow collecting markdown documents into a single
   directory for testing.
 * `Flexmark Spec Example`: rendering option for `flexmark-java` spec test example. Only enabled
@@ -26,6 +27,15 @@ Settings are found in Languages & Frameworks > Markdown > Debug:
   using the `Size preferences dialog`. This option is used in combination with `Size preferences
   dialog` action to change the size of the settings/preferences dialog. Used to make consistent
   screenshots of the settings dialog.
+* Translation: translation settings.
+  * `from` locale of original document content
+  * `to` locale of desired document content
+  * `Auto detect language`, an attempt is made to auto detect document language. Translations
+    work best if you select the correct source language.
+  * `Set Key` opens
+
+  :information_source: Requires [Yandex API](https://tech.yandex.com/translate/) key which is
+  free of charge.
 
 #### JavaFX WebView debugging with Google Chrome Dev Tools
 
@@ -95,13 +105,13 @@ bring up the instruction page:
 > #### Paste it into the address bar and hit <kbd>ENTER</kbd> to debug
 >
 > **If you get "This site can't be reached" error**
->
+> 
 > * Delete the trailing **`/?#`** of the URL and Hit <kbd>ENTER</kbd>
 > * You should see the debugging tools initialized.
 > * Now paste the full URL into the address bar and hit <kbd>ENTER</kbd>
 >
 > This is only required to be done once, until you quit Chrome.
->
+> 
 > Only the first debug session cannot use **`/?...`** query parameters after the `ws` parameter.
 
 **NOTE** Occasionally, WebView debugger and Chrome Dev Tools do get out of sync and the only way
@@ -116,7 +126,36 @@ attempts to start it again will result in `Server address is in use` error.
 Use the links in the Notification balloon to increment/decrement the port and retry the
 operation rather than wait for the address to be released.
 
+## Translation Settings
+
+This is an experimental feature allowing translation of the markdown document
+[Powered by Yandex.Translate]. As all automatic translations, the results should not be used as
+final copy. This feature is instead intended as a convenience when working with documentation in
+a foreign language.
+
+To use document translation requires entering the
+[Yandex API](https://tech.yandex.com/translate/) key which can be obtained free of charge.
+
+Click the `Set Key` button to open the dialog, which also provides a link to the Yandex API page
+with instructions on getting the Yandex API key.
+
+![Screenshot Translation Set Key](img/Screenshot_Translation_SetKey.png)
+
+Paste the key into the dialog. This key will be used for document translations.
+
+Select the following options:
+
+* `from` locale of original document content
+* `to` locale of desired document content
+* `Auto detect language`, an attempt is made to auto detect document language. Translations work
+  best if you select the correct source language.
+
+This will enable the Translate Document ![Editor Actions Translate Document] action in the drop
+down menu of the toolbar and under the Tools/Markdown Navigator/Export menu.
+
+[Editor Actions Translate Document]: ../raw/master/resources/icons/editor_actions/Yandex_document.png
 [JavaFx WebView Debugger]: https://github.com/vsch/Javafx-WebView-Debugger
+[Powered by Yandex.Translate]: http://translate.yandex.com/
 [Web View Debug Sample]: https://github.com/vsch/WebViewDebugSample
 [Javafx Web View Debugger Readme]: https://github.com/vsch/Javafx-WebView-Debugger/blob/master/README.md
 [Markdown Navigator]: http://vladsch.com/product/markdown-navigator

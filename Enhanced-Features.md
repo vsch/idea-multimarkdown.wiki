@@ -17,6 +17,7 @@
 - [Markdown Export and Conversion](#markdown-export-and-conversion)
     - [Copy Markdown to HTML formatted text](#copy-markdown-to-html-formatted-text)
     - [Export Markdown to PDF](#export-markdown-to-pdf)
+    - [Translate Document](#translate-document)
 - [Markdown Extensions](#markdown-extensions)
     - [Admonition Extension](#admonition-extension)
     - [Attributes Extension](#attributes-extension)
@@ -55,44 +56,45 @@
 
 ![Screen Shot Toolbar](img/ScreenShot_toolbar.png)
 
-|                   Button                    |             Action             |                                                                           Notes                                                                            |
-|---------------------------------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
-| ![Editor Actions Wrap On Typing]            | Toggle wrap on typing          |                                                                                                                                                            |
-| ![Editor Actions Bold]                      | Toggle bold text               |                                                                                                                                                            |
-| ![Editor Actions Italic]                    | Toggle italic text             |                                                                                                                                                            |
-| ![Editor Actions Strikethrough]             | Toggle strike through text     |                                                                                                                                                            |
-| ![Editor Actions Underline]                 | Toggle underline/inserted text | Underline parser extension must be enabled                                                                                                                 |
-| ![Editor Actions Superscript]               | Toggle superscript text        | Superscript parser extension must be enabled                                                                                                               |
-| ![Editor Actions Subscript]                 | Toggle subscript text          | Subscript parser extension must be enabled                                                                                                                 |
-| ![Editor Actions Code Span]                 | Toggle code span               |                                                                                                                                                            |
-| ![Icons Editor Actions Link]                | Insert explicit link           |                                                                                                                                                            |
-| ![Editor Actions Quote Remove]              | Decrease quote level           |                                                                                                                                                            |
-| ![Editor Actions Quote Add]                 | Increase quote level           |                                                                                                                                                            |
-| ![Editor Actions Header Level Up]           | Increase header level          |                                                                                                                                                            |
-| ![Editor Actions Header Level Down]         | Decrease header level          |                                                                                                                                                            |
-| ![Editor Actions Header Toggle Type]        | Toggle header type             |                                                                                                                                                            |
-| ![Editor Actions List Unindent]             | Un-Indent list item            |                                                                                                                                                            |
-| ![Editor Actions List Indent]               | Indent list item               |                                                                                                                                                            |
-| ![Editor Actions List Tight]                | Single space list              | Single space all items in a list. Caret placed on one of the list items                                                                                    |
-| ![Editor Actions List Loose]                | Double space list              | Double space all items in a list. Caret placed on one of the list items                                                                                    |
-| ![Editor Actions List Bullet Items]         | Bullet list                    | Convert caret item or items in selection  to bullet list items. If all are already bullet items then convert to plain text                                 |
-| ![Editor Actions List Ordered Items]        | Numbered list                  | Convert caret item or items in selection  to numbered list items. If all are already numbered items then convert to plain text                             |
-| ![Editor Actions List Task Items]           | Task list                      | Convert caret item or items in selection  to task list items. If all are already task items then convert to plain text                                     |
-| ![Editor Actions List Toggle Item Done]     | Toggle task item done          | Toggle done status of caret item or items in selection                                                                                                     |
-| ![Auto Format Table]                        | Toggle auto-format table       | Toggle format table as you type mode.                                                                                                                      |
-| ![Editor Actions Insert Table]              | Insert table                   | Inserts a 1x3 table that you can edit to add more rows and columns.                                                                                        |
-| ![Editor Actions Insert Table Row]          | Insert table row               | Insert a row below the caret. Also done by <kbd>ENTER</kbd>                                                                                                |
-| ![Editor Actions Insert Table Column]       | Insert table column on left    | Insert a column left of the column with caret.                                                                                                             |
-| ![Editor Actions Insert Table Column Right] | Insert table column on right   | Insert a column right of the column with caret.                                                                                                            |
-| ![Delete Table Row]                         | Delete table row               | Delete the row with the caret. Also done by <kbd>BACKSPACE</kbd> on empty row                                                                              |
-| ![Delete Table Column]                      | Delete table column            | Delete the column with the column with caret. Also done by <kbd>BACKSPACE</kbd> on empty column                                                            |
-| ![Editor Actions Reformat Element]          | Reformat current element       | Wrap paragraph, format table or update table of contents element                                                                                           |
-| ![Editor Actions Reformat Document]         | Reformat current document      | Apply code style to current document                                                                                                                       |
-| ![Editor Actions Copy Jira]                 | Copy JIRA formatted text       | Copy current selection or document as JIRA formatted text                                                                                                  |
-| ![Editor Actions Copy You Track]            | Copy YouTrack formatted text   | Copy current selection or document as YouTrack formatted text                                                                                              |
-| ![Editor Actions Copy HTML mime]            | Copy HTML formatted text       | Copy current selection or document as HTML formatted text that can be pasted into applications that support the format. i.e. e-mail, word processing, etc. |
-| ![Editor Actions Export Html]               | Export Rendered Html           | Export rendered HTML as per rendering profile                                                                                                              |
-| ![Editor Actions Export PDF]                | Export Markdown as PDF         | Export Markdown as PDF rendered HTML formatted text                                                                                                        |
+|                  Button                   |             Action             |                                                                           Notes                                                                            |
+|-------------------------------------------|--------------------------------|------------------------------------------------------------------------------------------------------------------------------------------------------------|
+| ![Editor Actions Wrap On Typing]          | Toggle wrap on typing          |                                                                                                                                                            |
+| ![Editor Actions Bold]                    | Toggle bold text               |                                                                                                                                                            |
+| ![Editor Actions Italic]                  | Toggle italic text             |                                                                                                                                                            |
+| ![Editor Actions Strikethrough]           | Toggle strike through text     |                                                                                                                                                            |
+| ![Editor Actions Underline]               | Toggle underline/inserted text | Underline parser extension must be enabled                                                                                                                 |
+| ![Editor Actions Superscript]             | Toggle superscript text        | Superscript parser extension must be enabled                                                                                                               |
+| ![Editor Actions Subscript]               | Toggle subscript text          | Subscript parser extension must be enabled                                                                                                                 |
+| ![Editor Actions Code Span]               | Toggle code span               |                                                                                                                                                            |
+| ![Icons Editor Actions Link]              | Insert explicit link           |                                                                                                                                                            |
+| ![Editor Actions Quote Remove]            | Decrease quote level           |                                                                                                                                                            |
+| ![Editor Actions Quote Add]               | Increase quote level           |                                                                                                                                                            |
+| ![Editor Actions Header Level Up]         | Increase header level          |                                                                                                                                                            |
+| ![Editor Actions Header Level Down]       | Decrease header level          |                                                                                                                                                            |
+| ![Editor Actions Header Toggle Type]      | Toggle header type             |                                                                                                                                                            |
+| ![Editor Actions List Unindent]           | Un-Indent list item            |                                                                                                                                                            |
+| ![Editor Actions List Indent]             | Indent list item               |                                                                                                                                                            |
+| ![Editor Actions List Tight]              | Single space list              | Single space all items in a list. Caret placed on one of the list items                                                                                    |
+| ![Editor Actions List Loose]              | Double space list              | Double space all items in a list. Caret placed on one of the list items                                                                                    |
+| ![Editor Actions List Bullet Items]       | Bullet list                    | Convert caret item or items in selection  to bullet list items. If all are already bullet items then convert to plain text                                 |
+| ![Editor Actions List Ordered Items]      | Numbered list                  | Convert caret item or items in selection  to numbered list items. If all are already numbered items then convert to plain text                             |
+| ![Editor Actions List Task Items]         | Task list                      | Convert caret item or items in selection  to task list items. If all are already task items then convert to plain text                                     |
+| ![Editor Actions List Toggle Item Done]   | Toggle task item done          | Toggle done status of caret item or items in selection                                                                                                     |
+| ![Auto Format Table]                      | Toggle auto-format table       | Toggle format table as you type mode.                                                                                                                      |
+| ![Editor Actions Insert Table]            | Insert table                   | Inserts a 1x3 table that you can edit to add more rows and columns.                                                                                        |
+| ![Editor Actions Insert Table Row]        | Insert table row               | Insert a row below the caret. Also done by <kbd>ENTER</kbd>                                                                                                |
+| ![Delete Table Row]                       | Delete table row               | Delete the row with the caret. Also done by <kbd>BACKSPACE</kbd> on empty row                                                                              |
+| ![Delete Table Column]                    | Delete table column            | Delete the column with the column with caret. Also done by <kbd>BACKSPACE</kbd> on empty column                                                            |
+| ![Editor Actions Move Table Column Left]  | Move table column left         | Moves the column containing caret to the left                                                                                                              |
+| ![Editor Actions Move Table Column Right] | Move table column right        | Moves the column containing caret to the right                                                                                                             |
+| ![Editor Actions Reformat Element]        | Reformat current element       | Wrap paragraph, format table or update table of contents element                                                                                           |
+| ![Editor Actions Reformat Document]       | Reformat current document      | Apply code style to current document                                                                                                                       |
+| ![Editor Actions Copy Jira]               | Copy JIRA formatted text       | Copy current selection or document as JIRA formatted text                                                                                                  |
+| ![Editor Actions Copy You Track]          | Copy YouTrack formatted text   | Copy current selection or document as YouTrack formatted text                                                                                              |
+| ![Editor Actions Copy HTML mime]          | Copy HTML formatted text       | Copy current selection or document as HTML formatted text that can be pasted into applications that support the format. i.e. e-mail, word processing, etc. |
+| ![Editor Actions Export Html]             | Export Rendered Html           | Export rendered HTML as per rendering profile                                                                                                              |
+| ![Editor Actions Export PDF]              | Export Markdown as PDF         | Export Markdown as PDF rendered HTML formatted text                                                                                                        |
+| ![Editor Actions Translate Document]      | Translate Document             | Translate document [Powered by Yandex.Translate](http://translate.yandex.com/)                                                                                                                                  |
 
 ## Live Templates
 
@@ -258,6 +260,14 @@ Languages & Frameworks > Markdown > Rendering. If customizing the PDF rendering 
 need to take into consideration [Open HTML To PDF] limitations in parsing the resulting CSS
 attributes. [[Rendering Profiles Settings]]
 
+### Translate Document
+
+Translates the whole document. [Powered by Yandex.Translate](http://translate.yandex.com/)
+
+Requires setup of translation settings in [[Debug Settings]]
+
+Requires [Yandex API](https://tech.yandex.com/translate/) key which is free of charge.
+
 ## Markdown Extensions
 
 Additional markdown parser extensions are available and can be used, depending on whether the
@@ -422,6 +432,8 @@ To render as:
 [Editor Actions Insert Table]: ../raw/master/resources/icons/editor_actions/Insert_table.png
 [Editor Actions Insert Table Column]: ../raw/master/resources/icons/editor_actions/Insert_table_column.png
 [Editor Actions Insert Table Column Right]: ../raw/master/resources/icons/editor_actions/Insert_table_column_right.png
+[Editor Actions Move Table Column Left]: ../raw/master/resources/icons/editor_actions/Move_table_column_left.png
+[Editor Actions Move Table Column Right]: ../raw/master/resources/icons/editor_actions/Move_table_column_right.png
 [Editor Actions Insert Table Row]: ../raw/master/resources/icons/editor_actions/Insert_table_row.png
 [Editor Actions Italic]: ../raw/master/resources/icons/editor_actions/Italic.png
 [Editor Actions List Bullet Items]: ../raw/master/resources/icons/editor_actions/List_bullet_items.png
@@ -440,6 +452,7 @@ To render as:
 [Editor Actions Subscript]: ../raw/master/resources/icons/editor_actions/Subscript.png
 [Editor Actions Superscript]: ../raw/master/resources/icons/editor_actions/Superscript.png
 [Editor Actions Underline]: ../raw/master/resources/icons/editor_actions/Underline.png
+[Editor Actions Translate Document]: ../raw/master/resources/icons/editor_actions/Yandex_document.png
 [Editor Actions Wrap On Typing]: ../raw/master/resources/icons/editor_actions/Wrap_on_typing.png
 [Editor only]: ../raw/master/resources/icons/layout/Editor_only.png
 [Editor Preview]: ../raw/master/resources/icons/layout/Editor_preview.png
