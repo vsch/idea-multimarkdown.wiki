@@ -87,8 +87,8 @@ Extensions facilitating use of markdown for publishing.
 * `Superscript`: super-scripted text extension of the form `^superscript^`
 * `Table of Contents`: parse table of contents syntax of the form `[TOC]: #`. See
   [[Table of Contents Extension]]
-  * `Generate blank line spacer`: when enabled adds a blank line between the `[TOC]: #` tag and the
-    automatically generated table of contents for best markdown processor compatibility.
+  * `Generate blank line spacer`: when enabled adds a blank line between the `[TOC]: #` tag and
+    the automatically generated table of contents for best markdown processor compatibility.
 
 ## Typographic
 
@@ -119,6 +119,19 @@ Additional extensions
 * `Jekyll Front Matter`: parses Jekyll Front matter block at the start of the document.
 * `GitBook compatibility mode`: changes how links are processed to be compatible with GitBook
   encoding.
+* `GitLab Flavoured Markdown`: Adds
+  [GitLab Flavoured Markdown](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md)
+  parsing and rendering functionality
+  * Math inline using ```$``$``` and fenced code blocks with info of `math` using
+    [Katex](https://github.com/Khan/KaTeX)
+  * Chart fenced code blocks with info of `mermaid` using
+    [Mermaid](https://github.com/knsv/mermaid)
+  * Inserted text (underlined) via `{+text+}` or `[+text+]`
+  * Deleted text (strike through) via `{-text-}` or `[-text-]`
+  * Multiline block quotes using `>>>` at start of line to mark block start and `<<<` at start
+    of line to mark block end.
+    [GFM: Multiline Blockquote](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md##multiline-blockquote)
+  * Video image link rendering [GFM: Videos](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md##videos)
 
 [Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
 [flexmark-java]: https://github.com/vsch/flexmark-java
