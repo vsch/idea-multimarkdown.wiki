@@ -132,6 +132,10 @@ Additional extensions
     of line to mark block end.
     [GFM: Multiline Blockquote](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md##multiline-blockquote)
   * Video image link rendering [GFM: Videos](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md##videos)
+* `GitLab math (Katex)`: enables math extension. If `GitLab Flavoured Markdown` is selected this
+  is automatically enabled. Otherwise can be selected separately from `GitLab` extensions above.
+* `GitLab charts (Mermaid)`: enables charts extension. if `GitLab Flavoured Markdown` is selected this is automatically
+  enabled. Otherwise can be selected separately from `GitLab` extensions above.
 
 [Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
 [flexmark-java]: https://github.com/vsch/flexmark-java
