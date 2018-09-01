@@ -37,9 +37,9 @@ for the following effects:
   the preview is updated.
 * `HighlightJS`: used for syntax highlighting fenced code and indented code elements without
   line numbers.
-* `Prism.js`: used for syntax highlighting fenced code and indented code elements with line
-  numbers. Note that experience has shown that it can affect rendering performance of JavaFX
-  browser and with it the typing response in the editor.
+* `Katex Script`: used for rendering GitLab Math LaTex extension. :warning: This script requires
+  HTML Generation option `Add <!DOCTYPE html>` to be selected.
+* `Mermaid Script`: used for rendering GitLab Charts extension.
 * `GitHub Collapse Markdown`: will convert all headers to collapsible sections based on header
   hierarchy. Currently marked as experimental because open/closed state information for headers
   is not persisted across preview updates causing all headers to start in their open state. In a
