@@ -1,7 +1,7 @@
 [TOC]: #
 
 ### Table of Contents
-- [Editor > Code Style > Markdown](#editor-code-style-markdown)
+- [Editor > Code Style > Markdown](#editor--code-style--markdown)
 - [General Options](#general-options)
 - [Text Formatting](#text-formatting)
 - [Arrange Elements](#arrange-elements)
@@ -81,6 +81,12 @@
   * `Keep enabled`: wrapping is enabled when soft wrap mode is on
   * `Infinite right margin`: wrapping is enabled when soft wrap mode is on but right margin is
     set to infinity, effectively combining all element text on a single line.
+
+<!--
+* `Align continuation to left edge of first line`: when enabled continuation lines aligned to
+  left edge of first line text. If disabled then `Continuation indent` will be used. 
+* `Continuation indent` to be used if not aligning to left edge of first line.
+-->
 
 * `Keep at start of line` selects when image and link elements should be placed at the start of
   line when wrapping text.  
@@ -223,6 +229,7 @@ Markdown Navigator recognizes both `:` and `~` as a definition prefix.
   will insert a blank line before the first list item of a list. This is recommended if you want
   to have maximum compatibility with diverse markdown parsers.
 
+<!--
 * `Align first line text` when selected the item text block will have its left edge of text
   aligned with the starting position of the text for the item, regardless of the `Continuation
   Lines` option in General Options set for all text blocks.
@@ -230,6 +237,7 @@ Markdown Navigator recognizes both `:` and `~` as a definition prefix.
 * `Align child blocks to item left text edge` if selected child text blocks and other elements
   of a list item will be indented to align with the left edge of the item's text, when markdown
   syntax allows the extra leading spaces.
+-->
 
 * `Renumber ordered list items` when selected ordered list items will be renumbered to reflect
   their ordinal position within the parent list.
