@@ -38,6 +38,12 @@ Markdown plugin IDE wide settings across projects.
       converted to markdown before pasting. Disable this options to paste `text/html` as HTML.
       Converting HTML to Markdown can always be done via the `Convert HTML to Markdown`
       intention on HTML elements.
+    * `HTML Options`: button allows setting defaults to use for HTML to markdown conversion
+      which allows stripping of some HTML tags instead converting them to markdown
+    * `Ask options on paste`: will open the HTML Paste Options dialog when pasting HTML content
+      into markdown document to allow adjusting options for each paste operation.
+
+      ![HTMLOptionsDialog](img/HTMLOptionsDialog.png)
 * `Toggle Style Punctuations`: defines which punctuations at the end of a word to be excluded
   from being wrapped in the inline style markup. This affects only style toggle actions when no
   manual selection is provided and the caret is at the start or end of a space delimited word.
