@@ -2,7 +2,8 @@ Macro Definitions are block elements which can contain any markdown element
 
 Macro definitions start with a line of `>>>macroName` where macro name consists of a-z, A-Z,
 0-9, - or _ and is terminated by a line with `<<<`. All text between these lines is parsed as
-markdown blocks. Macro definition blocks are not rendered.
+markdown blocks. Macro definition blocks can only be defined at the document level without any
+indentation and are not rendered in the output.
 
 Macro reference is an inline element of the form `<<<macroName>>>` and is replaced by the macro
 definition rendered content, including any block elements. This implies that it is possible to
@@ -14,6 +15,10 @@ an inline text.
 
 If a macro reference contains an undefined `macroName` then the node will be rendered as plain
 text consisting of `<<<macroName>>>`
+
+Recursive macros are resolved by stopping macro expansion on the first macro reference which
+refers to a macro definition which is currently being expanded. The first recursive macro
+reference will result in no expansion.
 
 Sample:
 
