@@ -114,7 +114,8 @@ parsing
 
 ## Processor Extensions
 
-Additional extensions
+Additional extensions which can be used to extend the functionality available in markdown
+documents:
 
 * `Jekyll Front Matter`: parses Jekyll Front matter block at the start of the document.
 * `GitBook compatibility mode`: changes how links are processed to be compatible with GitBook
@@ -136,6 +137,7 @@ Additional extensions
   is automatically enabled. Otherwise can be selected separately from `GitLab` extensions above.
 * `GitLab charts (Mermaid)`: enables charts extension. if `GitLab Flavoured Markdown` is selected this is automatically
   enabled. Otherwise can be selected separately from `GitLab` extensions above.
+* `Macros`: enables macro extension. Used to define and then expand macros as inline macro reference element. [[Macros Extension]]
 
 [Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
 [flexmark-java]: https://github.com/vsch/flexmark-java

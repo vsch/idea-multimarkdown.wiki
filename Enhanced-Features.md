@@ -23,6 +23,7 @@
     - [Attributes Extension](#attributes-extension)
     - [Emoji Extension](#emoji-extension)
     - [Enumerated References Extension](#enumerated-references-extension)
+    - [Macros Extension](#macros-extension)
     - [Table Of Contents Extension](#table-of-contents-extension)
 
 
@@ -117,10 +118,10 @@
 | Wiki link          | `.wikilink`     | `[[]]`                                                         |
 
 &nbsp;<details><summary>**Collapsed Markdown** live template must be enabled in _Live Templates
-\> Markdown_</summary>  
+\> Markdown_</summary>
 Collapsed Markdown creates a collapsible markdown snippet that will be correctly rendered on
 GitHub. This Live Template comes disabled by default and must be enabled before it will be
-available for completions.<br/>  
+available for completions.<br/>
 Since the preview is updated as changes to the markdown document is made the `<details>` tags
 will be refreshed in the closed form after every update. To make it easier to work on a document
 with `<detail>` tags you should enable the `Details tag opener` scrip in Stylesheet settings so
@@ -312,6 +313,17 @@ references with text and ordinal number to be created and automatically updated 
 documentation evolves.
 
 Syntax details defined in [[Enumerated References Extension]]
+
+### Macros Extension
+
+MMacros extension allows creating a named block of any markdown elements which can then be
+inserted as an inline element anywhere inline elements can be used.
+
+Not only can you use macros to remove duplicated text in a file but it is also the only way to
+insert block elements where only inline elements can be used, like adding list items, block
+quotes and tables to table cells.
+
+Syntax details defined in [[Macros Extension]]
 
 ### Table Of Contents Extension
 
