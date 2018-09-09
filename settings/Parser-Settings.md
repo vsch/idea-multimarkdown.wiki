@@ -114,7 +114,8 @@ parsing
 
 ## Processor Extensions
 
-Additional extensions
+Additional extensions which can be used to extend the functionality available in markdown
+documents:
 
 * `Jekyll Front Matter`: parses Jekyll Front matter block at the start of the document.
 * `GitBook compatibility mode`: changes how links are processed to be compatible with GitBook
