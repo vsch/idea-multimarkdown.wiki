@@ -23,7 +23,6 @@
     - [Attributes Extension](#attributes-extension)
     - [Emoji Extension](#emoji-extension)
     - [Enumerated References Extension](#enumerated-references-extension)
-    - [Macros Extension](#macros-extension)
     - [Table Of Contents Extension](#table-of-contents-extension)
 
 
@@ -125,7 +124,7 @@ available for completions.<br/>
 Since the preview is updated as changes to the markdown document is made the `<details>` tags
 will be refreshed in the closed form after every update. To make it easier to work on a document
 with `<detail>` tags you should enable the `Details tag opener` scrip in Stylesheet settings so
-that these tags will be opened after every update.<br/>  
+that these tags will be opened after every update.<br/>
 :warning: Swing browser does not support this tag and will simply render the text contained in
 this section. &nbsp;</details>
 
@@ -314,9 +313,10 @@ documentation evolves.
 
 Syntax details defined in [[Enumerated References Extension]]
 
+<!--
 ### Macros Extension
 
-MMacros extension allows creating a named block of any markdown elements which can then be
+Macros extension allows creating a named block of any markdown elements which can then be
 inserted as an inline element anywhere inline elements can be used.
 
 Not only can you use macros to remove duplicated text in a file but it is also the only way to
@@ -324,6 +324,7 @@ insert block elements where only inline elements can be used, like adding list i
 quotes and tables to table cells.
 
 Syntax details defined in [[Macros Extension]]
+-->
 
 ### Table Of Contents Extension
 
