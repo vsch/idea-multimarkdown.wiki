@@ -30,17 +30,6 @@
 * `Use character font width` option when selected will use character's font width in wrapping
   and table column alignment. Otherwise, all characters are assumed to be fixed width.
 
-* `Continuation Lines` specifies the indentation to use on continuation lines.  
-  ![Screen Shot Style Continuation Lines](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ContinuationLines.png)
-  * `Align left text edge` will indent continuation lines so that they align with the text of
-    the first line.
-  * `None` continuation lines will start at the first column
-  * `Indent` continuation lines will line up with the indentation level of the text block
-  * `Indent +1 level` continuation lines will line up with the indentation level of the text
-    block +4 spaces.
-  * `Indent +2 levels` continuation lines will line up with the indentation level of the text
-    block +8 spaces.
-
 * `Keep blank lines` maximum blank lines to keep in the document
 
 * `Wrap on typing`  
@@ -82,11 +71,16 @@
   * `Infinite right margin`: wrapping is enabled when soft wrap mode is on but right margin is
     set to infinity, effectively combining all element text on a single line.
 
-<!--
-* `Align continuation to left edge of first line`: when enabled continuation lines aligned to
-  left edge of first line text. If disabled then `Continuation indent` will be used. 
-* `Continuation indent` to be used if not aligning to left edge of first line.
--->
+* `Continuation Lines` specifies the indentation to use on continuation lines.  
+  ![Screen Shot Style Continuation Lines](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ContinuationLines.png)
+  * `Align left text edge` will indent continuation lines so that they align with the text of
+    the first line.
+  * `None` continuation lines will start at the first column
+  * `Indent` continuation lines will line up with the indentation level of the text block
+  * `Indent +1 level` continuation lines will line up with the indentation level of the text
+    block +4 spaces.
+  * `Indent +2 levels` continuation lines will line up with the indentation level of the text
+    block +8 spaces.
 
 * `Keep at start of line` selects when image and link elements should be placed at the start of
   line when wrapping text.  
@@ -187,7 +181,7 @@ sort option is `Not Sorted`.
 
 ![Screen Shot Style Block Quotes](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BlockQuotes.png)
 
-* `First line:` selects the format to use for first line markers   
+* `First line:` selects the format to use for first line markers  
   ![Screen Shot Style Bq First Line Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BQFirstLineMarkers.png)
   * `No Change` leave as is
   * `Compact` for nested block quotes eliminate space after `>` where possible: e.g. `>>>block
@@ -211,9 +205,9 @@ sort option is `Not Sorted`.
 
 ![Screen Shot Style Definitions](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Definitions.png)
 
-Markdown Navigator recognizes both `:` and `~` as a definition prefix. 
+Markdown Navigator recognizes both `:` and `~` as a definition prefix.
 
-* `Marker:` on formatting   
+* `Marker:` on formatting  
   ![master assets faq codestyle screen shot style definition markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DefinitionMarkers.png)
 
 * `Any` leave as is
@@ -240,10 +234,11 @@ Markdown Navigator recognizes both `:` and `~` as a definition prefix.
 -->
 
 * `Renumber ordered list items` when selected ordered list items will be renumbered to reflect
-  their ordinal position within the parent list.
+  their ordinal position within the parent list. The dropdown allows selecting how to justify
+  the numeric item prefix:
+  ![ScreenShot_Style_ListAlign.png](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListAlign.png)
 
-* `Right align numeric items` when selected ordered list items will be right aligned withing the
-  parent list. :warning: GitHub will not interpret lists correctly when this option is selected.
+  :warning: GitHub will not interpret lists correctly when right justified is selected
 
 * `List spacing` how to format lists  
   ![Screen Shot Style List Spacing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListSpacing.png)
