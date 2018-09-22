@@ -65,7 +65,7 @@
   end of line will be preserved. Otherwise, they will be ignored and removed from the document.
 
 * `With soft wraps:`  
-  ![Screen Shot Style Softwrap Margin](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_SoftwrapMargin.png)
+  ![Screen Shot Style Soft wrap Margin](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_SoftwrapMargin.png)
   * `Disable`: wrapping is disabled when soft wrap mode is on
   * `Keep enabled`: wrapping is enabled when soft wrap mode is on
   * `Infinite right margin`: wrapping is enabled when soft wrap mode is on but right margin is
@@ -208,7 +208,7 @@ sort option is `Not Sorted`.
 Markdown Navigator recognizes both `:` and `~` as a definition prefix.
 
 * `Marker:` on formatting  
-  ![master assets faq codestyle screen shot style definition markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DefinitionMarkers.png)
+  ![master assets faq code style screen shot style definition markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DefinitionMarkers.png)
 
 * `Any` leave as is
 * `:` change all definition prefixes to `:`
@@ -289,7 +289,7 @@ Markdown Navigator recognizes both `:` and `~` as a definition prefix.
 
 * Code Fence `Marker` options allow you to select what characters to use for the markers and the
   minimum number of these characters.  
-  ![Codestyle Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png)
+  ![Code style Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png)
 
 * Code Fence `Space before language info` when selected will add a space between the opening
   marker and language info

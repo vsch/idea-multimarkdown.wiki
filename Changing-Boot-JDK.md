@@ -33,6 +33,6 @@ full path of the location of the JDK you want the product to use:
 The list of directories used by the IDE is operating system dependent, see
 [Directories used by the IDE to store settings, caches, plugins and logs - JetBrains Support]
 
-[Selecting the JDK version the IDE will run under]: https://intellij-support.jetbrains.com/hc/en-us/articles/206827547-Selecting-the-JDK-version-the-IDE-will-run-under
-[Directories used by the IDE to store settings, caches, plugins and logs - JetBrains Support]: https://intellij-support.jetbrains.com/hc/en-us/articles/206827437-Directories-used-by-the-IDE-to-store-settings-caches-plugins-and-logs
+[Selecting the JDK version the IDE will run under]: https://intellij-support.jetbrains.com/hc/en-us/articles/206544879-Selecting-the-JDK-version-the-IDE-will-run-under
+[Directories used by the IDE to store settings, caches, plugins and logs - JetBrains Support]: https://intellij-support.jetbrains.com/hc/en-us/articles/206544519-Directories-used-by-the-IDE-to-store-settings-caches-plugins-and-logs
 [Creating a Bundled JDK With JavaFX for OS X]: https://vladsch.com/blog/12

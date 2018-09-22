@@ -117,8 +117,9 @@ Markdown plugin IDE wide settings across projects.
     content to be refreshed. Useful when you either know the server content has changed or you
     wish to clear cache content for URLs which are no longer part of any open markdown document
     to reduce cache memory use.
-  * `0 B`: displays current cached content memory footprint in: B - bytes, KB = 1024 bytes, MB =
-    1048576 bytes. Only links with anchor refs or ones for which anchor ref completion was
+  * `0: 0 B`: displays current cached content memory footprint in the form: `links: content`,
+    with links giving the number of remote links, content given as: B - bytes, KB = 1024 bytes,
+    MB = 1048576 bytes. Only links with anchor refs or ones for which anchor ref completion was
     invoked will have their actual content cached. Link validation only stores a status whether
     the link is valid or in error, without storing returned content.
 
