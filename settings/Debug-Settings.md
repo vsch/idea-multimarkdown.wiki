@@ -21,6 +21,9 @@ Settings are found in Languages & Frameworks > Markdown > Debug:
   retrieved from the URL. Otherwise, error highlighting is only done when retrieved content
   results in error. :warning: Enabling this option will cause all remote links to flash error
   color until content is fetched.
+* `Output remote URL fetch exceptions to console`: when remote URL validation is enable,
+  enabling this option will output exception stack trace to the console. Only visible if running
+  IDE from command line or debugging plugin under IDE.
 * `Enable JavaFX Preview Script Debugging`: enables Google Chrome Dev Tools debugging for JavaFX
   WebView. See
   [JavaFX WebView debugging with Google Chrome Dev Tools](#javafx-webview-debugging-with-google-chrome-dev-tools)
