@@ -16,6 +16,14 @@ Settings are found in Languages & Frameworks > Markdown > Debug:
   enable unless you really need to see these synthesized colors names.
 * `Throw parser exceptions`: passes parser exceptions through to the IDE. Only needed for parser
   debugging.
+* `Error highlight remote URL elements until content is fetched.`: when remote URL validation is
+  enable, enabling this option will treat the remote reference as invalid until its content is
+  retrieved from the URL. Otherwise, error highlighting is only done when retrieved content
+  results in error. :warning: Enabling this option will cause all remote links to flash error
+  color until content is fetched.
+* `Output remote URL fetch exceptions to console`: when remote URL validation is enable,
+  enabling this option will output exception stack trace to the console. Only visible if running
+  IDE from command line or debugging plugin under IDE.
 * `Enable JavaFX Preview Script Debugging`: enables Google Chrome Dev Tools debugging for JavaFX
   WebView. See
   [JavaFX WebView debugging with Google Chrome Dev Tools](#javafx-webview-debugging-with-google-chrome-dev-tools)
@@ -105,13 +113,13 @@ bring up the instruction page:
 > #### Paste it into the address bar and hit <kbd>ENTER</kbd> to debug
 >
 > **If you get "This site can't be reached" error**
-> 
+>
 > * Delete the trailing **`/?#`** of the URL and Hit <kbd>ENTER</kbd>
 > * You should see the debugging tools initialized.
 > * Now paste the full URL into the address bar and hit <kbd>ENTER</kbd>
 >
 > This is only required to be done once, until you quit Chrome.
-> 
+>
 > Only the first debug session cannot use **`/?...`** query parameters after the `ws` parameter.
 
 **NOTE** Occasionally, WebView debugger and Chrome Dev Tools do get out of sync and the only way

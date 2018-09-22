@@ -4,7 +4,7 @@ and Linux, <kbd>Languages & Frameworks > Markdown > Stylesheet</kbd>
 ![Screen Shot Settings Css](https://github.com/vsch/idea-multimarkdown/raw/master/assets/images/faq/Screenshot_Stylesheet.png)
 
 * `Scheme`: color scheme to use for the HTML preview:
-  * `Applicatiohn UI`: use the same scheme default/darcula as the application UI
+  * `Application UI`: use the same scheme default/darcula as the application UI
   * `Darcula`: use the dark UI scheme
   * `Default`: use the light UI scheme
 * `Stylesheet`: the built in stylesheet to use

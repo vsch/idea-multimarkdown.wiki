@@ -26,9 +26,9 @@ Markdown plugin IDE wide settings across projects.
   :warning: Latest IDE versions can cause exceptions in the IDE paste handler. Markdown
   Navigator plugin adds its custom handler to customize markdown specific paste actions. Any
   actions not specific to markdown or occurring in non-markdown documents are passed through to
-  the IDE paste handler. If the IDE paste handler causes an exception, the IDE assumes it
-  is a plugin issue. This setting was added to allow disabling the plugin custom paste handler
-  to allow IDE caused exceptions to be properly recognized as an IDE problem, not the plugin.
+  the IDE paste handler. If the IDE paste handler causes an exception, the IDE assumes it is a
+  plugin issue. This setting was added to allow disabling the plugin custom paste handler to
+  allow IDE caused exceptions to be properly recognized as an IDE problem, not the plugin.
 
   Plugin versions 2.5.0 and later have detection of IDE caused exceptions and will offer you to
   disable paste handler customization to allow passing these exceptions to JetBrains.
@@ -62,8 +62,8 @@ Markdown plugin IDE wide settings across projects.
   * `Default`: markdown documents use IDE soft wrap setting
   * `Disabled`: markdown documents have soft wrap disabled
   * `Enabled`: markdown document have soft wrap enabled
-* `Soft wrap at right margin`: enables having the soft wrap applied at Markdown right margin
-  setting. Default for the IDE is to wrap text at the window right edge.
+  * `at right margin`: enables having the soft wrap applied at Markdown right margin setting.
+    Default for the IDE is to wrap text at the window right edge.
 * `Syntax Highlighting:`: selects type of syntax highlighter for markdown documents:
   * `Annotator`: sets external annotator for syntax highlighting. This gives the best typing
     response at the cost of a slight delay for syntax highlighting.
@@ -88,15 +88,54 @@ Markdown plugin IDE wide settings across projects.
   caret.
 * `Show heading anchor id`: enables showing heading anchor id next to the element in the text
   editor.
-* `HTML Mime Max Image Width`: sets the maximum image width for `Copy Markdown as HTML formatted
-  text` action
-* `HTML Mime Font Family`: sets the font family to use for for `Copy Markdown as HTML formatted
-  text` action. Leave blank for default.
-* `PDF Export Max Image Width`: sets the maximum image width for `Export rendered Markdown as
-  PDF` action.
-* `PDF Export Font Family`: sets the font family to use for for `Export rendered Markdown as
-  PDF` action. Use the drop down to select available fonts for PDF export.
-  * Font dropdown: shows available font families available in exported PDF documents.
+* `HTML Mime`: sets options for `Copy Markdown as HTML formatted text` action
+  * `Max Image Width`: sets the maximum image width
+  * `Font Family`: sets the font family. Leave blank for default.
+* `PDF Export`: sets the options for `Export rendered Markdown as PDF` action.
+  * `Max Image Width`: sets the maximum image width.
+  * `Font Family`: sets the font family. Use the drop down to select available fonts for PDF
+    export.
+    * Font dropdown: shows available font families available in exported PDF documents.
+* `Tab/Backtab Overrides`: options for overriding tab/backtab behavior in markdown documents
+  based on context
+  * `Table Navigation`: when enabled tab/backtab will move caret between table cells in a table
+  * `List Item Indentation`: when enabled tab/backtab will indent/unindent list items.
+* `Remote Links`: options for validation/completion of remote URL links.
+  * `Validate Links`: when enabled remote links will be validated by attempting to load remote
+    content. :information_source: If the server returns a response without an error then the URL
+    will be treated as correct. No validation for type of data is performed.
+  * `Validate Anchor Refs`: when enabled remote link anchor refs will be validated by loading
+    the page and looking for `a` or `h1` through `h6` tags with `name` or `id` attribute which
+    matches the anchor ref.
+  * `Complete Anchor Refs`: when enabled completion of remote link anchor refs will be done by
+    loading the page and showing all `name` or `id` attributes of `a` or `h1` through `h6` tags.
+  * `Minutes to cache`: how many minutes to keep cached file content, 1 to 1440. Default is 60
+    minutes. Since you can clear the cache to force validation of all remote links you can
+    safely keep this value at 60 or higher to avoid unnecessary fetching of remote link content.
+  * `Max requests`: maximum simultaneous remote link HTTP requests, 1 to 10.
+  * `Clear Cache`: clicking the button will remove all cached content, forcing all remote link
+    content to be refreshed. Useful when you either know the server content has changed or you
+    wish to clear cache content for URLs which are no longer part of any open markdown document
+    to reduce cache memory use.
+  * `0: 0 B`: displays current cached content memory footprint in the form: `links: content`,
+    with links giving the number of remote links, content given as: B - bytes, KB = 1024 bytes,
+    MB = 1048576 bytes. Only links with anchor refs or ones for which anchor ref completion was
+    invoked will have their actual content cached. Link validation only stores a status whether
+    the link is valid or in error, without storing returned content.
+
+  :information_source: If the URL file extension matches a Markdown Language extension, then
+  will download the markdown file and render it as HTML to extract anchor definitions.
+  * Special handling for GitHub links (starting with http:// or https:// followed by github.com)
+    * markdown files: If the link is to a `blob` type then will use `raw` type URL to get
+      Markdown so it can be correctly rendered as HTML to extract anchor definitions.
+    * html content:
+      * remove `user-content-` prefix from anchor refs (GitHub adds these automatically)
+      * remove `[0-9a-fA-F]{32}-[0-9a-fA-F]{40}` looking anchor ids
+  * Special handling for GitLab links (starting with http:// or https:// followed by gitlab.com)
+    * markdown files: If the link is to a `blob` type then will use `raw` type URL to get
+      Markdown so it can be correctly rendered as HTML to extract anchor definitions.
+    * html content:
+      * remove `[0-9a-fA-F]{32}-[0-9a-fA-F]{40}` looking anchor ids
 
 ### License Information
 

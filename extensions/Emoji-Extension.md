@@ -30,5 +30,4 @@ refer to [emoji-cross-reference]
 [emoji-cross-reference]: https://github.com/vsch/emoji-cross-reference
 [GitHub Emoji API]: https://api.github.com/emojis
 [Unicode Emoji List, v11.0]: https://unicode.org/emoji/charts/emoji-list.html
-[`emoji-cheat-sheet.com/public/graphics/emojis/`]: https://github.com/WebpageFX/emoji-cheat-sheet.com/tree/master/public/graphics/emojis
 
