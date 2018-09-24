@@ -50,7 +50,7 @@ destination.
 [AppCode]: http://www.jetbrains.com/objc
 [DataGrip]: https://www.jetbrains.com/datagrip
 [IntelliJ IDEA]: http://www.jetbrains.com/idea
-[JetBrains plugin page]: https://plugins.jetbrains.com/plugin?pr=&pluginId=7896
+[JetBrains plugin page]: https://plugins.jetbrains.com/plugin/7896-markdown-navigator
 [Markdown]: http://daringfireball.net/projects/markdown
 [Markdown Navigator]: http://vladsch.com/product/markdown-navigator
 [PhpStorm]: http://www.jetbrains.com/phpstorm
