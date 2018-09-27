@@ -33,7 +33,10 @@ These are GitHub supported extensions which are enabled for GitHub based profile
 Configures options for parser to modify GitHub extensions.
 
 * `ATX header space`: when set, requires a space after the opening ATX heading markers `#`.
-* `Heading ids without duplicated dashes`: when set heading ids generated from hea
+* `Heading ids without duplicated dashes`: when set heading ids generated from headings will not
+  contain duplicated `-`
+* `Heading ids lowercase non-ascii text`: when set heading ids generated from heading text will
+  convert non-ASCII alphabetic characters to lowercase.
 * `Hard wraps`: when set, line breaks in markdown source are converted to `<br>` in rendered
   HTML.
 * `Relaxed HR syntax`: when set, allows thematic breaks without a preceding blank line.
