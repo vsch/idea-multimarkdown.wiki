@@ -61,7 +61,7 @@
 | ![Editor Actions Wrap On Typing]          | Toggle wrap on typing          |                                                                                                                                                            |
 | ![Editor Actions Bold]                    | Toggle bold text               |                                                                                                                                                            |
 | ![Editor Actions Italic]                  | Toggle italic text             |                                                                                                                                                            |
-| ![Editor Actions Strike through]           | Toggle strike through text     |                                                                                                                                                            |
+| ![Editor Actions Strike through]          | Toggle strike through text     |                                                                                                                                                            |
 | ![Editor Actions Underline]               | Toggle underline/inserted text | Underline parser extension must be enabled                                                                                                                 |
 | ![Editor Actions Superscript]             | Toggle superscript text        | Superscript parser extension must be enabled                                                                                                               |
 | ![Editor Actions Subscript]               | Toggle subscript text          | Subscript parser extension must be enabled                                                                                                                 |
@@ -94,7 +94,7 @@
 | ![Editor Actions Copy HTML mime]          | Copy HTML formatted text       | Copy current selection or document as HTML formatted text that can be pasted into applications that support the format. i.e. e-mail, word processing, etc. |
 | ![Editor Actions Export Html]             | Export Rendered Html           | Export rendered HTML as per rendering profile                                                                                                              |
 | ![Editor Actions Export PDF]              | Export Markdown as PDF         | Export Markdown as PDF rendered HTML formatted text                                                                                                        |
-| ![Editor Actions Translate Document]      | Translate Document             | Translate document [Powered by Yandex.Translate](http://translate.yandex.com/)                                                                                                                                  |
+| ![Editor Actions Translate Document]      | Translate Document             | Translate document [Powered by Yandex.Translate](http://translate.yandex.com/)                                                                             |
 
 ## Live Templates
 
@@ -117,16 +117,14 @@
 | Wiki link          | `.wikilink`     | `[[]]`                                                         |
 
 &nbsp;<details><summary>**Collapsed Markdown** live template must be enabled in _Live Templates
-\> Markdown_</summary>
-Collapsed Markdown creates a collapsible markdown snippet that will be correctly rendered on
-GitHub. This Live Template comes disabled by default and must be enabled before it will be
-available for completions.<br/>
-Since the preview is updated as changes to the markdown document is made the `<details>` tags
-will be refreshed in the closed form after every update. To make it easier to work on a document
-with `<detail>` tags you should enable the `Details tag opener` scrip in Stylesheet settings so
-that these tags will be opened after every update.<br/>
-:warning: Swing browser does not support this tag and will simply render the text contained in
-this section. &nbsp;</details>
+\> Markdown_</summary> Collapsed Markdown creates a collapsible markdown snippet that will be
+correctly rendered on GitHub. This Live Template comes disabled by default and must be enabled
+before it will be available for completions.<br/> Since the preview is updated as changes to the
+markdown document is made the `<details>` tags will be refreshed in the closed form after every
+update. To make it easier to work on a document with `<detail>` tags you should enable the
+`Details tag opener` scrip in Stylesheet settings so that these tags will be opened after every
+update.<br/> :warning: Swing browser does not support this tag and will simply render the text
+contained in this section. &nbsp;</details>
 
 ### Surround Live Templates
 
@@ -443,10 +441,6 @@ To render as:
 [Editor Actions Header Level Up]: ../raw/master/resources/icons/editor_actions/Header_level_up.png
 [Editor Actions Header Toggle Type]: ../raw/master/resources/icons/editor_actions/Header_toggle_type.png
 [Editor Actions Insert Table]: ../raw/master/resources/icons/editor_actions/Insert_table.png
-[Editor Actions Insert Table Column]: ../raw/master/resources/icons/editor_actions/Insert_table_column.png
-[Editor Actions Insert Table Column Right]: ../raw/master/resources/icons/editor_actions/Insert_table_column_right.png
-[Editor Actions Move Table Column Left]: ../raw/master/resources/icons/editor_actions/Move_table_column_left.png
-[Editor Actions Move Table Column Right]: ../raw/master/resources/icons/editor_actions/Move_table_column_right.png
 [Editor Actions Insert Table Row]: ../raw/master/resources/icons/editor_actions/Insert_table_row.png
 [Editor Actions Italic]: ../raw/master/resources/icons/editor_actions/Italic.png
 [Editor Actions List Bullet Items]: ../raw/master/resources/icons/editor_actions/List_bullet_items.png
@@ -457,6 +451,8 @@ To render as:
 [Editor Actions List Tight]: ../raw/master/resources/icons/editor_actions/List_tight.png
 [Editor Actions List Toggle Item Done]: ../raw/master/resources/icons/editor_actions/List_toggle_item_done.png
 [Editor Actions List Unindent]: ../raw/master/resources/icons/editor_actions/List_unindent.png
+[Editor Actions Move Table Column Left]: ../raw/master/resources/icons/editor_actions/Move_table_column_left.png
+[Editor Actions Move Table Column Right]: ../raw/master/resources/icons/editor_actions/Move_table_column_right.png
 [Editor Actions Quote Add]: ../raw/master/resources/icons/editor_actions/Quote_add.png
 [Editor Actions Quote Remove]: ../raw/master/resources/icons/editor_actions/Quote_remove.png
 [Editor Actions Reformat Document]: ../raw/master/resources/icons/editor_actions/Reformat_document.png
@@ -464,8 +460,8 @@ To render as:
 [Editor Actions Strike through]: ../raw/master/resources/icons/editor_actions/Strike_through.png
 [Editor Actions Subscript]: ../raw/master/resources/icons/editor_actions/Subscript.png
 [Editor Actions Superscript]: ../raw/master/resources/icons/editor_actions/Superscript.png
-[Editor Actions Underline]: ../raw/master/resources/icons/editor_actions/Underline.png
 [Editor Actions Translate Document]: ../raw/master/resources/icons/editor_actions/Yandex_document.png
+[Editor Actions Underline]: ../raw/master/resources/icons/editor_actions/Underline.png
 [Editor Actions Wrap On Typing]: ../raw/master/resources/icons/editor_actions/Wrap_on_typing.png
 [Editor only]: ../raw/master/resources/icons/layout/Editor_only.png
 [Editor Preview]: ../raw/master/resources/icons/layout/Editor_preview.png
@@ -477,5 +473,7 @@ To render as:
 [Preview Only]: ../raw/master/resources/icons/layout/Preview_only.png
 [Print preview]: ../raw/master/resources/icons/layout/Print_preview.png
 [Toggle Editor Preview]: ../raw/master/resources/icons/layout/Toggle_editor_preview.png
+[Editor Actions Insert Table Column]: ../raw/master/resources/icons/editor_actions/Insert_table_column.png
+[Editor Actions Insert Table Column Right]: ../raw/master/resources/icons/editor_actions/Insert_table_column_right.png
 [html_mime_default.css]: ../blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 
