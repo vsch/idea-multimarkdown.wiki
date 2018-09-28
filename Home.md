@@ -46,17 +46,18 @@ destination.
 - [[IDE Crashes or Hangs After New Version of the Plugin Is Installed|Troubleshooting Common Problems#ide-crashes-or-hangs-after-new-version-of-the-plugin-is-installed]]
 - [[Links do not work and Images do not show on GitHub|Troubleshooting Common Problems#links-do-not-work-and-images-do-not-show-on-github]]
 
-[Android Studio]: http://developer.android.com/sdk/installing/studio.html
+[Android Studio]: https://developer.android.com/sdk/installing/studio.html
 [AppCode]: http://www.jetbrains.com/objc
 [DataGrip]: https://www.jetbrains.com/datagrip
+[flexmark-java]: https://github.com/vsch/flexmark-java
 [IntelliJ IDEA]: http://www.jetbrains.com/idea
 [JetBrains plugin page]: https://plugins.jetbrains.com/plugin/7896-markdown-navigator
-[Markdown]: http://daringfireball.net/projects/markdown
+[Markdown]: https://daringfireball.net/projects/markdown
 [Markdown Navigator]: http://vladsch.com/product/markdown-navigator
 [PhpStorm]: http://www.jetbrains.com/phpstorm
 [PyCharm]: http://www.jetbrains.com/pycharm
 [RubyMine]: http://www.jetbrains.com/ruby
 [WebStorm]: http://www.jetbrains.com/webstorm
-[flexmark-java]: https://github.com/vsch/flexmark-java
 [pegdown]: http://pegdown.org
 [sirthias]: https://github.com/sirthias
+

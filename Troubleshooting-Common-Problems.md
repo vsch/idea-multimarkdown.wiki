@@ -121,7 +121,7 @@ There are a few reasons images may show in preview but not on GitHub:
    manually or as a `Before Commit` check for painless detection and correction of git/file
    system case mismatches.
 
-[GFM]: https://plugins.jetbrains.com/plugin/7701?pr=
+[GFM]: https://plugins.jetbrains.com/plugin/7701-gfm
 [Git File Case Fixer Plugin]: https://plugins.jetbrains.com/plugin/10533-git-file-case-fixer
 [Fixer_icon]: https://github.com/vsch/git-file-case-fixer/raw/master/resources/icons/Fixer_icon.png
 
