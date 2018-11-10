@@ -120,9 +120,16 @@ parsing
 Additional extensions which can be used to extend the functionality available in markdown
 documents:
 
-* `Jekyll Front Matter`: parses Jekyll Front matter block at the start of the document.
+* `Jekyll Front Matter`: parses Jekyll Front matter block at the start of the document and
+  enables `{% include "includedFile" %}` processing. The included file path should be relative
+  to the projects `_includes/` directory and only files in it will be resolved or be available
+  in completion list.
 * `GitBook compatibility mode`: changes how links are processed to be compatible with GitBook
   encoding.
+
+  :information_source: This also changes the processing of `{% include "includedFile" %}`. GitLab
+  uses page relative path for the included file. Jekyll uses a path relative to the project's
+  `_includes/` directory.
 * `GitLab Flavoured Markdown`: Adds
   [GitLab Flavoured Markdown](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md)
   parsing and rendering functionality
@@ -139,9 +146,11 @@ documents:
     [GFM: Videos](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos)
 * `GitLab math (Katex)`: enables math extension. If `GitLab Flavoured Markdown` is selected this
   is automatically enabled. Otherwise can be selected separately from `GitLab` extensions above.
-* `GitLab charts (Mermaid)`: enables charts extension. if `GitLab Flavoured Markdown` is selected this is automatically
-  enabled. Otherwise can be selected separately from `GitLab` extensions above.
-* `Macros`: enables macro extension. Used to define and then expand macros as inline macro reference element. [[Macros Extension]]
+* `GitLab charts (Mermaid)`: enables charts extension. if `GitLab Flavoured Markdown` is
+  selected this is automatically enabled. Otherwise can be selected separately from `GitLab`
+  extensions above.
+* `Macros`: enables macro extension. Used to define and then expand macros as inline macro
+  reference element. [[Macros Extension]]
 
 [Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
 [flexmark-java]: https://github.com/vsch/flexmark-java
