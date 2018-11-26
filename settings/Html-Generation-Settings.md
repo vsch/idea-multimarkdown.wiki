@@ -1,5 +1,5 @@
 HTML customization settings are found in Markdown Navigator preferences in HTML Generator
-section. 
+section.
 
 ![Screen Shot Settings Html](../raw/master/assets/images/faq/Screenshot_Html.png)
 
@@ -12,8 +12,10 @@ section.
 * `Add query suffix to URI when image changes`, when selected adds an integer query param which
   is incremented when an image file in the project changes. Needed by JavaFX WebView browser to
   overcome it caching an image and not updating it when the file changes.
+* `No <p> tags, use <br> to separate paragraphs`, when selected, text will not be wrapped in
+  `<p>` tags and `<br>` will be used for paragraph separation.
 
-* Text editor boxes let you insert custom HTML code in a
+* Text editor boxes let you insert custom HTML code for a
   particular point in the generated HTML. The location of the insertion is shown in the form to
   make it easier to see where the text will be inserted in the HTML document.
 

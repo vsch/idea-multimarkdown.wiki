@@ -21,11 +21,15 @@ saved.
 * `Parent Dir` - contains the path prefix to be removed from the Markdown file. The remaining
 part of the path will be appended to the `Target Dir` text to result in the final exported HTML
 file path.
-* `Target Dir` - path where generated HTML will be exported. The path structure after the
-  `Parent Dir` will be preserved.
-* `Target Ext` - if selected then the extension for the exported file will be taken from the
-  text box, otherwise `.html` will be used. If the provided text does not contain a `.` then the
-  resulting file name will have the provided text as suffix and the file will have no extension.
+* `Target Dir` - path where generated HTML will be exported.
+  * Target path options dropdown:
+    * `Add path relative to parent` The path structure after the `Parent Dir` will be preserved.
+    * `Add path relative to project` The path structure after the project root directory will be
+      preserved.
+    * `Add file name only` No path will be preserved and only the file name will be used.
+  * `Target Ext` - if selected then the extension for the exported file will be taken from the
+    text box, otherwise `.html` will be used. If the provided text does not contain a `.` then the
+    resulting file name will have the provided text as suffix and the file will have no extension.
 * `Export HTML on save` - if selected then the file's HTML will be exported every time the file
   is saved.
 * `Plain HTML` - use the HTML as generated for the unmodified HTML text view
@@ -43,6 +47,7 @@ file path.
   include and linked stylesheets or java script tags.
 * `Link to exported HTML` - for links to other exported markdown files, change link to relative
   addressing and target the exported HTML file
+* `Default link format` - specify link format when **not using** `Link to exported HTML` option
 * `CSS Dir` - If selected then the directory where linked style sheet files should be copied.
   Otherwise, same as `Target Dir` + `/css`.
 * `Script Dir` - If selected then the directory where linked script files should be copied.

@@ -88,6 +88,8 @@ Markdown plugin IDE wide settings across projects.
   caret.
 * `Show heading anchor id`: enables showing heading anchor id next to the element in the text
   editor.
+* `Simple Structure View`: changes structure view to hierarchical headings without all other
+  sections.
 * `HTML Mime`: sets options for `Copy Markdown as HTML formatted text` action
   * `Max Image Width`: sets the maximum image width
   * `Font Family`: sets the font family. Leave blank for default.
