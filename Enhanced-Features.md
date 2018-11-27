@@ -253,6 +253,11 @@ Add Highlight shape to draw attention to an area (Highlight tab) options:
 `When Pasting On` link element handling options allow selecting action based on which part of a
 link the image is pasted.
 
+:information_source: Selecting `Use mouse selection only for highlight` will allow defining the
+highlight dimensions by drag/selecting in the preview image regardless of whether `Image` or
+`Highlight` tab is selected. When this options is not selected, in `Image` tab, drag selection
+will select the cropping area and in `Highlight` tab will select the highlight dimensions.
+
 ### Modifying an Image
 
 An existing image link can be modified by using the `Copy/Modify` intention on an image link:
