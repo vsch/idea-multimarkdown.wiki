@@ -14,6 +14,7 @@
     - [Auto-format table](#auto-format-table)
 - [Copy/Paste](#copypaste)
     - [Paste Image](#paste-image)
+    - [Modifying an Image](#modifying-an-image)
 - [Markdown Export and Conversion](#markdown-export-and-conversion)
     - [Copy Markdown to HTML formatted text](#copy-markdown-to-html-formatted-text)
     - [Export Markdown to PDF](#export-markdown-to-pdf)
@@ -221,13 +222,54 @@ Links and link references will also be adjusted to reflect the change in the sou
 file. The destination link address format will be changed to absolute URL format if the
 destination file link cannot be resolved in the original link format.
 
+You can also paste files which will convert them to links. In the case of image files these will
+be converted to image links.
+
 ### Paste Image
 
-Optionally, pasting an image or file into a markdown document will automatically convert it to a
-link. For images the link format can be `Base64 Encoded` which will insert a base64 encoded
-embedded image.
+Optionally, pasting an image (or an image file while holding the copy modifier key) into a
+markdown document will automatically convert it to a link. For images the link format can be
+`Base64 Encoded` which will insert a base64 encoded embedded image instead of saving it to a
+file.
+
+Image Processing options (Image tab) include:
+* Crop
+* Scale
+* Round Corners
+* Border
+* Make a color transparent, with color range tolerance
+* Add Highlight
 
 ![ScreenShot_PasteImage_sm.png](../raw/master/assets/images/faq/ScreenShot_PasteImage_sm.png)
+
+Add Highlight shape to draw attention to an area (Highlight tab) options:
+* Round Corners
+* Border
+* Inner fill with optional transparency
+* Outer fill with optional transparency
+
+![ScreenShot_PasteImage_sm_h.png](../raw/master/assets/images/faq/ScreenShot_PasteImage_sm_h.png)
+
+`When Pasting On` link element handling options allow selecting action based on which part of a
+link the image is pasted.
+
+:information_source: Selecting `Use mouse selection only for highlight` will allow defining the
+highlight dimensions by drag/selecting in the preview image regardless of whether `Image` or
+`Highlight` tab is selected. When this options is not selected, in `Image` tab, drag selection
+will select the cropping area and in `Highlight` tab will select the highlight dimensions.
+
+### Modifying an Image
+
+An existing image link can be modified by using the `Copy/Modify` intention on an image link:
+
+![ScreenShot_CopyModify_ImageIntention.png](../raw/master/assets/images/faq/ScreenShot_CpModImageIntention.png)
+
+The same options for modifying an image are available as when pasting an image. If you leave the
+file name the same then the file content will be replaced. Changing the file file will save the
+modified image in a new file and change the link to point to the new file.
+
+:information_source: image links to non-local image files will be downloaded for modification
+and local storage.
 
 ## Markdown Export and Conversion
 
