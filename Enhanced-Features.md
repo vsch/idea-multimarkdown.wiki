@@ -232,28 +232,32 @@ markdown document will automatically convert it to a link. For images the link f
 `Base64 Encoded` which will insert a base64 encoded embedded image instead of saving it to a
 file.
 
-![ScreenShot_PasteImage_sm.png](../raw/master/assets/images/faq/ScreenShot_PasteImage_sm.png)
-
-Processing options include:
+Image Processing options (Image tab) include:
 * Crop
 * Scale
 * Round Corners
 * Border
 * Make a color transparent, with color range tolerance
-* Add highlight shape to draw attention to an area, with options for:
-  * Round Corners 
-  * Border
-  * Inner fill with optional transparency
-  * Outer fill with optional transparency
+* Add Highlight
 
-Link element handling options allow selecting action based on which part of a link the image is
-pasted.
+![ScreenShot_PasteImage_sm.png](../raw/master/assets/images/faq/ScreenShot_PasteImage_sm.png)
+
+Add Highlight shape to draw attention to an area (Highlight tab) options:
+* Round Corners
+* Border
+* Inner fill with optional transparency
+* Outer fill with optional transparency
+
+![ScreenShot_PasteImage_sm_h.png](../raw/master/assets/images/faq/ScreenShot_PasteImage_sm_h.png)
+
+`When Pasting On` link element handling options allow selecting action based on which part of a
+link the image is pasted.
 
 ### Modifying an Image
 
 An existing image link can be modified by using the `Copy/Modify` intention on an image link:
 
-![ScreenShot_CopyModify_ImageIntention.png](../raw/master/assets/images/faq/ScreenShot_CopyModify_ImageIntention.png)
+![ScreenShot_CopyModify_ImageIntention.png](../raw/master/assets/images/faq/ScreenShot_CpModImageIntention.png)
 
 The same options for modifying an image are available as when pasting an image. If you leave the
 file name the same then the file content will be replaced. Changing the file file will save the
