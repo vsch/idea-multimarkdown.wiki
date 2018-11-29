@@ -240,15 +240,13 @@ Image Processing options (Image tab) include:
 * Make a color transparent, with color range tolerance
 * Add Highlight
 
-![ScreenShot_PasteImage_sm.png](../raw/master/assets/images/faq/ScreenShot_PasteImage_sm.png)
-
 Add Highlight shape to draw attention to an area (Highlight tab) options:
 * Round Corners
 * Border
 * Inner fill with optional transparency
 * Outer fill with optional transparency
 
-![ScreenShot_PasteImage_sm_h.png](../raw/master/assets/images/faq/ScreenShot_PasteImage_sm_h.png)
+![ImagePaste.gif](../raw/master/assets/images/noload/ImagePaste.gif) 
 
 `When Pasting On` link element handling options allow selecting action based on which part of a
 link the image is pasted.
