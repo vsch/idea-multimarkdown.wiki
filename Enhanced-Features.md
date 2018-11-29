@@ -328,8 +328,7 @@ content with minimal additional markup.
 
 Syntax and details described in [[Admonition Extension]]
 
-<img src="https://github.com/vsch/idea-multimarkdown/wiki/img/AdmonitionExample.png"
-alt="AdmonitionExample.png" height="800"/>
+<img src="https://github.com/vsch/idea-multimarkdown/wiki/img/AdmonitionExample.png" alt="AdmonitionExample.png" height="800"/>
 
 ### Attributes Extension
 
