@@ -2,19 +2,19 @@
 
 ### Table of Contents
 - [Editor > Code Style > Markdown](#editor--code-style--markdown)
-- [General Options](#general-options)
-- [Text Formatting](#text-formatting)
-- [Arrange Elements](#arrange-elements)
-- [Attributes](#attributes)
-- [Header Options](#header-options)
-    - [Atx Headers](#atx-headers)
-    - [Setext Headers](#setext-headers)
-- [Block Quote Options](#block-quote-options)
-- [Definition Options](#definition-options)
-- [List Item Options](#list-item-options)
-- [Code Fence and Verbatim Options](#code-fence-and-verbatim-options)
-- [Table of Contents Options](#table-of-contents-options)
-- [Table Options](#table-options)
+- [Document](#document)
+- [Wrapping](#wrapping)
+- [Block Quotes](#block-quotes)
+- [Code](#code)
+- [Headings](#headings)
+    - [Atx Headings](#atx-headings)
+    - [Setext Headings](#setext-headings)
+- [Lists](#lists)
+    - [List Items](#list-items)
+    - [Definition Lists](#definition-lists)
+- [Tables](#tables)
+- [Table of Contents](#table-of-contents)
+- [Arrangement](#arrangement)
 
 
 * * *
@@ -23,7 +23,7 @@
 
 ![Screen Shot Code Style](../raw/master/assets/images/faq/Screenshot_CodeStyle.png)
 
-## General Options
+## Document
 
 ![Screen Shot Style General](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_General.png)
 
@@ -55,7 +55,7 @@
 
 * Flexmark Example: treatment of trailing spaces in flexmark-java spec example
 
-## Text Formatting
+## Wrapping
 
 ![Screen Shot Style Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Text.png)
 
@@ -90,94 +90,7 @@
     section
   * `All files` keep elements at start of line in all files.
 
-## Arrange Elements
-
-![Screen Shot Style Arrange](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Arrange.png)
-
-Select how you want to arrange elements whose placement in the document does not affect the
-final rendering of HTML: abbreviations, footnotes, link references and enumerated references. In
-all cases the ordering of the elements of the same type, relative to each other is preserved if
-sort option is `Not Sorted`.  
-![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Placement.png)
-
-* `No Change` leave the elements where they are
-* `Document Top` move all elements to the top of the document
-* `Group With First` group all elements with the first such element in the document
-* `Group With Last` group all elements with the first such element in the document
-* `Document Bottom` move all elements to the bottom of the document
-
-![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_PlacementSort.png)
-
-* `Not Sorted` leave the elements in the same relative order
-* `Sorted` elements are sorted by their reference id
-* `Sorted, unused last` used and unused elements are grouped then sorted by their id within the
-  group.
-
-## Attributes
-
-![Screen Shot Style Headers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Attributes.png)
-
-* `Space inside braces`  
-  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
-  * `No Change` leave as is
-  * `Add` add spaces after `{` and before `}`
-  * `Remove` remove space after `{` and before `}`.
-
-* `Equal sign spaces`  
-  ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
-  * `No Change` leave as is
-  * `Add` add spaces around `=`
-  * `Remove`, remove spaces from around `=`
-
-* `Value quotes`  
-  ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AttributeValueQuotes.png)
-  * `No Change` leave as is
-  * `None, single, double` no quotes if value has no spaces or quotes, single quoted if has no
-    single quotes or has double quotes in it, use double quotes as last resort.
-  * `None, double, single` no quotes if value has no spaces or quotes, double quoted if has no
-    double quotes or has single quotes in it, use single quotes as last resort.
-  * `Single, double` single quoted if has no single quotes or has double quotes in it, use
-    double quotes as last resort.
-  * `Double, single` double quoted if has no double quotes or has single quotes in it, use
-    single quotes as last resort.
-  * `Single` single quoted.
-  * `Double, single` double quoted.
-
-## Header Options
-
-![Screen Shot Style Headers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Headers.png)
-
-### Atx Headers
-
-* `Trailing Markers`  
-  ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AtxTrailingMarkers.png)
-  * `No Change` leave as is
-  * `Add` always add matching trailing `#` at end of header text
-  * `Equalize`, if trailing `#` are present then equalize their number to the header's leading
-    `#`'s
-  * `Remove`, always remove trailing `#`
-
-* `Space after marker`  
-  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
-  * `No Change` leave as is
-  * `Add` add space after `#`
-  * `Remove` remove space after `#`. To allow headers without the space after the `#` you need
-    to have the `Atx Header Space` parser option disabled
-
-* `on edit` if selected the `Trailing Markers` option will be applied when the header text is
-  modified by typing or BACKSPACE
-
-* `on ENTER` if selected the `Trailing Markers` option will be applied when ENTER key is used
-
-### Setext Headers
-
-* `Equalize marker` will equalize the marker to the length of the heading text
-* `on edit` if `Equalize marker` is selected enabling this option will also equalize the marker
-  when the header text is edited via typing or BACKSPACE
-* `on ENTER` if `Equalize marker` is selected enabling this option will also equalize the marker
-  when ENTER is hit on the text line or the marker line of the header.
-
-## Block Quote Options
+## Block Quotes
 
 ![Screen Shot Style Block Quotes](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_BlockQuotes.png)
 
@@ -201,21 +114,66 @@ sort option is `Not Sorted`.
   * `Spaced` always place a space after every `>`. e.g. `> > > block quoted text`
   * `Remove` remove block quote prefix from the continuation lines of a block
 
-## Definition Options
+## Code
 
-![Screen Shot Style Definitions](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Definitions.png)
+![Screen Shot Style Verbatim](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Verbatim.png)
 
-Markdown Navigator recognizes both `:` and `~` as a definition prefix.
+* Fenced Code 
+  * `Marker` options allow you to select what characters to use for the markers and the
+    minimum number of these characters.  
+    ![Code style Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png)
 
-* `Marker:` on formatting  
-  ![master assets faq code style screen shot style definition markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DefinitionMarkers.png)
+  * `Space before language info` when selected will add a space between the opening
+    marker and language info
 
-* `Any` leave as is
-* `:` change all definition prefixes to `:`
-* `~` change all definition prefixes to `~`
-* 
+  * `Match closing marker to opening marker` when selected will make the closing marker
+    use the same characters as the opening marker
 
-## List Item Options
+  * `Minimize Code Indent` when selected will remove extra indentation from the
+    contents of the code fence
+
+* Indented Code 
+
+  * `Minimize Code Indent` when selected will remove extra indentation from the
+    contents of the verbatim block
+
+## Headings
+
+![Screen Shot Style Headers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Headers.png)
+
+### Atx Headings
+
+* `Trailing Markers`  
+  ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AtxTrailingMarkers.png)
+  * `No Change` leave as is
+  * `Add` always add matching trailing `#` at end of header text
+  * `Equalize`, if trailing `#` are present then equalize their number to the header's leading
+    `#`'s
+  * `Remove`, always remove trailing `#`
+
+* `Space after marker`  
+  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
+  * `No Change` leave as is
+  * `Add` add space after `#`
+  * `Remove` remove space after `#`. To allow headers without the space after the `#` you need
+    to have the `Atx Header Space` parser option disabled
+
+* `on edit` if selected the `Trailing Markers` option will be applied when the header text is
+  modified by typing or BACKSPACE
+
+* `on ENTER` if selected the `Trailing Markers` option will be applied when ENTER key is used
+
+### Setext Headings
+
+* `Equalize marker` will equalize the marker to the length of the heading text
+* `on edit` if `Equalize marker` is selected enabling this option will also equalize the marker
+  when the header text is edited via typing or BACKSPACE
+* `on ENTER` if `Equalize marker` is selected enabling this option will also equalize the marker
+  when ENTER is hit on the text line or the marker line of the header.
+
+## Lists
+
+### List Items
 
 ![Screen Shot Style List Items](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListItems.png)
 
@@ -283,27 +241,64 @@ Markdown Navigator recognizes both `:` and `~` as a definition prefix.
 * `Remove empty on ENTER` when selected an empty list item will be removed when ENTER is used on
   the line containing the item.
 
-## Code Fence and Verbatim Options
+### Definition Lists
 
-![Screen Shot Style Verbatim](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Verbatim.png)
+![Screen Shot Style Definitions](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Definitions.png)
 
-* Code Fence `Marker` options allow you to select what characters to use for the markers and the
-  minimum number of these characters.  
-  ![Code style Screen Shot Style Code Fence Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_CodeFenceMarkers.png)
+Markdown Navigator recognizes both `:` and `~` as a definition prefix.
 
-* Code Fence `Space before language info` when selected will add a space between the opening
-  marker and language info
+* `Marker:` on formatting  
+  ![master assets faq code style screen shot style definition markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DefinitionMarkers.png)
 
-* Code Fence `Match closing marker to opening marker` when selected will make the closing marker
-  use the same characters as the opening marker
+* `Any` leave as is
+* `:` change all definition prefixes to `:`
+* `~` change all definition prefixes to `~`
+* 
 
-* Code Fence `Minimize Code Indent` when selected will remove extra indentation from the
-  contents of the code fence
+## Tables
 
-* Verbatim `Minimize Code Indent` when selected will remove extra indentation from the contents
-  of the verbatim block
+![Screen Shot Style Tables](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Tables.png)
 
-## Table of Contents Options
+* `Auto-format on typing` when selected will format table when typing or using BACKSPACE inside
+  table
+
+* `Auto-format on editing separator line` when selected will auto-format table when the
+  separator line is modified by typing or using BACKSPACE
+
+* `Leading and trailing pipes` when selected leading and trailing `|` characters are added to
+  the table row. Note that this option can only be turned off if `Auto-format on typing` is
+  disabled.
+
+* `Add Missing Columns` when selected will fill out missing columns so that all rows have equal
+  number of columns.
+
+* `Space around |` when selected will put spaces around column separator and lead/trailing `|`
+
+* `Left Align Marker`, option on how to treat the optional left alignment marker  
+  ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
+  * `No Change` leave as is
+  * `Add` add if it is missing and the column is left aligned
+  * `Remove` remove if the column is left aligned
+
+* `Align columns` when selected will use spaces to pad columns to equal width on every row
+
+* `Apply column alignment` when selected will apply column alignment to column text
+
+* `Trim cell text` when selected will trim table cell text. Only enabled if `Align columns` is
+  disabled.
+
+* `On ENTER` `add row` when enabled will add an empty row when ENTER is used within a table
+
+* `On BACKSPACE delete empty`
+  * 'row' when enabled using BACKSPACE in an empty row or one that becomes empty after the
+    BACKSPACE operation will delete the row
+  * 'column' when enabled using BACKSPACE in an empty column or one that becomes empty after the
+    BACKSPACE operation will delete the column
+
+  :exclamation: Deleting a row has priority over deleting a column. If in a single BACKSPACE
+  operation both the row and column are empty or become empty then the **row** will be deleted.
+
+## Table of Contents
 
 ![Screen Shot Style Tables](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_TOC.png)
 
@@ -350,46 +345,58 @@ element is allowed. When enabled the generated TOC contents will insert a blank 
 element and the generated contents. This option is recommended for greatest compatibility with
 all markdown parsers.
 
-## Table Options
+## Arrangement
 
-![Screen Shot Style Tables](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Tables.png)
+![Screen Shot Style Arrange](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Arrange.png)
 
-* `Auto-format on typing` when selected will format table when typing or using BACKSPACE inside
-  table
+Select how you want to arrange elements whose placement in the document does not affect the
+final rendering of HTML: abbreviations, footnotes, link references and enumerated references. In
+all cases the ordering of the elements of the same type, relative to each other is preserved if
+sort option is `Not Sorted`.  
+![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Placement.png)
 
-* `Auto-format on editing separator line` when selected will auto-format table when the
-  separator line is modified by typing or using BACKSPACE
+* `No Change` leave the elements where they are
+* `Document Top` move all elements to the top of the document
+* `Group With First` group all elements with the first such element in the document
+* `Group With Last` group all elements with the first such element in the document
+* `Document Bottom` move all elements to the bottom of the document
 
-* `Leading and trailing pipes` when selected leading and trailing `|` characters are added to
-  the table row. Note that this option can only be turned off if `Auto-format on typing` is
-  disabled.
+![Screen Shot Style Placement](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_PlacementSort.png)
 
-* `Add Missing Columns` when selected will fill out missing columns so that all rows have equal
-  number of columns.
+* `Not Sorted` leave the elements in the same relative order
+* `Sorted` elements are sorted by their reference id
+* `Sorted, unused last` used and unused elements are grouped then sorted by their id within the
+  group.
 
-* `Space around |` when selected will put spaces around column separator and lead/trailing `|`
+<!--
+## Attributes
 
-* `Left Align Marker`, option on how to treat the optional left alignment marker  
+![Screen Shot Style Headers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Attributes.png)
+
+* `Space inside braces`  
   ![Screen Shot Style Discretionary Text](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
   * `No Change` leave as is
-  * `Add` add if it is missing and the column is left aligned
-  * `Remove` remove if the column is left aligned
+  * `Add` add spaces after `{` and before `}`
+  * `Remove` remove space after `{` and before `}`.
 
-* `Align columns` when selected will use spaces to pad columns to equal width on every row
+* `Equal sign spaces`  
+  ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_DiscretionaryText.png)
+  * `No Change` leave as is
+  * `Add` add spaces around `=`
+  * `Remove`, remove spaces from around `=`
 
-* `Apply column alignment` when selected will apply column alignment to column text
-
-* `Trim cell text` when selected will trim table cell text. Only enabled if `Align columns` is
-  disabled.
-
-* `On ENTER` `add row` when enabled will add an empty row when ENTER is used within a table
-
-* `On BACKSPACE delete empty`
-  * 'row' when enabled using BACKSPACE in an empty row or one that becomes empty after the
-    BACKSPACE operation will delete the row
-  * 'column' when enabled using BACKSPACE in an empty column or one that becomes empty after the
-    BACKSPACE operation will delete the column
-
-  :exclamation: Deleting a row has priority over deleting a column. If in a single BACKSPACE
-  operation both the row and column are empty or become empty then the **row** will be deleted.
+* `Value quotes`  
+  ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AttributeValueQuotes.png)
+  * `No Change` leave as is
+  * `None, single, double` no quotes if value has no spaces or quotes, single quoted if has no
+    single quotes or has double quotes in it, use double quotes as last resort.
+  * `None, double, single` no quotes if value has no spaces or quotes, double quoted if has no
+    double quotes or has single quotes in it, use single quotes as last resort.
+  * `Single, double` single quoted if has no single quotes or has double quotes in it, use
+    double quotes as last resort.
+  * `Double, single` double quoted if has no double quotes or has single quotes in it, use
+    single quotes as last resort.
+  * `Single` single quoted.
+  * `Double, single` double quoted.
+-->
 
