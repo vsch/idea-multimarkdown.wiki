@@ -198,6 +198,10 @@
 
   :warning: GitHub will not interpret lists correctly when right justified is selected
 
+  * `Always start first items from 1` when selected will reset the ordered list item to 1.
+    Otherwise the first item ordinal will be left as is. :information_source: CommonMark
+    supports lists starting with ordinal other than 1, this option will reset the ordinal number
+    and in effect not use the CommonMark list numbering start feature.
 * `List spacing` how to format lists  
   ![Screen Shot Style List Spacing](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_ListSpacing.png)
   * `No Change` controlled by blank lines between items

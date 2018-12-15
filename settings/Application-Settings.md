@@ -1,5 +1,9 @@
 Markdown plugin IDE wide settings across projects.
 
+In release 2.8.0 many of settings previously found in this pane were moved to
+[[Editor Settings]], if you have an earlier version and do not see a setting in this page please
+check [[Editor Settings]]. 
+
 ![Screenshot Main Unlicensed](../raw/master/assets/images/faq/Screenshot_Main_unlicensed.png)
 
 * `Check updates for:`: selection the plugin update chanel to monitor for updates
