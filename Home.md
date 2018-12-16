@@ -24,18 +24,24 @@ destination.
 
 #### Table of Contents
 
-[[Installation]]  
-[[Document Format Settings]]  
-[[Parser Settings]]  
-[[Adding Table of Contents|Table of Contents Extension]]  
-[[Adding GitHub Wiki to IntelliJ Project]]  
-[[Customizing HTML Preview]]  
-[[Custom Rendering Profiles|Rendering Profiles Settings]]  
-[[Html Export Settings]]  
-[[Modifying Link Processing|Link Map Settings]]  
-[[Changing Boot JDK]]  
-[[Frequently Asked Questions]]  
-[[Screenshots]]
+- [[Installation]]  
+- [[Document Format Settings]]  
+- [[Adding Table of Contents|Table of Contents Extension]]  
+- [[Adding GitHub Wiki to IntelliJ Project]]  
+- [[Customizing HTML Preview]]  
+- [[Changing Boot JDK]]  
+- [[Plugin Settings|Application Settings]]
+  - [[Editor Settings]] 
+  - [[Preview Settings]]  
+  - [[Parser Settings]]  
+  - [[Stylesheet Settings]]  
+  - [[Html Generation Settings]]  
+  - [[Html Export Settings]]  
+  - [[Modifying Link Processing|Link Map Settings]]  
+  - [[Custom Rendering Profiles|Rendering Profiles Settings]]  
+  - [[Experimental and Internal Tweaks|Debug Settings]]
+- [[Frequently Asked Questions]]  
+- [[Screenshots]]
 
 ### Troubleshooting Common Problems
 
