@@ -4,7 +4,6 @@ Editor Settings are used to configure the markdown text editor
 
 :information_source: These settings were in [[Application Settings]] prior to version 2.8.0
 
-
 ### Editor Settings
 
 * `Vertical Text/Preview Split`: enables editor/preview split vertical orientation, placing the
@@ -31,18 +30,35 @@ Editor Settings are used to configure the markdown text editor
 * `Syntax Highlighting:`: selects type of syntax highlighter for markdown documents:
   * `Annotator`: sets external annotator for syntax highlighting. This gives the best typing
     response at the cost of a slight delay for syntax highlighting.
+
   * `Lexer`: set the syntax annotation to be performed during file lexer processing. This
     setting results in fastest syntax highlighting updates at the cost of slower typing
     response.
   * `None`: syntax highlighting will be disabled for markdown documents.
+
+  :information_source: Markdown does not lend itself to being syntax highlighted with a lexer
+  because its elements are highly context dependent. The plugin implementation overcomes this by
+  always parsing the markdown source and using the parse tree to create lexemes for the "lexer"
+  so the IDE works as is expected. There are limitations, mostly caused by IDE optimizations
+  which re-parse only a portion of the file when it is edited. For most languages this works but
+  for markdown can result in the wrong syntax highlighting being displayed as the file is
+  edited. Therefore `Annotator` is the default and recommended syntax highlighting option to
+  use.
+
+  Read-only editors, opened for VCS revisions and repository versions of a file, do not have an
+  annotation phase so can never syntax highlight the contents if `Annotator` syntax highlighting
+  is selected. Version EAP 2.7.0.18 and later implement syntax highlighter substitution for
+  read-only markdown editors to force their highlighting to always be using the `Lexer` option.
 * `Full highlighter attributes`, when selected combination of inline attributes will be created
   to allow for overlays in style. Turn off to reduce number of highlight attributes used by the
-  plugin. :exclamation: Change of this setting requires IDE restart.
+  plugin.
+
+  :warning: Change of this setting requires IDE restart for which you will be prompted after
+  closing the settings dialog.
 * `Show breadcrumb text`: enables showing bread crumbs for markdown documents with maximum of
   specified characters for the element.
 * `Show heading anchor id`: enables showing heading anchor id next to the element in the text
   editor.
-
 
 ### Language Injections
 
@@ -72,6 +88,9 @@ Editor Settings are used to configure the markdown text editor
   the IDE paste handler. If the IDE paste handler causes an exception, the IDE assumes it is a
   plugin issue. This setting was added to allow disabling the plugin custom paste handler to
   allow IDE caused exceptions to be properly recognized as an IDE problem, not the plugin.
+
+  :warning: Change of this setting requires IDE restart for which you will be prompted after
+  closing the settings dialog.
 
   Plugin versions 2.5.0 and later have detection of IDE caused exceptions and will offer you to
   disable paste handler customization to allow passing these exceptions to JetBrains.
