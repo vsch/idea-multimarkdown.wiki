@@ -7,7 +7,7 @@
 - [Block Quotes](#block-quotes)
 - [Code](#code)
 - [Headings](#headings)
-    - [Atx Headings](#atx-headings)
+    - [ATX Headings](#atx-headings)
     - [Setext Headings](#setext-headings)
 - [Lists](#lists)
     - [List Items](#list-items)
@@ -141,7 +141,13 @@
 
 ![Screen Shot Style Headers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_Headers.png)
 
-### Atx Headings
+* `Heading Style`  
+  ![ScreenShot_Style_HeadingStyle.png](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_HeadingStyle.png)
+  * `No Change` leave heading styles as they are 
+  * `ATX` change all headings to Setext style
+  * `Setext` change ATX headings level 1 and 2 to Setext 
+
+### ATX Headings
 
 * `Trailing Markers`  
   ![Screen Shot Style Atx Trailing Markers](../raw/master/assets/images/faq/codestyle/ScreenShot_Style_AtxTrailingMarkers.png)
