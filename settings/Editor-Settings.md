@@ -87,7 +87,7 @@ Editor Settings are used to configure the markdown text editor
   actions not specific to markdown or occurring in non-markdown documents are passed through to
   the IDE paste handler. If the IDE paste handler causes an exception, the IDE assumes it is a
   plugin issue. This setting was added to allow disabling the plugin custom paste handler to
-  allow IDE caused exceptions to be properly recognized as an IDE problem, not the plugin.
+  allow IDE caused exceptions to be properly recognized as an IDE problem.
 
   :warning: Change of this setting requires IDE restart for which you will be prompted after
   closing the settings dialog.
@@ -103,7 +103,8 @@ Editor Settings are used to configure the markdown text editor
     * `HTML Options`: button allows setting defaults to use for HTML to markdown conversion
       which allows stripping of some HTML tags instead converting them to markdown
     * `Ask options on paste`: will open the HTML Paste Options dialog when pasting HTML content
-      into markdown document to allow adjusting options for each paste operation.
+      into markdown document to allow adjusting options for each paste operation with HTML
+      content is available.
 
       ![HTMLOptionsDialog](img/HTMLOptionsDialog.png)
 
@@ -129,6 +130,7 @@ a space is typed.
 * `Asterisk (Bold/Italic)` - will double `*`
 * `Underscore (Bold/Italic)` - will double `_`
 * `Tilde (Strikeout/Subscript)` - will double `~`
+* `Back tick (Inline Code)` - will double back ticks <code>&#96;</code>
 
 #### Tab/Back Tab
 
@@ -139,6 +141,8 @@ a space is typed.
 #### Enter
 
 * `Add table row` when enabled will add an empty row when ENTER is used within a table
+* `Add block quote prefix` when enabled will add block quote prefix when ENTER is used on a
+  block prefix line
 * `Add list item` if selected will add an empty item when ENTER key is used on a list item.
   * `Removes empty list item` when selected an empty list item will be removed when ENTER is
     used on item line.
