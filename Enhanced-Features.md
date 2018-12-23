@@ -8,10 +8,12 @@
     - [Surround Live Templates](#surround-live-templates)
 - [Actions and Keymap](#actions-and-keymap)
     - [Style Toggle Actions](#style-toggle-actions)
+- [Working with Tables](#working-with-tables)
     - [Table Navigation](#table-navigation)
+    - [Auto-format table](#auto-format-table)
+- [Working with Lists](#working-with-lists)
 - [As You Type Enhancements](#as-you-type-enhancements)
     - [Wrap on Typing](#wrap-on-typing)
-    - [Auto-format table](#auto-format-table)
 - [Copy/Paste](#copypaste)
     - [Paste Image](#paste-image)
     - [Modifying an Image](#modifying-an-image)
@@ -24,6 +26,8 @@
     - [Attributes Extension](#attributes-extension)
     - [Emoji Extension](#emoji-extension)
     - [Enumerated References Extension](#enumerated-references-extension)
+    - [GitLab Flavoured Markdown](#gitlab-flavoured-markdown)
+    - [Macros Extension](#macros-extension)
     - [Table Of Contents Extension](#table-of-contents-extension)
 
 
@@ -118,14 +122,21 @@
 | Wiki link          | `.wikilink`     | `[[]]`                                                         |
 
 &nbsp;<details><summary>**Collapsed Markdown** live template must be enabled in _Live Templates
-\> Markdown_</summary> Collapsed Markdown creates a collapsible markdown snippet that will be
-correctly rendered on GitHub. This Live Template comes disabled by default and must be enabled
-before it will be available for completions.<br/> Since the preview is updated as changes to the
-markdown document is made the `<details>` tags will be refreshed in the closed form after every
-update. To make it easier to work on a document with `<detail>` tags you should enable the
-`Details tag opener` scrip in Stylesheet settings so that these tags will be opened after every
-update.<br/> :warning: Swing browser does not support this tag and will simply render the text
-contained in this section. &nbsp;</details>
+\> Markdown_</summary>
+
+Collapsed Markdown creates a collapsible markdown snippet that will be correctly rendered on
+GitHub. This Live Template comes disabled by default and must be enabled before it will be
+available for completions.
+
+Since the preview is updated as changes to the markdown document is made the `<details>` tags
+will be refreshed in the closed form after every update. To make it easier to work on a document
+with `<detail>` tags you should enable the `Details tag opener` script in
+[[Stylesheet Settings]] so that these tags will be opened after every update.
+
+:warning: Swing browser does not support this tag and will simply render the text contained in
+this section.
+
+&nbsp;</details>
 
 ### Surround Live Templates
 
@@ -152,15 +163,18 @@ your shortcuts to your most frequently used actions.
 
 The style toggle actions for: bold, italic, strike-through, underline, superscript, subscript,
 and inline code will toggle their corresponding style on/off for word or selection. When used
-without a selection with the caret at beginning or end of word they will apply the style to the
-word, delimited by spaces and with any punctuations at the end of the word ignored. Default
-punctuation symbols are `.,:;?!` and can be customized in the main options panel for Markdown
-Navigator in `Languages & Frameworks` > `Markdown`
+without a selection with the caret at beginning or end of a word they will apply the style to
+the word, delimited by spaces and with any punctuations at the end of the word excluded.
+
+Default punctuation symbols are `.,:;?!` and can be customized in the main options panel for
+Markdown Navigator in `Languages & Frameworks` > `Markdown` > `Editor`
 
 The default behavior for the inline code toggle actions is to toggle the inline code like it was
 a text style. To make this action add more back ticks around the inline code element when the
 caret is at the end of it, turn off the `Toggle inline code like text style` in the main options
-panel for Markdown Navigator in `Languages & Frameworks` > `Markdown`
+panel for Markdown Navigator in `Languages & Frameworks` > `Markdown` > `Editor`
+
+## Working with Tables
 
 ### Table Navigation
 
@@ -168,25 +182,9 @@ There are actions to navigate to next/previous cell/start/end. The Cell navigati
 Cell Start and Cell End. Actions "With Selection" will extend the selection, the others don't.
 All will stop at start/end of table row and wrap to next/previous row if it exists.
 
-## As You Type Enhancements
-
-### Wrap on Typing
-
-With `Wrap on typing` option enabled, typing in a text block will re-format the text block when
-a space is typed and the line containing the caret extends beyond the current right margin. The
-limitation on when wrapping is done is intended to reduce the overhead and delay when typing.
-
-<kbd><kbd>BACKSPACE</kbd></kbd> will reformat the paragraph every time.
-
-Additionally, typing/backspacing a space or a block quote `>` before the first character of a
-paragraph will optionally match the block quote markers and indentation on all the continuation
-lines for the paragraph.
-
-Similarly, typing between a list marker and the first character of the paragraph will optionally
-indent the continuation lines to line them up with the first position of the text on the first
-line.
-
-![Text Wrap](../raw/master/assets/images/TextWrap.gif)
+The Tab/Back-Tab keys can also be used to navigate table cells by enabling the `Tab/Backtab`
+`Table navigation` option in `Languages & Frameworks` > `Markdown` > `Editor`. Optionally
+selecting the cell content.
 
 ### Auto-format table
 
@@ -195,7 +193,7 @@ applied as you edit the table. This does delay the typing but does make it easie
 results. When performing extensive edits to a table you can temporarily turn off this options on
 the toolbar.
 
-![Table Auto Format](../raw/master/assets/images/TableAutoFormat.gif)
+![Table Auto Format](../raw/master/assets/images/noload/TableAutoFormat.gif)
 
 If `Add missing columns` is enabled the typing before the leftmost pipe character will insert a
 column into the table before the first column. Typing after the rightmost pipe character will
@@ -210,7 +208,32 @@ deletion.
 
 Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contains the caret.
 
-![Table Add Missing](../raw/master/assets/images/TableAddMissing.gif)
+![Table Add Missing](../raw/master/assets/images/noload/TableAddMissing.gif)
+    
+## Working with Lists
+
+Several options allow comfortable list item editing.
+
+List item indent and unindent actions on the toolbar or by using `Tab/Backtab` smart key option
+for `List item indentation` makes it easy to work with nested lists.
+
+`Enter` smart key option for `Add list item` and `Remove empty list item` enable creating new
+list items under/over the existing item by using the `ENTER` key. Hitting `ENTER` twice when on
+a list item allows for quick termination of list item entry mode.
+
+## As You Type Enhancements
+
+### Wrap on Typing
+
+With `Wrap on typing` option enabled, typing in a text block will re-format the text block when
+a space is typed and the line containing the caret extends beyond the current right margin. The
+limitation on when wrapping is done is intended to reduce the typing delay.
+
+<kbd>BACKSPACE</kbd> will reformat the paragraph every time.
+
+Additionally, typing/backspacing a space or a block quote `>` followed by a space before the
+first character of a paragraph will optionally match the block quote markers and indentation on
+all the continuation lines for the paragraph.
 
 ## Copy/Paste
 
@@ -246,7 +269,7 @@ Add Highlight shape to draw attention to an area (Highlight tab) options:
 * Inner fill with optional transparency
 * Outer fill with optional transparency
 
-![ImagePaste.gif](../raw/master/assets/images/noload/ImagePaste.gif) 
+![ImagePaste.gif](../raw/master/assets/images/noload/ImagePaste.gif)
 
 `When Pasting On` link element handling options allow selecting action based on which part of a
 link the image is pasted.
@@ -294,24 +317,26 @@ profile for this action can be customized by creating a Profile named `COPY_HTML
 customization of what HTML is used for exporting to PDF.
 
 Alternately, you can create a rendering profile and select it as the default for PDF Export in
-Languages & Frameworks > Markdown > Rendering. If customizing the PDF rendering profile you will
-need to take into consideration [Open HTML To PDF] limitations in parsing the resulting CSS
-attributes. [[Rendering Profiles Settings]]
+`Languages & Frameworks` > `Markdown` > `Rendering`. If customizing the PDF rendering profile
+you will need to take into consideration [Open HTML To PDF] limitations in parsing the resulting
+CSS attributes. [[Rendering Profiles Settings]]
 
 ### Translate Document
 
-Translates the whole document. [Powered by Yandex.Translate](http://translate.yandex.com/)
+Translates the document in one stroke.
+[Powered by Yandex.Translate](http://translate.yandex.com/)
 
 Requires setup of translation settings in [[Debug Settings]]
 
 Requires [Yandex API](https://tech.yandex.com/translate/) key which is free of charge.
 
+Will translate the document, preserving markdown formatting.
+
 ## Markdown Extensions
 
-Additional markdown parser extensions are available and can be used, depending on whether the
-target markdown processor supports the syntax or whether you will be using exported HTML for
-final documentation. In the latter case, all extensions can be used since no other markdown
-processing will take place.
+Additional markdown parser extensions can be used if the target markdown processor supports the
+syntax or you will be using exported HTML for final documentation. In the latter case, all
+extensions can be used since your results only depend on Markdown Navigator markdown processing.
 
 ![Screenshot_Parser_Settings.png](../raw/master/assets/images/faq/Screenshot_Parser_Settings.png)
 
@@ -350,7 +375,32 @@ documentation evolves.
 
 Syntax details defined in [[Enumerated References Extension]]
 
-<!--
+### GitLab Flavoured Markdown
+
+`GitLab math (Katex)` and `GitLab charts (Mermaid)` can be enabled without enabling all of
+`GitLab Flavoured Markdown` extensions. Both require JavaScript support which is only available
+in JavaFX WebView preview browser.
+
+* `GitLab Flavoured Markdown`: Adds
+  [GitLab Flavoured Markdown](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md)
+  parsing and rendering functionality
+  * Math inline using ```$``$``` and fenced code blocks with info of `math` using
+    [Katex](https://github.com/Khan/KaTeX)
+  * Chart fenced code blocks with info of `mermaid` using
+    [Mermaid](https://github.com/knsv/mermaid)
+  * Inserted text (underlined) via `{+text+}` or `[+text+]`
+  * Deleted text (strike through) via `{-text-}` or `[-text-]`
+  * Multiline block quotes using `>>>` at start of line to mark block start and `<<<` at start
+    of line to mark block end.
+    [GFM: Multiline Blockquote](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#multiline-blockquote)
+  * Video image link rendering
+    [GFM: Videos](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos)
+* `GitLab math (Katex)`: enables math extension. If `GitLab Flavoured Markdown` is selected this
+  is automatically enabled. Otherwise can be selected separately from `GitLab` extensions above.
+* `GitLab charts (Mermaid)`: enables charts extension. if `GitLab Flavoured Markdown` is
+  selected this is automatically enabled. Otherwise can be selected separately from `GitLab`
+  extensions above.
+
 ### Macros Extension
 
 Macros extension allows creating a named block of any markdown elements which can then be
@@ -361,7 +411,6 @@ insert block elements where only inline elements can be used, like adding list i
 quotes and tables to table cells.
 
 Syntax details defined in [[Macros Extension]]
--->
 
 ### Table Of Contents Extension
 
@@ -372,7 +421,8 @@ The lines after the `[TOC]: #` tag are updated to reflect the content of the doc
 reformat document ![Editor Actions Reformat Document] or reformat element
 ![editor actions reformat element]. More details in [[Table of Contents Extension]]
 
-Options for the table of contents element can be edited using the `` intention:
+Options for the table of contents element can be edited using the `Edit Table of Contents style`
+intention:
 
 ![TOC_intention](img/TOC_intention.png)
 
@@ -381,87 +431,8 @@ allow easy experimentation with available options:
 
 ![ScreenShot_Edit_TOC_Options.png](../raw/master/assets/images/faq/refactoring/ScreenShot_Edit_TOC_Options.png)
 
-For a toc element `[TOC levels=3]: #### "Table of Contents"` and these headers in the document:
-
-```markdown
-# Heading **some bold** 1
-## Heading 1.1 _some italic_
-### Heading 1.1.1
-### Heading 1.1.2  **_some bold italic_**
-# Heading 2
-### Heading 2.0.1
-```
-
-After an update the table of contents element will look like the following:
-
-**Markdown version:**
-
-```markdown
-[TOC levels=1-3]: #### "Contents"
-
-#### Contents
-- [Heading **some bold** 1](#heading-some-bold-1)
-    - [Heading 1.1 _some italic_](#heading-11-some-italic)
-        - [Heading 1.1.1](#heading-111)
-        - [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
-- [Heading 2](#heading-2)
-    - [Heading 2.0.1](#heading-201)
-```
-
-Which will render as:
-
-#### Contents
-
-* [Heading **some bold** 1](#heading-some-bold-1)
-  * [Heading 1.1 _some italic_](#heading-11-some-italic)
-    * [Heading 1.1.1](#heading-111)
-    * [Heading 1.1.2  **_some bold italic_**](#heading-112--some-bold-italic)
-* [Heading 2](#heading-2)
-  * [Heading 2.0.1](#heading-201)
-
-* * *
-
-**HTML version:**
-
-```markdown
-[TOC levels=1-3]: #### "Contents"
-
-<div><h4>Contents</h4>
-  <ul>
-    <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
-    <ul>
-      <li><a href="#heading-11-some-italic">Heading 1.1 <em>some italic</em></a>
-      <ul>
-        <li><a href="#heading-111">Heading 1.1.1</a></li>
-        <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  <strong><em>some bold italic</em></strong></a>
-      </ul></li>
-    </ul></li>
-    <li><a href="#heading-2">Heading 2</a>
-    <ul>
-      <li><a href="#heading-201">Heading 2.0.1</a></li>
-    </ul></li>
-  </ul>
-</div>
-```
-
-To render as:
-
-<div><h4>Contents</h4>
-  <ul>
-    <li><a href="#heading-some-bold-1">Heading <strong>some bold</strong> 1</a>
-    <ul>
-      <li><a href="#heading-11-some-italic">Heading 1.1 <em>some italic</em></a>
-      <ul>
-        <li><a href="#heading-111">Heading 1.1.1</a></li>
-        <li><a href="#heading-112--some-bold-italic">Heading 1.1.2  <strong><em>some bold italic</em></strong></a>
-      </ul></li>
-    </ul></li>
-    <li><a href="#heading-2">Heading 2</a>
-    <ul>
-      <li><a href="#heading-201">Heading 2.0.1</a></li>
-    </ul></li>
-  </ul>
-</div>
+The table of contents at the top of this page is generated using the table of contents extension
+of the plugin.
 
 [Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
 [Auto Format Table]: ../raw/master/resources/icons/editor_actions/AutoFormat_table.png

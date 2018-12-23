@@ -20,7 +20,7 @@ Markdown to HTML formatted text` action. If none is defined then internal defaul
 You can use the create `COPY_HTML_MIME` button to create a profile with a copy of styles used by
 the default `COPY_HTML_MIME` so you can customize them to your preferences:
 
-![Screenshot_RenderingProfiles_MimeButton.png](../raw/master/assets/images/faq/Screenshot_RenderingProfiles_MimeButton.png)
+![Screenshot_RenderingProfiles_MimeButton.png]
 
 Setting the `Embed Images` option in `HTML Generation` settings will embed images into the
 copied HTML text. The `Embed Remote Images` option can be left unselected so that only local
@@ -55,6 +55,11 @@ The following constraints apply to this special profile:
 
 ### Export Rendered Markdown to PDF Profile
 
+The plugin uses Open HTML to PDF software library
+[https://openhtmltopdf.com](https://openhtmltopdf.com/) to customize the PDF rendering you need
+to either create your own CSS and add to the rendering profile in "Stylesheet" settings or to
+take the default CSS used by the plugin and adapt it to your purpose.
+
 By default `Export to PDF` action will use the `COPY_HTML_MIME` profile unless a `PDF export
 profile` is defined.
 
@@ -63,9 +68,31 @@ text used for exporting the PDF. The `Embed Remote Images` option can be left un
 only local files which will most likely not be resolved when the HTML is converted, will be
 embedded into the HTML.
 
+The layout sets font size in pixels in the `.markdown-body` and `.wiki-body` class selectors.
+The rest use em units to set relative size. So to just change the font size you can add the
+following to `Apply custom CSS text` in stylesheet settings to the PDF profile you setup:
+
+```css
+.markdown-body,
+.wiki-body {
+    overflow: hidden;
+    word-wrap: break-word;
+    font-size: 10px;
+}
+```
+
+Default font size for JavaFX stylesheet is `14px`.
+
+If you want easy control of everything you should probably use the
+[COPY_HTML_MIME](https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css)
+CSS as the starting point because it is the simplest. Create a profile using the create
+`COPY_HTML_MIME` profile button  
+![Screenshot_RenderingProfiles_MimeButton.png] and edit the element style.
+
 If using a custom rendering profile for PDF export you will need to take into consideration
 [Open HTML To PDF] limitations in parsing the resulting CSS attributes.
 
 [Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf
+[Screenshot_RenderingProfiles_MimeButton.png]: ../raw/master/assets/images/faq/Screenshot_RenderingProfiles_MimeButton.png
 [html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 

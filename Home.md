@@ -4,43 +4,51 @@
 **You can download it on the [JetBrains plugin page].**
 
 Previewing and syntax highlighting functionality is available in the Basic open source edition.
-Advanced features used for creating and maintaining markdown documents such as split editor,
-refactoring, find usages, validation, auto formatting and HTML page customizations only in the
-Enhanced licensed version. 15-day free trial licenses are available from [Markdown Navigator]
-page on my website.
+Advanced features used for creating and maintaining markdown documents such as refactoring, find
+usages, validation, auto formatting and HTML page customizations are available in the Enhanced
+licensed version. 15-day free trial licenses are available from [Markdown Navigator] website.
 
-The aim of this plugin is to be able to generate a preview that it is as close as possible to
-how the page will look on GitHub but do it with more IntelliJ OpenAPI intelligence to make
-editing and maintaining markdown documents easier. Developing with pleasure is only half the
-job. Real projects need to be documented. This plugin extends the joy principle to the
-inevitable documentation part of the project.
+The original aim of this plugin is to be able to generate a preview that it is as close as
+possible to how the page will look on GitHub but do it with more IntelliJ OpenAPI intelligence
+to make editing and maintaining markdown documents easier. Developing with pleasure is only half
+the job. Real projects need to be documented. This plugin extends the joy principle to the
+inevitable documentation tasks of the project.
 
-With the new Markdown parser implementation, [flexmark-java], the plugin is evolving towards
-allowing user selectable target Markdown processor for making the preview, formatting and
-annotations reflect the idiosyncrasies to which the document will be subjected at its final
-destination.
+The new [flexmark-java] markdown parser implementation allows user selectable target Markdown
+processors for making the preview, formatting and annotations reflect the idiosyncrasies of the
+target markdown processor.
 
 [[Enhanced Features]]
 
 #### Table of Contents
 
-- [[Installation]]  
-- [[Document Format Settings]]  
-- [[Adding Table of Contents|Table of Contents Extension]]  
-- [[Adding GitHub Wiki to IntelliJ Project]]  
-- [[Customizing HTML Preview]]  
-- [[Changing Boot JDK]]  
-- [[Plugin Settings|Application Settings]]
-  - [[Editor Settings]] 
-  - [[Preview Settings]]  
-  - [[Parser Settings]]  
-  - [[Stylesheet Settings]]  
-  - [[Html Generation Settings]]  
-  - [[Html Export Settings]]  
-  - [[Modifying Link Processing|Link Map Settings]]  
-  - [[Custom Rendering Profiles|Rendering Profiles Settings]]  
-  - [[Experimental and Internal Tweaks|Debug Settings]]
-- [[Frequently Asked Questions]]  
+- [[Installation]]
+- [[Adding Table of Contents|Table of Contents Extension]]
+- [[Adding GitHub Wiki to IntelliJ Project]]
+- [[Changing Boot JDK]]
+- [[Customizing HTML Preview]]
+- Configuration and Customization
+  - [[Document Format Settings]]
+  - [[Plugin Settings|Application Settings]]
+    - [[Editor Settings]]
+    - [[Preview Settings]]
+    - [[Parser Settings]]
+    - [[Stylesheet Settings]]
+    - [[Html Generation Settings]]
+    - [[Html Export Settings]]
+    - [[Modifying Link Processing|Link Map Settings]]
+    - [[Custom Rendering Profiles|Rendering Profiles Settings]]
+    - [[Experimental and Internal Tweaks|Debug Settings]]
+- Markdown Extensions
+  - [[Admonition Extension]]
+  - [[Attributes Extension]]
+  - [[Emoji Extension]]
+  - [[Enumerated References Extension]]
+  - [[Footnotes Extension]]
+  - [[Macros Extension]]
+  - [[Table of Contents Extension]]
+  - [[Tables Extension]]
+- [[Frequently Asked Questions]]
 - [[Screenshots]]
 
 ### Troubleshooting Common Problems
