@@ -8,7 +8,7 @@ You can also create different rendering profiles and assign them based on scopes
 to control rendering profiles on a per file basis. [[Rendering Profiles Settings]]
 
 Stylesheet customization settings are found in Preferences on OS X and File/Settings on Windows
-and Linux, <kbd>Languages & Frameworks > Markdown > Stylesheet</kbd>
+and Linux, `Languages & Frameworks` > `Markdown` > `Stylesheet`
 
 ![Screen Shot Settings Css](../raw/master/assets/images/faq/Screenshot_Stylesheet.png)
 
@@ -65,7 +65,9 @@ easier to debug your CSS.
 
 Starting with version 2.5.0, enhanced plugin has [JavaFx WebView Debugger] for Google Chrome Dev
 Tools integrated into the preview window for comfortable JavaFX WebView debugging of scripts,
-HTML and CSS. For configuration details see
+HTML and CSS. It is a bit quirky and dependent on specific Chrome version but does allow HTML
+and script debugging directly in JavaFX WebView:
+
 [[Debug Settings#javafx-webview-debugging-with-google-chrome-dev-tools]]
 
 ### Swing HTMLEditorKit Preview
@@ -80,10 +82,10 @@ preview accurate results is to apply your changes and see what they look like in
 
 The easiest way to customize the style sheet for Swing browser is to export HTML of a sample
 markdown file and enable `Split Preview for HTML Documents` in
-[[Markdown settings|Application Settings]] and select Swing as the preview browser for the
-preview [[Preview Settings]]. This way you will be able to see a preview of the current HTML and
-styles contained in the document. You can tweak the style and see if you get the desired results
-in the preview.
+[[Markdown settings|Application Settings]] and select `Default Swing` as the preview browser for
+the preview [[Preview Settings]]. This way you will be able to see a preview of the current HTML
+and styles contained in the document. You can tweak the style and see if you get the desired
+results in the preview.
 
 :warning: Swing preview parses the document for `<link href="">` that include `.css` files and
 loads them into the `EditorKit` as stylesheets. If none are found then it is assumed that

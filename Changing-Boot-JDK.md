@@ -5,8 +5,8 @@ You can get the JRE version from the product's about box:
 
 ![Screenshot About JDK](../raw/master/assets/images/faq/Screenshot_About_JDK.png)
 
-**Bundled JDK version 1.8.0u40b132** does not require changing the boot jdk and will support
-both Swing and JavaFX previews.
+**Bundled JDK version 1.8.0u40b132** and newer does not require changing the boot jdk and will
+support both Swing and JavaFX previews.
 
 **Bundled JDK version 1.8.0u40b119** and earlier does not have JavaFX jar files which will be
 downloaded and installed by the plugin. However, the JDK is missing some native media libraries

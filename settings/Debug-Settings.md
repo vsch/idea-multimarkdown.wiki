@@ -8,6 +8,14 @@ Settings are found in Languages & Frameworks > Markdown > Debug:
 
 ![debug-settings](../raw/master/assets/images/faq/Screenshot_Debug_Settings.png)
 
+* `Reload open editors when the underlying file type changes`: enables prompting to close and
+  reopen editor when underlying file type or associated editor for the file changes.
+* `Reinitialize editors on settings change`: enables reinitializing editors when settings change
+  which affect editor display. This occurs when some markdown gutter icons are disabled but the
+  editor gutter width is not reduced until the editor is reloaded or is forced to reinitialize.
+* `Change editor highlighter to Lexer based for all read-only editors`: enables forcing syntax
+  highlighter to `Lexer` for read-only files. Read-Only files do not have an annotation phase
+  and do not show syntax highlighting when `Annotator` syntax highlighter is selected.
 * `Show text formatting bounds`: enables highlighting of bound highlighting for markdown element
   at caret
 * `Show combination colors`: enables display of programmatically created syntax highlighting
@@ -113,13 +121,13 @@ bring up the instruction page:
 > #### Paste it into the address bar and hit <kbd>ENTER</kbd> to debug
 >
 > **If you get "This site can't be reached" error**
->
+> 
 > * Delete the trailing **`/?#`** of the URL and Hit <kbd>ENTER</kbd>
 > * You should see the debugging tools initialized.
 > * Now paste the full URL into the address bar and hit <kbd>ENTER</kbd>
 >
 > This is only required to be done once, until you quit Chrome.
->
+> 
 > Only the first debug session cannot use **`/?...`** query parameters after the `ws` parameter.
 
 **NOTE** Occasionally, WebView debugger and Chrome Dev Tools do get out of sync and the only way

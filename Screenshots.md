@@ -8,11 +8,13 @@
 
 ## Settings and Options
 
-![Screen Shot Preview Html](../raw/master/assets/images/faq/ScreenShot_preview_html.png)
-
 ![Screenshot Colors and Fonts](../raw/master/assets/images/faq/Screenshot_Colors_and_Fonts.png)
 
 ![Screenshot Main Licensed](../raw/master/assets/images/faq/Screenshot_Main_licensed.png)
+
+![Screenshot Settings Editor](../raw/master/assets/images/faq/Screenshot_Editor_Settings.png)
+
+![Screenshot Settings Preview](../raw/master/assets/images/faq/Screenshot_Settings_Preview.png)
 
 ![Screenshot Parser](../raw/master/assets/images/faq/Screenshot_Parser_Settings.png)
 
@@ -27,4 +29,3 @@
 ![Screenshot Rendering](../raw/master/assets/images/faq/Screenshot_Rendering.png)
 
 ![Screenshot Rendering Profiles](../raw/master/assets/images/faq/Screenshot_RenderingProfiles.png)
-
