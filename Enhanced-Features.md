@@ -7,13 +7,9 @@
 - [Live Templates](#live-templates)
     - [Surround Live Templates](#surround-live-templates)
 - [Actions and Keymap](#actions-and-keymap)
-    - [Style Toggle Actions](#style-toggle-actions)
 - [Working with Tables](#working-with-tables)
     - [Table Navigation](#table-navigation)
     - [Auto-format table](#auto-format-table)
-- [Working with Lists](#working-with-lists)
-- [As You Type Enhancements](#as-you-type-enhancements)
-    - [Wrap on Typing](#wrap-on-typing)
 - [Copy/Paste](#copypaste)
     - [Paste Image](#paste-image)
     - [Modifying an Image](#modifying-an-image)
@@ -24,7 +20,6 @@
 - [Markdown Extensions](#markdown-extensions)
     - [Admonition Extension](#admonition-extension)
     - [Attributes Extension](#attributes-extension)
-    - [Emoji Extension](#emoji-extension)
     - [Enumerated References Extension](#enumerated-references-extension)
     - [GitLab Flavoured Markdown](#gitlab-flavoured-markdown)
     - [Macros Extension](#macros-extension)
@@ -159,6 +154,7 @@ under Keymap > Plug-ins > Markdown Navigator under Preferences (OS X)/settings (
 This includes all toolbar button actions and view toggling actions, which lets you customize
 your shortcuts to your most frequently used actions.
 
+<!--
 ### Style Toggle Actions
 
 The style toggle actions for: bold, italic, strike-through, underline, superscript, subscript,
@@ -173,6 +169,7 @@ The default behavior for the inline code toggle actions is to toggle the inline 
 a text style. To make this action add more back ticks around the inline code element when the
 caret is at the end of it, turn off the `Toggle inline code like text style` in the main options
 panel for Markdown Navigator in `Languages & Frameworks` > `Markdown` > `Editor`
+-->
 
 ## Working with Tables
 
@@ -210,6 +207,7 @@ Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contai
 
 ![Table Add Missing](../raw/master/assets/images/noload/TableAddMissing.gif)
     
+<!--
 ## Working with Lists
 
 Several options allow comfortable list item editing.
@@ -220,7 +218,9 @@ for `List item indentation` makes it easy to work with nested lists.
 `Enter` smart key option for `Add list item` and `Remove empty list item` enable creating new
 list items under/over the existing item by using the `ENTER` key. Hitting `ENTER` twice when on
 a list item allows for quick termination of list item entry mode.
+-->
 
+<!--
 ## As You Type Enhancements
 
 ### Wrap on Typing
@@ -234,6 +234,7 @@ limitation on when wrapping is done is intended to reduce the typing delay.
 Additionally, typing/backspacing a space or a block quote `>` followed by a space before the
 first character of a paragraph will optionally match the block quote markers and indentation on
 all the continuation lines for the paragraph.
+-->
 
 ## Copy/Paste
 
@@ -359,13 +360,6 @@ Converts attributes `{...}` syntax set HTML attributes for immediately preceding
 during HTML rendering.
 
 Syntax details defined in [[Attributes Extension]]
-
-### Emoji Extension
-
-Converts Emoji shortcut in the form `:shortcut:` to emoji image with completions and error
-annotation for unknown shortcuts.
-
-Syntax and option details defined in [[Emoji Extension]]
 
 ### Enumerated References Extension
 

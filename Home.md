@@ -3,10 +3,13 @@
 
 **You can download it on the [JetBrains plugin page].**
 
-Previewing and syntax highlighting functionality is available in the Basic open source edition.
+Previewing, syntax highlighting, basic editing functionality with link completions with split
+editor preview is available in the basic open source edition. Intended for mostly previewing and
+editing of markdown documents without full document format.
+
 Advanced features used for creating and maintaining markdown documents such as refactoring, find
-usages, validation, auto formatting and HTML page customizations are available in the Enhanced
-licensed version. 15-day free trial licenses are available from [Markdown Navigator] website.
+usages, validation and document formatting are available in the Enhanced licensed version.
+15-day free trial licenses are available from [Markdown Navigator] website.
 
 The original aim of this plugin is to be able to generate a preview that it is as close as
 possible to how the page will look on GitHub but do it with more IntelliJ OpenAPI intelligence
