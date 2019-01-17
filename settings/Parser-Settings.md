@@ -127,9 +127,9 @@ documents:
 * `GitBook compatibility mode`: changes how links are processed to be compatible with GitBook
   encoding.
 
-  :information_source: This also changes the processing of `{% include "includedFile" %}`. GitLab
-  uses page relative path for the included file. Jekyll uses a path relative to the project's
-  `_includes/` directory.
+  :information_source: This also changes the processing of `{% include "includedFile" %}`.
+  GitLab uses page relative path for the included file. Jekyll uses a path relative to the
+  project's `_includes/` directory.
 * `GitLab Flavoured Markdown`: Adds
   [GitLab Flavoured Markdown](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md)
   parsing and rendering functionality
@@ -151,6 +151,12 @@ documents:
   extensions above.
 * `Macros`: enables macro extension. Used to define and then expand macros as inline macro
   reference element. [[Macros Extension]]
+* `PlantUML fenced code (puml language)`: enables fenced code with `puml` language string to be
+  rendered as PlantUML chart. Type of rendering set by
+  [Html Generation Settings: plantuml rendering](Html-Generation-Settings#plantuml-rendering)
+* `DOT fenced code (plantuml language)`: enables fenced code with `plantuml` language string to
+  be rendered as DOT chart. Type of rendering set by
+  [Html Generation Settings: plantuml rendering](Html-Generation-Settings#plantuml-rendering)
 
 [Admonition Extension, Material for MkDocs]: https://squidfunk.github.io/mkdocs-material/extensions/admonition/
 [flexmark-java]: https://github.com/vsch/flexmark-java
