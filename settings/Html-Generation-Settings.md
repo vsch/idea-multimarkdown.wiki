@@ -14,6 +14,12 @@ section.
       [plantuml.jar](http://plantuml.com/download)
     * `gravizo.com PNG` use link to Gravizo PNG rendering `https://g.gravizo.com/g?`
     * `gravizo.com SVG` use link to Gravizo SVG rendering `https://g.gravizo.com/svg?`
+  * <a id='math-rendering'></a>`Math Rendering`:
+    * `Katex` render diagrams using Katex JavaScript in the preview browser
+    * `codecogs.com PNG` use link to CodeCogs PNG rendering
+      `https://latex.codecogs.com/png.latex?`
+    * `codecogs.com SVG` use link to CodeCogs SVG rendering
+      `https://latex.codecogs.com/svg.latex?`
 * Page Handling
   * `Add <!DOCTYPE html>`, when selected adds tag to top of document. :warning: Katex scripts
     require this tag or they will not work.

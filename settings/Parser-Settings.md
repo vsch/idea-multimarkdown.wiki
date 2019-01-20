@@ -146,6 +146,10 @@ documents:
     [GFM: Videos](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos)
 * `GitLab math (Katex)`: enables math extension. If `GitLab Flavoured Markdown` is selected this
   is automatically enabled. Otherwise can be selected separately from `GitLab` extensions above.
+
+  :information_source: Math block and inline rendering can be done with Katex JavaScript in the
+  JavaFX preview browser or via CodeCogs latex image rendering URL set by
+  [Html Generation Settings: math rendering](Html-Generation-Settings#math-rendering)
 * `GitLab charts (Mermaid)`: enables charts extension. if `GitLab Flavoured Markdown` is
   selected this is automatically enabled. Otherwise can be selected separately from `GitLab`
   extensions above.
