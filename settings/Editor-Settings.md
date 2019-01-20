@@ -27,6 +27,9 @@ Editor Settings are used to configure the markdown text editor
     Default for the IDE is to wrap text at the window right edge.
 * `Typing update delay (ms):`: sets the delay for preview from typing modification. Higher value
   will make smoother typing response at an increase in delay for the preview.
+* `Wrap only after space is typed`: limits wrap on typing to only occur after typing a
+  space, by default wrap on typing is now performed for all characters. Disable if wrap on
+  typing causes unacceptable typing response.
 * `Syntax Highlighting:`: selects type of syntax highlighter for markdown documents:
   * `Annotator`: sets external annotator for syntax highlighting. This gives the best typing
     response at the cost of a slight delay for syntax highlighting.
