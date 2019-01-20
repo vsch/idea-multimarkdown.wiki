@@ -141,7 +141,7 @@ documents:
   * Deleted text (strike through) via `{-text-}` or `[-text-]`
   * Multiline block quotes using `>>>` at start of line to mark block start and `<<<` at start
     of line to mark block end.
-    [GFM: Multiline Blockquote](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#multiline-blockquote)
+    [GFM: Multi-line Blockquote](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#multiline-blockquote)
   * Video image link rendering
     [GFM: Videos](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos)
 * `GitLab math (Katex)`: enables math extension. If `GitLab Flavoured Markdown` is selected this
