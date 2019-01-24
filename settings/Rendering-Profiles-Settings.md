@@ -22,10 +22,10 @@ the default `COPY_HTML_MIME` so you can customize them to your preferences:
 
 ![Screenshot_RenderingProfiles_MimeButton.png]
 
-Setting the `Embed Images` option in `HTML Generation` settings will embed images into the
-copied HTML text. The `Embed Remote Images` option can be left unselected so that only local
-files which will most likely not be resolved when the HTML is pasted, will be embedded into the
-HTML.
+By default `Embed Images` option in `HTML Generation` settings is selected and will embed images
+into the copied HTML text. The `Embed Remote Images` option can be left unselected so that only
+local files which will most likely not be resolved when the HTML is pasted, will be embedded
+into the HTML.
 
 The following constraints apply to this special profile:
 * `Preview` settings are not used.
@@ -83,16 +83,63 @@ following to `Apply custom CSS text` in stylesheet settings to the PDF profile y
 
 Default font size for JavaFX stylesheet is `14px`.
 
-If you want easy control of everything you should probably use the
-[COPY_HTML_MIME](https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css)
-CSS as the starting point because it is the simplest. Create a profile using the create
-`COPY_HTML_MIME` profile button  
-![Screenshot_RenderingProfiles_MimeButton.png] and edit the element style.
-
 If using a custom rendering profile for PDF export you will need to take into consideration
 [Open HTML To PDF] limitations in parsing the resulting CSS attributes.
 
+#### Configuring for Non-Latin Character Sets
+
+Bundled fonts in the OpenHtmlToPDF library support only basic latin unicode characters. For
+other character sets the plugin includes Google [Noto](https://www.google.com/get/noto/)
+Serif/Sans/Mono fonts with regular/bold/italic/bold-italic variations. The default JavaFX style
+sheet defines `noto-serif`, `noto-sans` and `noto-mono` font families so these can be added to
+custom CSS text and will allow PDF export to render characters in these fonts.
+
+You can use the create `Add PDF Export Profile` button to create a profile configured for PDF
+exporting which you can customize if needed:
+
+![Screenshot_RenderingProfiles_PdfButton.png]
+
+If CJK character sets are not required then the default PDF Export profile can be used without
+modification.
+
+#### Configuring for CJK Character Sets
+
+The OpenHtmlToPDF library requires TrueType fonts and `Noto CJK` fonts are OpenType which cannot
+be used. The solution is to download a TrueType Unicode font that supports CJK character set and
+add it to the custom rendering profile to be used for PDF. (OpenHtmlToPDF font instruction
+https://github.com/danfickle/openhtmltopdf/wiki/Fonts)
+
+For example adding: `arialuni.ttf` from https://www.wfonts.com/font/arial-unicode-ms will add
+CJK character sets supported by that font.
+
+By changing Stylesheet custom CSS Text will result in PDF export which will handle all character
+sets available in `Noto` and `arialuni` fonts.
+
+```css
+@font-face {
+  font-family: 'noto-cjk';
+  src: url('file:///Users/vlad/src/fonts/arialuni.ttf');
+  font-weight: normal;
+  font-style: normal;	
+}
+
+.markdown-body,
+.wiki-body {
+    font-family: 'noto-sans', 'noto-cjk', Arial, "Helvetica Neue", "Segoe UI", freesans, sans-serif;
+    font-size: 16px;
+    line-height: 1.6;
+}
+
+var,
+code,
+kbd,
+pre {
+    font: 0.9em 'noto-mono', Consolas,Inconsolata,Courier,monospace;
+}
+```
+
 [Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf
 [Screenshot_RenderingProfiles_MimeButton.png]: ../raw/master/assets/images/faq/Screenshot_RenderingProfiles_MimeButton.png
+[Screenshot_RenderingProfiles_PdfButton.png]: ../raw/master/assets/images/faq/Screenshot_RenderingProfiles_PdfButton.png
 [html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 
