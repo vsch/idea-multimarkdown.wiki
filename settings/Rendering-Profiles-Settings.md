@@ -94,7 +94,7 @@ Serif/Sans/Mono fonts with regular/bold/italic/bold-italic variations. The defau
 sheet defines `noto-serif`, `noto-sans` and `noto-mono` font families so these can be added to
 custom CSS text and will allow PDF export to render characters in these fonts.
 
-You can use the create `Add PDF Export Profile` button to create a profile configured for PDF
+You can use the create `PDF Export Profile` button to create a profile configured for PDF
 exporting which you can customize if needed:
 
 ![Screenshot_RenderingProfiles_PdfButton.png]
