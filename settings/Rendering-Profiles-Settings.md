@@ -99,6 +99,10 @@ exporting which you can customize if needed:
 
 ![Screenshot_RenderingProfiles_PdfButton.png]
 
+Then select this profile for PDF Export:
+
+![Screenshot_Rendering_PDF.png]
+
 If CJK character sets are not required then the default PDF Export profile can be used without
 modification.
 
@@ -141,5 +145,6 @@ pre {
 [Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf
 [Screenshot_RenderingProfiles_MimeButton.png]: ../raw/master/assets/images/faq/Screenshot_RenderingProfiles_MimeButton.png
 [Screenshot_RenderingProfiles_PdfButton.png]: ../raw/master/assets/images/faq/Screenshot_RenderingProfiles_PdfButton.png
+[Screenshot_Rendering_PDF.png]: ../raw/master/assets/images/faq/Screenshot_Rendering_PDF.png
 [html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 
