@@ -119,6 +119,10 @@ CJK character sets supported by that font.
 By changing Stylesheet custom CSS Text will result in PDF export which will handle all character
 sets available in `Noto` and `arialuni` fonts.
 
+:information_source: Change the `file:///...` URL to the font download/installation directory on
+your system. On Windows the URL should start with `file:/X:/...` where `X:/...` is the drive
+letter and full path of the font location, with `\` replaced with `/`.
+
 ```css
 @font-face {
   font-family: 'noto-cjk';
