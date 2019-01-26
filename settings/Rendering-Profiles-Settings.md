@@ -121,7 +121,7 @@ sets available in `Noto` and `arialuni` fonts.
 
 :information_source: Change the `file:///...` URL to the font download/installation directory on
 your system. On Windows the URL should start with `file:/X:/...` where `X:/...` is the drive
-letter and full path of the font location, with `\` replaced with `/`.
+letter and full path of the font location, with `\` replaced by `/`.
 
 ```css
 @font-face {
