@@ -23,6 +23,7 @@
     - [Enumerated References Extension](#enumerated-references-extension)
     - [GitLab Flavoured Markdown](#gitlab-flavoured-markdown)
     - [Macros Extension](#macros-extension)
+    - [PlantUML Extension](#plantuml-extension)
     - [Table Of Contents Extension](#table-of-contents-extension)
 
 
@@ -395,6 +396,11 @@ in JavaFX WebView preview browser.
   selected this is automatically enabled. Otherwise can be selected separately from `GitLab`
   extensions above.
 
+`HTML Generation` settings allow selecting Math block and inline rendering using: `Katex`,
+`codecogs PNG` or `codecogs SVG`. `Katex` uses JavaScript and will render only in JavaFX preview
+browser. The other options use website for rendering the image but will work with Swing preview
+browser, HTML export with embedded images and PDF export.
+
 ### Macros Extension
 
 Macros extension allows creating a named block of any markdown elements which can then be
@@ -405,6 +411,13 @@ insert block elements where only inline elements can be used, like adding list i
 quotes and tables to table cells.
 
 Syntax details defined in [[Macros Extension]]
+
+### PlantUML Extension
+
+This extension will render fenced code with `puml` and `plantuml` as PlantUML and Graphviz Dot
+diagrams respectively. 
+
+HTML Settings page 
 
 ### Table Of Contents Extension
 
