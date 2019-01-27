@@ -19,6 +19,21 @@ Editor Settings are used to configure the markdown text editor
     target icon in gutter area
     * `emoji icons in line markers`: when enabled will show emoji icons in the line markers
       gutter for the line containing the emoji
+* `Show page content as documentation for URLs`, when enabled show documentation (F1 by default)
+  will load the URL content as the documentation for the link/URL. When not enabled will only
+  load GitHub issue URLs and show issue comments as documentation.
+* `GitHub issue completions insert`: selects what is inserted on GitHub issue completion:
+  * `Text`: #id, summary
+  * `Id Only`: #id
+  * `Explicit Link`: explicit link with `#id, summary` as link text and URL targeting the issue
+    on GitHub.
+  * `Reference Link`: reference link with `#id, summary` as reference text and URL targeting the
+    issue on GitHub.
+
+    :information_source: To convert `Explicit Link` or `Reference Link` to `Text` you can use
+    the `Convert link to text` intention.
+* `Force reload max issues:` defines the maximum number of issues to load from all task servers
+  when reload is requested through triple invoke of GitHub Issue completions.
 * `Soft wrap`: selects soft wrap setting for markdown documents:
   * `Default`: markdown documents use IDE soft wrap setting
   * `Disabled`: markdown documents have soft wrap disabled
@@ -27,9 +42,9 @@ Editor Settings are used to configure the markdown text editor
     Default for the IDE is to wrap text at the window right edge.
 * `Typing update delay (ms):`: sets the delay for preview from typing modification. Higher value
   will make smoother typing response at an increase in delay for the preview.
-* `Wrap only after space is typed`: limits wrap on typing to only occur after typing a
-  space, by default wrap on typing is now performed for all characters. Disable if wrap on
-  typing causes unacceptable typing response.
+* `Wrap only after space is typed`: limits wrap on typing to only occur after typing a space, by
+  default wrap on typing is now performed for all characters. Disable if wrap on typing causes
+  unacceptable typing response.
 * `Syntax Highlighting:`: selects type of syntax highlighter for markdown documents:
   * `Annotator`: sets external annotator for syntax highlighting. This gives the best typing
     response at the cost of a slight delay for syntax highlighting.

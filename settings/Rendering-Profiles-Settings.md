@@ -128,7 +128,7 @@ letter and full path of the font location, with `\` replaced by `/`.
   font-family: 'noto-cjk';
   src: url('file:///Users/vlad/src/fonts/arialuni.ttf');
   font-weight: normal;
-  font-style: normal;	
+  font-style: normal;
 }
 
 .markdown-body,
@@ -142,7 +142,7 @@ var,
 code,
 kbd,
 pre {
-    font: 0.9em 'noto-mono', Consolas,Inconsolata,Courier,monospace;
+    font: 0.9em 'noto-mono', Consolas, Inconsolata, Courier, monospace;
 }
 ```
 
