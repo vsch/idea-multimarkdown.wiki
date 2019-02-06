@@ -71,7 +71,7 @@ Example of a custom dark scheme with `parent_scheme="Default"` on the left and
 
 This used to be caused by caches being corrupt and is not affecting the IDE until installing a
 new custom language plugin that requires re-indexing. Invalidate caches and restart. If the
-problem persists please open an issue in GitHub: [GitHub Issues](../issues)
+problem persists please open an issue in GitHub: [GitHub Issues](../../issues)
 
 If you are using JavaFX WebView preview browser and your JRE is an Oracle JRE older than
 1.8.0u51 then it is quite possible that the combination is not stable. You should change the JRE
@@ -304,5 +304,4 @@ work:
 [ScreenShot Style Tables]: ../raw/master/assets/images/faq/Screenshot_Editor_Settings.png
 [ScreenShot Style WrapOptions]: ../raw/master/assets/images/faq/codestyle/ScreenShot_Style_WrapOptions.png
 [Settings Preview Source Synchronization]: ../raw/master/assets/images/faq/Screenshot_Settings_PreviewSourceSynchronization.png
-[Fixer_icon]: https://github.com/vsch/git-file-case-fixer/raw/master/resources/icons/Fixer_icon.png
 

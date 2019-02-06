@@ -61,7 +61,7 @@ product numbers featuring year 2016 do not need additional steps to enable JavaF
 :exclamation: If you installed the plugin but are experiencing problems getting the JavaFX
 preview working please see the [JavaFX WebView HTML Preview Not Working] troubleshooting guide
 and if that does not help please report the issue
-[Issues](https://github.com/vsch/idea-multimarkdown/issues) so it can be resolved.
+[Issues](https://github.com/vsch/idea-multimarkdown/issues/) so it can be resolved.
 
 ### Configuring the Plugin
 
