@@ -13,3 +13,5 @@
 [[Customizing HTML Preview]]
 
 [[Changing Boot JDK]]
+
+[[Strange line wrapping after document format|Unicode Line Separator]]
