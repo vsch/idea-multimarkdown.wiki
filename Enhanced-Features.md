@@ -377,19 +377,19 @@ Syntax details defined in [[Enumerated References Extension]]
 in JavaFX WebView preview browser.
 
 * `GitLab Flavoured Markdown`: Adds
-  [GitLab Flavoured Markdown](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md)
+  [GitLab Flavoured Markdown]
   parsing and rendering functionality
   * Math inline using ```$``$``` and fenced code blocks with info of `math` using
-    [Katex](https://github.com/Khan/KaTeX)
+    [Katex]
   * Chart fenced code blocks with info of `mermaid` using
-    [Mermaid](https://github.com/knsv/mermaid)
+    [Mermaid]
   * Inserted text (underlined) via `{+text+}` or `[+text+]`
   * Deleted text (strike through) via `{-text-}` or `[-text-]`
   * Multiline block quotes using `>>>` at start of line to mark block start and `<<<` at start
     of line to mark block end.
-    [GFM: Multiline Blockquote](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#multiline-blockquote)
+    [GFM: Multiline Blockquote]
   * Video image link rendering
-    [GFM: Videos](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos)
+    [GFM: Videos]
 * `GitLab math (Katex)`: enables math extension. If `GitLab Flavoured Markdown` is selected this
   is automatically enabled. Otherwise can be selected separately from `GitLab` extensions above.
 * `GitLab charts (Mermaid)`: enables charts extension. if `GitLab Flavoured Markdown` is
@@ -493,4 +493,9 @@ of the plugin.
 [Editor Actions Insert Table Column]: ../raw/master/resources/icons/editor_actions/Insert_table_column.png
 [Editor Actions Insert Table Column Right]: ../raw/master/resources/icons/editor_actions/Insert_table_column_right.png
 [html_mime_default.css]: ../blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
+[GitLab Flavoured Markdown]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md
+[Katex]: https://github.com/Khan/KaTeX
+[Mermaid]: https://github.com/knsv/mermaid
+[GFM: Multiline Blockquote]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#multiline-blockquote
+[GFM: Videos]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos
 
