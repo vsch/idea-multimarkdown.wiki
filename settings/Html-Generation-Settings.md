@@ -32,8 +32,8 @@ section.
   text will be inserted in the HTML document.
 
 The customization process and effort will depend on whether you are customizing
-[Swing HTMLEditorKit Preview tab] or the new [JavaFX WebView Preview tab].
+[Swing HTMLEditorKit Preview] or the new [JavaFX WebView Preview].
 
-[JavaFX WebView Preview tab]: Customizing-HTML-Preview#javafx-webview-preview
-[Swing HTMLEditorKit Preview tab]: Customizing-HTML-Preview#swing-htmleditorkit-preview
+[JavaFX WebView Preview]: Customizing-HTML-Preview#javafx-webview-preview
+[Swing HTMLEditorKit Preview]: Customizing-HTML-Preview#swing-htmleditorkit-preview
 
