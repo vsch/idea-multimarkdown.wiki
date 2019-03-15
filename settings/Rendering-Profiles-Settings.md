@@ -6,6 +6,23 @@ rendering markdown for PDF export.
 
 ![Screenshot Rendering Profiles](../raw/master/assets/images/faq/Screenshot_Rendering.png)
 
+Default project profile is used to set the profile to be used instead of the project markdown
+settings defined in other settings panes. 
+
+PDF export profile sets the profile used for PDF export. By default it will use `COPY_HTML_MIME`
+profile if it is defined or the bundled `COPY_HTML_MIME` profile.
+
+Plain text suggestion search scope defines which files are searched for link and references to
+present as choices when invoking completions in plain text (ie. no element to provide context
+for completion choices.). By default it is set to `Project Files`.
+
+:information_source: Plain text completions will show the first 1000 completion choices found in
+files. Providing too many files for the search scope will produce the unexpected side-effect of
+not showing some links/references because the 1000 choices quota has been filled by previous
+files. You should define a scope which will limit the search to files where useful links and
+references are likely to be found both to reduce the amount of time spent in generating the
+choices and to present useful completions.
+
 ![Screenshot Rendering Profiles](../raw/master/assets/images/faq/Screenshot_RenderingProfiles.png)
 
 Each panel of the custom profile has a "Override Project Settings" check box, if not selected
@@ -111,9 +128,9 @@ modification.
 The OpenHtmlToPDF library requires TrueType fonts and `Noto CJK` fonts are OpenType which cannot
 be used. The solution is to download a TrueType Unicode font that supports CJK character set and
 add it to the custom rendering profile to be used for PDF. (OpenHtmlToPDF font instruction
-https://github.com/danfickle/openhtmltopdf/wiki/Fonts)
+<https://github.com/danfickle/openhtmltopdf/wiki/Fonts>)
 
-For example adding: `arialuni.ttf` from https://www.wfonts.com/font/arial-unicode-ms will add
+For example adding: `arialuni.ttf` from <https://www.wfonts.com/font/arial-unicode-ms> will add
 CJK character sets supported by that font.
 
 By changing Stylesheet custom CSS Text will result in PDF export which will handle all character
