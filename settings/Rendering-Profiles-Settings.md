@@ -6,11 +6,17 @@ rendering markdown for PDF export.
 
 ![Screenshot Rendering Profiles](../raw/master/assets/images/faq/Screenshot_Rendering.png)
 
+#### Default Project Profile
+
 Default project profile is used to set the profile to be used instead of the project markdown
 settings defined in other settings panes. 
 
+#### PDF Export Profile
+
 PDF export profile sets the profile used for PDF export. By default it will use `COPY_HTML_MIME`
 profile if it is defined or the bundled `COPY_HTML_MIME` profile.
+
+#### Plain Text Suggestion Scope
 
 Plain text suggestion search scope defines which files are searched for link and references to
 present as choices when invoking completions in plain text (ie. no element to provide context
