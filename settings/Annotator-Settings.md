@@ -1,7 +1,7 @@
 Annotator configuration settings are found in Preferences on OS X and File/Settings on Windows
 and Linux, <kbd>Languages & Frameworks > Markdown > Annotator</kbd>
 
-![Screen Shot Settings Css](https://github.com/vsch/idea-multimarkdown/raw/master/assets/images/faq/Screenshot_Annotator.png)
+![Screenshot_Settings_Annotator.png](../raw/master/assets/images/faq/Screenshot_Settings_Annotator.png)
 
 Each checkbox corresponds to an annotation with the same text:
 
@@ -19,16 +19,30 @@ Each checkbox corresponds to an annotation with the same text:
   * `Target file is not on GitHub`: 
   * `Target file not under the same git root directory as link source`: 
   * `Unresolved link reference`: 
-  * **Wiki**
-    * `Case mismatch between wiki link and target file name`: 
-    * `GitHub wiki links cannot contain slashes`: 
-    * `GitHub wiki links resolve only in wiki pages`: 
-    * `GitHub wiki page ref cannot consist only of an anchor reference`: 
-    * `Path to wiki page contains anchor marker #`: 
-    * `Target file not under wiki home directory`: 
-    * `Wiki link contains '-', use ' ' instead`: 
-    * `Wiki link matches multiple target files`: 
-    * `Wiki link target file has an extension not compatible with link`: 
-    * `Wiki link target file name contains anchor marker #`: 
-    * `Wiki link target file not under the same wiki home directory as link source`: 
-    * `Wiki link targets resolve by name only`: 
+* **Ref Anchors**
+  * `Anchor line reference exceeds file line count`: 
+  * `Anchor line reference format is not standard format for site`: 
+  * `Anchor reference has duplicates in file`: 
+  * `Anchor reference id is not resolved`: 
+  * `Anchor reference is not validated`: 
+* **Wiki**
+  * `Case mismatch between wiki link and target file name`: 
+  * `GitHub wiki links cannot contain slashes`: 
+  * `GitHub wiki links resolve only in wiki pages`: 
+  * `GitHub wiki page ref cannot consist only of an anchor reference`: 
+  * `Path to wiki page contains anchor marker #`: 
+  * `Target file not under wiki home directory`: 
+  * `Wiki link contains '-', use ' ' instead`: 
+  * `Wiki link matches multiple target files`: 
+  * `Wiki link target file has an extension not compatible with link`: 
+  * `Wiki link target file name contains anchor marker #`: 
+  * `Wiki link target file not under the same wiki home directory as link source`: 
+  * `Wiki link targets resolve by name only`: 
+* **Table of Contents**
+  * `Table of Contents needs updating`: 
+  * `Table of Contents Title should not be empty`: 
+* **Enumerated References**
+  * `Duplicate enumerated reference format definition`: 
+  * `Duplicates exist for enumerated reference`: 
+  * `Unresolved enumerated reference format name`: 
+
