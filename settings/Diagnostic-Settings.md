@@ -9,3 +9,4 @@ Settings are found in Languages & Frameworks > Markdown > Diagnostic Reports:
 * `Check exception report status on IDE startup`: enables checking for fixes for any submitted
   exception reports on IDE startup.
 * `Check Status` button will check for fixes for any submitted exception reports.
+* `Contact by e-mail` link to open mail client to contact support by e-mail.
