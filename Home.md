@@ -42,6 +42,7 @@ target markdown processor.
     - [[Modifying Link Processing|Link Map Settings]]
     - [[Custom Rendering Profiles|Rendering Profiles Settings]]
     - [[Experimental and Internal Tweaks|Debug Settings]]
+    - [[Diagnostic Reports|Diagnostic Settings]]
 - Markdown Extensions
   - [[Admonition Extension]]
   - [[Attributes Extension]]
