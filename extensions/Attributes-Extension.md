@@ -48,9 +48,11 @@ string line will be parsed.
 
 For example:
 
+````
 ```info {#not-id} not {title="Title" caption="Cap"} {caption="Caption"}
 
 ```
+````
 
 The `{#not-id}` is not parsed as attributes because it is followed non-attributes element and
 will result in the following HTML:
