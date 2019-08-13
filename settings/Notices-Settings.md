@@ -13,10 +13,10 @@ respective licenses.
     <http://www.apache.org/licenses/LICENSE-2.0>
   * This software includes code from IntelliJ IDEA Community Edition  
     Copyright (c) JetBrains s.r.o.  
-    https://www.jetbrains.com/idea/
+    <https://www.jetbrains.com/idea/>
   * parts based on code from IntelliJ IDEA open source Plugins  
     Copyright (c) JetBrains s.r.o.  
-    https://github.com/JetBrains/intellij-plugins
+    <https://github.com/JetBrains/intellij-plugins>
   * includes highlight.js  
     Copyright (c) 2006, Ivan Sagalaev, <https://github.com/isagalaev/highlight.js>  
     <https://github.com/isagalaev/highlight.js/blob/master/LICENSE>
@@ -26,8 +26,8 @@ respective licenses.
   * includes asm-all-4.1.jar  
     Copyright (c) 2012 France Télécom, All rights reserved.  
     <https://asm.ow2.io>
-  * parts based on https://github.com/sindresorhus/github-markdown-css  
-    Copyright (c) 2014-2015 Sindre Sorhus <http://sindresorhus.com>  
+  * parts based on <https://github.com/sindresorhus/github-markdown-css>  
+    Copyright (c) 2014-2015 Sindre Sorhus <https://sindresorhus.com>  
     <https://opensource.org/licenses/MIT>
   * parts based on gfm-plugin  
     Copyright (c) 2015 shyyko.serhiy <https://github.com/ShyykoSerhiy/gfm-plugin>  
@@ -41,11 +41,11 @@ respective licenses.
     <http://www.apache.org/licenses/LICENSE-2.0>
   * includes Apache Commons IO software developed by  
     Copyright (c) 2002-2012 The Apache Software Foundation  
-    The Apache Software Foundation (http://www.apache.org/).  
+    The Apache Software Foundation (<http://www.apache.org/>).  
     <http://www.apache.org/licenses/LICENSE-2.0>
   * includes Apache Commons Validator software developed by  
     Copyright (c) 2001-2014 The Apache Software Foundation  
-    The Apache Software Foundation (http://www.apache.org/).  
+    The Apache Software Foundation (<http://www.apache.org/>).  
     <http://www.apache.org/licenses/LICENSE-2.0>
   * includes autolink-java software library  
     Copyright (c) 2015 Robin Stocker
@@ -93,33 +93,33 @@ respective licenses.
   This Font Software is licensed under the SIL Open Font License, Version 1.1  
   <https://scripts.sil.org/OFL>
 <!--
-* includes JLaTeXMath software library  
-  Copyright (C) 2009-2011 DENIZET Calixte  
-  Copyright (C) Kris Coolsaet  
-  Copyright (C) Nico Van Cleemput  
-  Copyright (C) Kurt Vermeulen  
-  Copyright 2004-2007 Universiteit Gent  <https://github.com/opencollab/jlatexmath>  
+* includes JLaTeXMath software library
+  Copyright (C) 2009-2011 DENIZET Calixte
+  Copyright (C) Kris Coolsaet
+  Copyright (C) Nico Van Cleemput
+  Copyright (C) Kurt Vermeulen
+  Copyright 2004-2007 Universiteit Gent  <https://github.com/opencollab/jlatexmath>
   <https://github.com/opencollab/jlatexmath/blob/master/LICENSE>
 -->
-* includes Emoji-Cheat-Sheet.com <https://www.webfx.com/tools/emoji-cheat-sheet>  
+* includes Emoji-Cheat-Sheet.com <https://www.webfx.com/tools/emoji-cheat-sheet>
   <https://github.com/arvida/emoji-cheat-sheet.com>
 
   All emoji images (unless listed below) are Copyright (c) 2012 Apple Inc. All rights
   reserved.
 
-  octocat, squirrel, shipit  
+  octocat, squirrel, shipit
   Copyright (c) 2012 GitHub Inc. All rights reserved.
 
-  bowtie  
+  bowtie
   Copyright (c) 2012 37signals, LLC. All rights reserved.
 
-  neckbeard  
+  neckbeard
   Copyright (c) 2012 Jamie Dihiansan. Creative Commons Attribution 3.0 Unported
 
   feelsgood, finnadie, goberserk, godmode, hurtrealbad, rage 1, rage 2, rage 3, rage 4,
-  suspect  
+  suspect
   Copyright (c) 2012 id Software. All rights reserved.
 
-  trollface  
+  trollface
   Copyright (c) 2012 whynne@deviantart. All rights reserved.
 

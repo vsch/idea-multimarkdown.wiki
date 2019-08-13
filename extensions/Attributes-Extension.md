@@ -37,27 +37,9 @@ The attributes is a space separated list of attribute syntax of one of the follo
 Attribute which starts with `#` such as `#id-string` is equivalent to `id="id-string"` and
 `.class-name` are equivalent to `class="class-name"`
 
-:information_source: Handling of multiple value assignment for attributes depends on its name:
+**NOTE**: Handling of multiple value assignment for attributes depends on its name:
 
 * `class` values are accumulated as a space (` `) separated list.
 * `style` values are accumulated as a semicolon (`;`) separated list.
 * all others override any previous values of the same name.
 
-:information_source: For fenced code elements, only attributes elements at the end of the info
-string line will be parsed.
-
-For example:
-
-````
-```info {#not-id} not {title="Title" caption="Cap"} {caption="Caption"}
-
-```
-````
-
-The `{#not-id}` is not parsed as attributes because it is followed non-attributes element and
-will result in the following HTML:
-
-```html
-<pre title="Title" caption="Caption"><code class="language-info">
-</code></pre>
-```

@@ -45,6 +45,26 @@ The customization process and effort will depend on whether you are customizing
 [Swing HTMLEditorKit Preview](#swing-htmleditorkit-preview) or the new
 [JavaFX WebView Preview](#javafx-webview-preview).
 
+#### Included Style Sheets
+
+* Swing stylesheets  
+  [darcula.css](../blob/master/resources/com/vladsch/idea/multimarkdown/darcula.css)  
+  [default.css](../blob/master/resources/com/vladsch/idea/multimarkdown/default.css)  
+  [layout.css](../blob/master/resources/com/vladsch/idea/multimarkdown/layout.css)
+
+* JavaFX stylesheets  
+  [darcula-fx.css](../blob/master/resources/com/vladsch/idea/multimarkdown/darcula-fx.css)  
+  [default-fx.css](../blob/master/resources/com/vladsch/idea/multimarkdown/default-fx.css)  
+  [layout-fx.css](../blob/master/resources/com/vladsch/idea/multimarkdown/layout-fx.css)
+
+  * HighlightJS syntax highlighter script stylesheets  
+    [hljs-darcula.css](../blob/master/resources/com/vladsch/idea/multimarkdown/hljs-darcula.css)  
+    [hljs-default.css](../blob/master/resources/com/vladsch/idea/multimarkdown/hljs-default.css)
+
+  * Prism syntax highlighter script stylesheets  
+    [prism-darcula.css](../blob/master/resources/com/vladsch/idea/multimarkdown/prism-darcula.css)  
+    [prism-default.css](../blob/master/resources/com/vladsch/idea/multimarkdown/prism-default.css)
+
 ### JavaFX WebView Preview
 
 The javaFX based preview tab is easier to customize because WebView is more compliant to current
