@@ -9,7 +9,15 @@ rendering markdown for PDF export.
 #### Default Project Profile
 
 Default project profile is used to set the profile to be used instead of the project markdown
-settings defined in other settings panes. 
+settings defined in other settings panes.
+
+:warning: Editor and Preview of markdown files has access to the source file and hence can
+determine the rendering profile using IDE scopes. Some IDE functionality, like editor gutter
+icon markers or folding processing for example, creates a lexer/parser without providing the
+source file or its path, making it impossible to select a rendering profile based on scope. In
+these cases default project profile will be used. This can create a discrepancy between what is
+presented by editor/preview elements and elements seen by default project generated rendering
+profile.
 
 #### PDF Export Profile
 
