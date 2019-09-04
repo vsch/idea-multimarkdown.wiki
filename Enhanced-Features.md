@@ -10,6 +10,7 @@
 - [Working with Tables](#working-with-tables)
     - [Table Navigation](#table-navigation)
     - [Auto-format table](#auto-format-table)
+    - [Convert to JSON](#convert-to-json)
 - [Copy/Paste](#copypaste)
     - [Paste Image](#paste-image)
     - [Modifying an Image](#modifying-an-image)
@@ -93,13 +94,14 @@
 | ![Editor Actions Copy Jira]               | Copy JIRA formatted text       | Copy current selection or document as JIRA formatted text                                                                                                  |
 | ![Editor Actions Copy You Track]          | Copy YouTrack formatted text   | Copy current selection or document as YouTrack formatted text                                                                                              |
 | ![Editor Actions Copy HTML mime]          | Copy HTML formatted text       | Copy current selection or document as HTML formatted text that can be pasted into applications that support the format. i.e. e-mail, word processing, etc. |
+|                                           | Copy Table as JSON             | Convert Markdown table content to JSON `Array of row Objects` or `Object of row objects` indexed by key column property                                    |
 | ![Editor Actions Export Html]             | Export Rendered Html           | Export rendered HTML as per rendering profile                                                                                                              |
 | ![Editor Actions Export PDF]              | Export Markdown as PDF         | Export Markdown as PDF rendered HTML formatted text                                                                                                        |
 | ![Editor Actions Translate Document]      | Translate Document             | Translate document [Powered by Yandex.Translate](http://translate.yandex.com/)                                                                             |
 
 ## Live Templates
 
-|      Element       |  Abbreviation   |                           Expansion                            |
+|      Element       |    Mnemonic     |                           Expansion                            |
 |--------------------|-----------------|----------------------------------------------------------------|
 | Abbreviation       | `.abbreviation` | `*[]: `                                                        |
 | Fenced Code        | `.codefence`    | \`\`\` ... \`\`\`                                              |
@@ -171,7 +173,6 @@ a text style. To make this action add more back ticks around the inline code ele
 caret is at the end of it, turn off the `Toggle inline code like text style` in the main options
 panel for Markdown Navigator in `Languages & Frameworks` > `Markdown` > `Editor`
 -->
-
 ## Working with Tables
 
 ### Table Navigation
@@ -207,7 +208,59 @@ deletion.
 Insert on <kbd>ENTER</kbd> will add an empty table row below the row that contains the caret.
 
 ![Table Add Missing](../raw/master/assets/images/noload/TableAddMissing.gif)
-    
+
+### Convert to JSON
+
+Sometimes you just need a JSON configuration or data file which contains a list of records and
+is easier manipulated in a table form. This is easily done by creating a table in markdown with
+the column header text matching the JSON property names then using the `Copy Table to JSON`
+action to convert it.
+
+Options allow selecting which columns to include, specifying a JSON property different from
+table column text, whether to include empty columns as null or "", whether to extract URL from
+image and link elements and re-arrange the order of properties.
+
+```markdown
+|    name     |        email         |    phone    | location |      picture      |
+|-------------|----------------------|-------------|----------|-------------------|
+| John Smith  | jsmith@example.com   | +1234567891 | Earth    | ![](jsmith.png)   |
+| Jane Doe    | jdoe@example.com     | +1234567892 | Moon     | ![](jdoe.png)     |
+| Joe Sixpack | jsixpack@example.com | +1234567893 | Earth    | ![](jsixpack.png) |
+```
+
+#### JSON Array of row Objects
+
+This will create a JSON array of objects built from rows of the table.
+
+```json
+[
+  {"name":"John Smith","picture":"jsmith.png","email":"jsmith@example.com","phone":"+1234567891"},
+  {"name":"Jane Doe","picture":"jdoe.png","email":"jdoe@example.com","phone":"+1234567892"},
+  {"name":"Joe Sixpack","picture":"jsixpack.png","email":"jsixpack@example.com","phone":"+1234567893"}
+]
+```
+
+![Screenshot_TableToJsonArray](img/Screenshot_TableToJsonArray.png)
+
+#### JSON Object of row Objects
+
+This will create a JSON object keyed by selected column of objects built from rows of the table.
+
+```json
+{
+  "John Smith":{"picture":"jsmith.png","email":"jsmith@example.com","phone":"+1234567891"},
+  "Jane Doe":{"picture":"jdoe.png","email":"jdoe@example.com","phone":"+1234567892"},
+  "Joe Sixpack":{"picture":"jsixpack.png","email":"jsixpack@example.com","phone":"+1234567893"}
+}
+```
+
+![Screenshot_TableToJsonObject](img/Screenshot_TableToJsonObject.png)
+
+If the selected key column has duplicate values lines in JSON preview text will be highlighted
+to bring this to your attention.
+
+![Screenshot_TableToJsonObjectError](img/Screenshot_TableToJsonObjectError.png)
+
 <!--
 ## Working with Lists
 
@@ -220,7 +273,6 @@ for `List item indentation` makes it easy to work with nested lists.
 list items under/over the existing item by using the `ENTER` key. Hitting `ENTER` twice when on
 a list item allows for quick termination of list item entry mode.
 -->
-
 <!--
 ## As You Type Enhancements
 
@@ -236,7 +288,6 @@ Additionally, typing/backspacing a space or a block quote `>` followed by a spac
 first character of a paragraph will optionally match the block quote markers and indentation on
 all the continuation lines for the paragraph.
 -->
-
 ## Copy/Paste
 
 When pasting markdown text copied from a markdown file link and footnote references will
@@ -376,20 +427,15 @@ Syntax details defined in [[Enumerated References Extension]]
 `GitLab Flavoured Markdown` extensions. Both require JavaScript support which is only available
 in JavaFX WebView preview browser.
 
-* `GitLab Flavoured Markdown`: Adds
-  [GitLab Flavoured Markdown]
-  parsing and rendering functionality
-  * Math inline using ```$``$``` and fenced code blocks with info of `math` using
-    [Katex]
-  * Chart fenced code blocks with info of `mermaid` using
-    [Mermaid]
+* `GitLab Flavoured Markdown`: Adds [GitLab Flavoured Markdown] parsing and rendering
+  functionality
+  * Math inline using ```$``$``` and fenced code blocks with info of `math` using [Katex]
+  * Chart fenced code blocks with info of `mermaid` using [Mermaid]
   * Inserted text (underlined) via `{+text+}` or `[+text+]`
   * Deleted text (strike through) via `{-text-}` or `[-text-]`
   * Multiline block quotes using `>>>` at start of line to mark block start and `<<<` at start
-    of line to mark block end.
-    [GFM: Multiline Blockquote]
-  * Video image link rendering
-    [GFM: Videos]
+    of line to mark block end. [GFM: Multiline Blockquote]
+  * Video image link rendering [GFM: Videos]
 * `GitLab math (Katex)`: enables math extension. If `GitLab Flavoured Markdown` is selected this
   is automatically enabled. Otherwise can be selected separately from `GitLab` extensions above.
 * `GitLab charts (Mermaid)`: enables charts extension. if `GitLab Flavoured Markdown` is
@@ -415,9 +461,9 @@ Syntax details defined in [[Macros Extension]]
 ### PlantUML Extension
 
 This extension will render fenced code with `puml` and `plantuml` as PlantUML and Graphviz Dot
-diagrams respectively. 
+diagrams respectively.
 
-HTML Settings page 
+HTML Settings page
 
 ### Table Of Contents Extension
 
@@ -482,10 +528,15 @@ of the plugin.
 [Editor Actions Wrap On Typing]: ../raw/master/resources/icons/editor_actions/Wrap_on_typing.png
 [Editor only]: ../raw/master/resources/icons/layout/Editor_only.png
 [Editor Preview]: ../raw/master/resources/icons/layout/Editor_preview.png
+[GFM: Multiline Blockquote]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#multiline-blockquote
+[GFM: Videos]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos
+[GitLab Flavoured Markdown]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md
 [Html Modified]: ../raw/master/resources/icons/layout/Html_modified.png
 [Html Preview]: ../raw/master/resources/icons/layout/Html_preview.png
 [Html Unmodified]: ../raw/master/resources/icons/layout/Html_unmodified.png
 [Icons Editor Actions Link]: ../raw/master/resources/icons/editor_actions/Link.png
+[Katex]: https://github.com/Khan/KaTeX
+[Mermaid]: https://github.com/knsv/mermaid
 [Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf
 [Preview Only]: ../raw/master/resources/icons/layout/Preview_only.png
 [Print preview]: ../raw/master/resources/icons/layout/Print_preview.png
@@ -493,9 +544,4 @@ of the plugin.
 [Editor Actions Insert Table Column]: ../raw/master/resources/icons/editor_actions/Insert_table_column.png
 [Editor Actions Insert Table Column Right]: ../raw/master/resources/icons/editor_actions/Insert_table_column_right.png
 [html_mime_default.css]: ../blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
-[GitLab Flavoured Markdown]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md
-[Katex]: https://github.com/Khan/KaTeX
-[Mermaid]: https://github.com/knsv/mermaid
-[GFM: Multiline Blockquote]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#multiline-blockquote
-[GFM: Videos]: https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#videos
 
