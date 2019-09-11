@@ -292,11 +292,12 @@ all the continuation lines for the paragraph.
 
 When pasting markdown text copied from a markdown file link and footnote references will
 automatically paste the references at the end of the file so that these references resolve in
-the destination file.
+the destination file. The destination link address format will be changed to absolute URL format
+if the destination file link cannot be resolved in the original link format.  
+This will work across projects and IDEs.
 
-Links and link references will also be adjusted to reflect the change in the source reference
-file. The destination link address format will be changed to absolute URL format if the
-destination file link cannot be resolved in the original link format.
+`Adjust Links on paste` [[Editor Settings]] enables link adjustment based on paste destination
+and `Confirm on Paste` option will allow deciding whether to adjust links when links are pasted.
 
 You can also paste files which will convert them to links. In the case of image files these will
 be converted to image links.
