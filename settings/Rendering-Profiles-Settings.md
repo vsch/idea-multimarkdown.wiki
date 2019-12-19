@@ -11,13 +11,17 @@ rendering markdown for PDF export.
 Default project profile is used to set the profile to be used instead of the project markdown
 settings defined in other settings panes.
 
-:warning: Editor and Preview of markdown files has access to the source file and hence can
-determine the rendering profile using IDE scopes. Some IDE functionality, like editor gutter
-icon markers or folding processing for example, creates a lexer/parser without providing the
-source file or its path, making it impossible to select a rendering profile based on scope. In
-these cases default project profile will be used. This can create a discrepancy between what is
-presented by editor/preview elements and elements seen by default project generated rendering
-profile.
+:information_source: Starting with plugin version 2.9.5/2.9.8 the plugin no longer has an issue
+with some IDE features causing parsing of markdown files always using project rendering profile.
+All features use scope based profile settings.
+
+:warning: In plugin versions before 2.9.5/2.9.8 Editor and Preview of markdown files has access
+to the source file and hence can determine the rendering profile using IDE scopes. Some IDE
+functionality, like editor gutter icon markers or folding processing for example, creates a
+lexer/parser without providing the source file or its path, making it impossible to select a
+rendering profile based on scope. In these cases default project profile will be used. This can
+create a discrepancy between what is presented by editor/preview elements and elements seen by
+default project generated rendering profile.
 
 #### PDF Export Profile
 
@@ -178,8 +182,8 @@ pre {
 ```
 
 [Open HTML To PDF]: https://github.com/danfickle/openhtmltopdf
+[Screenshot_Rendering_PDF.png]: ../raw/master/assets/images/faq/Screenshot_Rendering_PDF.png
 [Screenshot_RenderingProfiles_MimeButton.png]: ../raw/master/assets/images/faq/Screenshot_RenderingProfiles_MimeButton.png
 [Screenshot_RenderingProfiles_PdfButton.png]: ../raw/master/assets/images/faq/Screenshot_RenderingProfiles_PdfButton.png
-[Screenshot_Rendering_PDF.png]: ../raw/master/assets/images/faq/Screenshot_Rendering_PDF.png
 [html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
 

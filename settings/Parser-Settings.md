@@ -139,7 +139,7 @@ documents:
     [Mermaid](https://github.com/knsv/mermaid)
   * Inserted text (underlined) via `{+text+}` or `[+text+]`
   * Deleted text (strike through) via `{-text-}` or `[-text-]`
-  * Multiline block quotes using `>>>` at start of line to mark block start and `<<<` at start
+  * Multi-line block quotes using `>>>` at start of line to mark block start and `>>>` at start
     of line to mark block end.
     [GFM: Multi-line Blockquote](https://gitlab.com/gitlab-org/gitlab-ce/blob/master/doc/user/markdown.md#multiline-blockquote)
   * Video image link rendering
