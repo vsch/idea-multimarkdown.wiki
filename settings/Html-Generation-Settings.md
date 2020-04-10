@@ -32,8 +32,34 @@ section.
   text will be inserted in the HTML document.
 
 The customization process and effort will depend on whether you are customizing
-[Swing HTMLEditorKit Preview] or the new [JavaFX WebView Preview].
+[Swing HTMLEditorKit Preview], or the new [JavaFX WebView Preview].
 
+## Fenced Code Diagram Rendering
+
+Markdown Navigator Enhanced supports rendering diagram for contents of fenced code blocks based
+on the info string (language) of the fenced code block. Since version `3.0.xxx.79`, fenced code
+rendering configuration is managed in [[Fenced Code Settings]]
+
+The fenced code will be rendered as an image with the diagram text encoded in the URL.
+Additionally, intentions to convert from fenced code to a markdown image element with an encoded
+URL and vice-versa are also supported.
+
+[ActDiag]: https://github.com/blockdiag/actdiag
+[BlockDiag]: https://github.com/blockdiag/blockdiag
+[C4 with PlantUML]: https://github.com/RicardoNiepel/C4-PlantUML
+[Ditaa]: http://ditaa.sourceforge.net/
+[Erd]: https://github.com/BurntSushi/erd
+[GraphViz]: https://www.graphviz.org/
 [JavaFX WebView Preview]: Customizing-HTML-Preview#javafx-webview-preview
+[Mermaid]: https://github.com/knsv/mermaid
+[Nomnoml]: https://github.com/skanaar/nomnoml
+[NwDiag]: https://github.com/blockdiag/nwdiag
+[PlantUML]: https://github.com/plantuml/plantuml
+[SeqDiag]: https://github.com/blockdiag/seqdiag
+[Svgbob]: https://github.com/ivanceras/svgbob
 [Swing HTMLEditorKit Preview]: Customizing-HTML-Preview#swing-htmleditorkit-preview
+[UMlet]: https://github.com/umlet/umlet
+[Vega]: https://github.com/vega/vega
+[Vega-Lite]: https://github.com/vega/vega-lite
+[WaveDrom]: https://github.com/wavedrom/wavedrom
 
