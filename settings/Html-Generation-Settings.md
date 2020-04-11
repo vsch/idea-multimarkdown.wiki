@@ -9,6 +9,11 @@ section.
   * `Add query suffix to URI when image changes`, when selected adds an integer query param
     which is incremented when an image file in the project changes. Needed by JavaFX WebView
     browser to overcome it caching an image and not updating it when the file changes.
+
+  :information_source: Versions prior to 3.0.xxx.79, only had options for `plantuml` and `math`
+  fenced code block rendering. Later versions have options configured in
+  [[Fenced Code Settings]]
+
   * <a id='plantuml-rendering'></a>`PlantUML Rendering`:
     * `Embedded Library` render diagram to temporary file using
       [plantuml.jar](http://plantuml.com/download)
@@ -40,24 +45,24 @@ Markdown Navigator Enhanced supports rendering diagram for contents of fenced co
 on the info string (language) of the fenced code block. Since version `3.0.xxx.79`, fenced code
 rendering configuration is managed in [[Fenced Code Settings]]
 
-The fenced code will be rendered as an image with the diagram text encoded in the URL.
-Additionally, intentions to convert from fenced code to a markdown image element with an encoded
-URL and vice-versa are also supported.
+Fenced code blocks can be rendered as an image with the diagram text encoded in the URL.
+Intentions to convert from fenced code to a markdown image element with an encoded URL and
+vice-versa are also supported.
 
+[JavaFX WebView Preview]: Customizing-HTML-Preview#javafx-webview-preview
+[Swing HTMLEditorKit Preview]: Customizing-HTML-Preview#swing-htmleditorkit-preview
 [ActDiag]: https://github.com/blockdiag/actdiag
 [BlockDiag]: https://github.com/blockdiag/blockdiag
 [C4 with PlantUML]: https://github.com/RicardoNiepel/C4-PlantUML
 [Ditaa]: http://ditaa.sourceforge.net/
 [Erd]: https://github.com/BurntSushi/erd
 [GraphViz]: https://www.graphviz.org/
-[JavaFX WebView Preview]: Customizing-HTML-Preview#javafx-webview-preview
 [Mermaid]: https://github.com/knsv/mermaid
 [Nomnoml]: https://github.com/skanaar/nomnoml
 [NwDiag]: https://github.com/blockdiag/nwdiag
 [PlantUML]: https://github.com/plantuml/plantuml
 [SeqDiag]: https://github.com/blockdiag/seqdiag
 [Svgbob]: https://github.com/ivanceras/svgbob
-[Swing HTMLEditorKit Preview]: Customizing-HTML-Preview#swing-htmleditorkit-preview
 [UMlet]: https://github.com/umlet/umlet
 [Vega]: https://github.com/vega/vega
 [Vega-Lite]: https://github.com/vega/vega-lite
