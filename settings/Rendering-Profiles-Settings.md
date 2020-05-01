@@ -185,5 +185,5 @@ pre {
 [Screenshot_Rendering_PDF.png]: ../raw/master/assets/images/faq/Screenshot_Rendering_PDF.png
 [Screenshot_RenderingProfiles_MimeButton.png]: ../raw/master/assets/images/faq/Screenshot_RenderingProfiles_MimeButton.png
 [Screenshot_RenderingProfiles_PdfButton.png]: ../raw/master/assets/images/faq/Screenshot_RenderingProfiles_PdfButton.png
-[html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
+[html_mime_default.css]: ../blob/master/assets/html_mime_default.css
 

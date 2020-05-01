@@ -86,4 +86,4 @@ automatically exportable markdown files in the project.
 expecting a path.
 
 
-[html_mime_default.css]: https://github.com/vsch/idea-multimarkdown/blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
+[html_mime_default.css]: ../blob/master/assets/html_mime_default.css

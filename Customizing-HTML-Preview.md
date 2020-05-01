@@ -48,22 +48,22 @@ The customization process and effort will depend on whether you are customizing
 #### Included Style Sheets
 
 * Swing stylesheets  
-  [darcula.css](../blob/master/resources/com/vladsch/idea/multimarkdown/darcula.css)  
-  [default.css](../blob/master/resources/com/vladsch/idea/multimarkdown/default.css)  
-  [layout.css](../blob/master/resources/com/vladsch/idea/multimarkdown/layout.css)
+  [darcula.css](../blob/master/resources/com/vladsch/md/nav/darcula.css)  
+  [default.css](../blob/master/resources/com/vladsch/md/nav/default.css)  
+  [layout.css](../blob/master/resources/com/vladsch/md/nav/layout.css)
 
 * JavaFX stylesheets  
-  [darcula-fx.css](../blob/master/resources/com/vladsch/idea/multimarkdown/darcula-fx.css)  
-  [default-fx.css](../blob/master/resources/com/vladsch/idea/multimarkdown/default-fx.css)  
-  [layout-fx.css](../blob/master/resources/com/vladsch/idea/multimarkdown/layout-fx.css)
+  [darcula-fx.css](../blob/master/resources/com/vladsch/md/nav/darcula-fx.css)  
+  [default-fx.css](../blob/master/resources/com/vladsch/md/nav/default-fx.css)  
+  [layout-fx.css](../blob/master/resources/com/vladsch/md/nav/layout-fx.css)
 
   * HighlightJS syntax highlighter script stylesheets  
-    [hljs-darcula.css](../blob/master/resources/com/vladsch/idea/multimarkdown/hljs-darcula.css)  
-    [hljs-default.css](../blob/master/resources/com/vladsch/idea/multimarkdown/hljs-default.css)
+    [hljs-darcula.css](../blob/master/resources/com/vladsch/md/nav/hljs-darcula.css)  
+    [hljs-default.css](../blob/master/resources/com/vladsch/md/nav/hljs-default.css)
 
   * Prism syntax highlighter script stylesheets  
-    [prism-darcula.css](../blob/master/resources/com/vladsch/idea/multimarkdown/prism-darcula.css)  
-    [prism-default.css](../blob/master/resources/com/vladsch/idea/multimarkdown/prism-default.css)
+    [prism-darcula.css](../blob/master/resources/com/vladsch/md/nav/prism-darcula.css)  
+    [prism-default.css](../blob/master/resources/com/vladsch/md/nav/prism-default.css)
 
 ### JavaFX WebView Preview
 

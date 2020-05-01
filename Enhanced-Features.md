@@ -2,30 +2,32 @@
 
 ### Table of Contents
 - [Toolbar](#toolbar)
-    - [Split Layout Control](#split-layout-control)
-    - [Style and Editing](#style-and-editing)
+  - [Split Layout Control](#split-layout-control)
+  - [Style and Editing](#style-and-editing)
 - [Live Templates](#live-templates)
-    - [Surround Live Templates](#surround-live-templates)
+  - [Surround Live Templates](#surround-live-templates)
 - [Actions and Keymap](#actions-and-keymap)
 - [Working with Tables](#working-with-tables)
-    - [Table Navigation](#table-navigation)
-    - [Auto-format table](#auto-format-table)
-    - [Convert to JSON](#convert-to-json)
+  - [Table Navigation](#table-navigation)
+  - [Auto-format table](#auto-format-table)
+  - [Convert to JSON](#convert-to-json)
+    - [JSON Array of row Objects](#json-array-of-row-objects)
+    - [JSON Object of row Objects](#json-object-of-row-objects)
 - [Copy/Paste](#copypaste)
-    - [Paste Image](#paste-image)
-    - [Modifying an Image](#modifying-an-image)
+  - [Paste Image](#paste-image)
+  - [Modifying an Image](#modifying-an-image)
 - [Markdown Export and Conversion](#markdown-export-and-conversion)
-    - [Copy Markdown to HTML formatted text](#copy-markdown-to-html-formatted-text)
-    - [Export Markdown to PDF](#export-markdown-to-pdf)
-    - [Translate Document](#translate-document)
+  - [Copy Markdown to HTML formatted text](#copy-markdown-to-html-formatted-text)
+  - [Export Markdown to PDF](#export-markdown-to-pdf)
+  - [Translate Document](#translate-document)
 - [Markdown Extensions](#markdown-extensions)
-    - [Admonition Extension](#admonition-extension)
-    - [Attributes Extension](#attributes-extension)
-    - [Enumerated References Extension](#enumerated-references-extension)
-    - [GitLab Flavoured Markdown](#gitlab-flavoured-markdown)
-    - [Macros Extension](#macros-extension)
-    - [PlantUML Extension](#plantuml-extension)
-    - [Table Of Contents Extension](#table-of-contents-extension)
+  - [Admonition Extension](#admonition-extension)
+  - [Attributes Extension](#attributes-extension)
+  - [Enumerated References Extension](#enumerated-references-extension)
+  - [GitLab Flavoured Markdown](#gitlab-flavoured-markdown)
+  - [Macros Extension](#macros-extension)
+  - [PlantUML Extension](#plantuml-extension)
+  - [Table Of Contents Extension](#table-of-contents-extension)
 
 
 * * *
@@ -293,7 +295,7 @@ all the continuation lines for the paragraph.
 When pasting markdown text copied from a markdown file link and footnote references will
 automatically paste the references at the end of the file so that these references resolve in
 the destination file. The destination link address format will be changed to absolute URL format
-if the destination file link cannot be resolved in the original link format.  
+if the destination file link cannot be resolved in the original link format.
 This will work across projects and IDEs.
 
 `Adjust Links on paste` [[Editor Settings]] enables link adjustment based on paste destination
@@ -544,5 +546,5 @@ of the plugin.
 [Toggle Editor Preview]: ../raw/master/resources/icons/layout/Toggle_editor_preview.png
 [Editor Actions Insert Table Column]: ../raw/master/resources/icons/editor_actions/Insert_table_column.png
 [Editor Actions Insert Table Column Right]: ../raw/master/resources/icons/editor_actions/Insert_table_column_right.png
-[html_mime_default.css]: ../blob/master/resources/com/vladsch/idea/multimarkdown/html_mime_default.css
+[html_mime_default.css]: ../blob/master/assets/html_mime_default.css
 
